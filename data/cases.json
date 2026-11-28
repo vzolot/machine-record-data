@@ -5,7 +5,7 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-11-27T17:45:57+00:00",
+ "exported_at": "2026-11-28T16:31:46+00:00",
  "total": 305,
  "cases": [
   {
@@ -7533,7 +7533,7 @@
    "severity": "no_harm",
    "location": "U.S. Route 101 near Burlingame, California (with a related incident on Interstate 280 in San Francisco)",
    "escalation_stage": "investigation",
-   "sources": 20,
+   "sources": 21,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -7544,9 +7544,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 23,
+   "events": 24,
    "published_at": "2026-11-18 06:27:47.586461+00",
-   "updated_at": "2026-11-27 08:12:29.088476+00"
+   "updated_at": "2026-11-28 06:23:31.544053+00"
   },
   {
    "ref": "TMR-0949",
@@ -7689,7 +7689,7 @@
    "severity": "minor_injury",
    "location": "Yahiko Village, Niigata Prefecture, Japan (near the Omotenashi Hiroba square)",
    "escalation_stage": "report",
-   "sources": 9,
+   "sources": 13,
    "date_precision": "day",
    "environment": "street",
    "robot_model": "Miko-pyon-go (ミコぴょん号) autonomous bus",
@@ -7700,9 +7700,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 10,
+   "events": 14,
    "published_at": "2026-11-27 08:12:55.06754+00",
-   "updated_at": "2026-11-27 08:19:45.022437+00"
+   "updated_at": "2026-11-28 06:22:47.244164+00"
   },
   {
    "ref": "TMR-0960",
