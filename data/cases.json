@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-11-28T16:31:46+00:00",
- "total": 305,
+ "exported_at": "2026-11-29T16:39:18+00:00",
+ "total": 306,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -7064,8 +7064,8 @@
    "incident_type": "collision",
    "severity": "property_damage",
    "location": "Mueller neighborhood, Austin, Texas",
-   "escalation_stage": "report",
-   "sources": 2,
+   "escalation_stage": "investigation",
+   "sources": 3,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -7076,9 +7076,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 2,
+   "events": 3,
    "published_at": "2026-11-15 09:30:55.925286+00",
-   "updated_at": "2026-11-15 09:30:55.925286+00"
+   "updated_at": "2026-11-29 07:59:12.712707+00"
   },
   {
    "ref": "TMR-0930",
@@ -7544,9 +7544,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 24,
+   "events": 25,
    "published_at": "2026-11-18 06:27:47.586461+00",
-   "updated_at": "2026-11-28 06:23:31.544053+00"
+   "updated_at": "2026-11-29 07:55:48.538852+00"
   },
   {
    "ref": "TMR-0949",
@@ -7585,7 +7585,7 @@
    "severity": "no_harm",
    "location": "California, USA",
    "escalation_stage": "recall",
-   "sources": 16,
+   "sources": 18,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -7596,9 +7596,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 22,
+   "events": 24,
    "published_at": "2026-11-22 06:23:56.461034+00",
-   "updated_at": "2026-11-27 08:35:02.877746+00"
+   "updated_at": "2026-11-29 08:04:20.828191+00"
   },
   {
    "ref": "TMR-0955",
@@ -7700,9 +7700,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 14,
+   "events": 15,
    "published_at": "2026-11-27 08:12:55.06754+00",
-   "updated_at": "2026-11-28 06:22:47.244164+00"
+   "updated_at": "2026-11-29 07:57:09.323302+00"
   },
   {
    "ref": "TMR-0960",
@@ -7723,12 +7723,12 @@
    "summary": "At around 6 pm on Monday 26 October 2026, a Bolt delivery robot operated by Starship Technologies entered a pedestrian crossing against a red light at the Luise and Tehnika streets intersection in Tallinn. A city bus driver braked sharply and the bus collided with the robot, causing standing passengers to fall; Tallinn Transport said up to nine people were injured. Tallinn Transport alleged the robot left the scene before police arrived, while Starship said telemetry showed it was moved to a safe spot beside the road and stayed there for several minutes. Starship attributed the misreading of the signal to night-time lighting, an illuminated advertisement and the alignment of pedestrian and vehicle signals, and rerouted its robots away from the junction during its investigation.",
    "origin": "news",
    "stage_evidence": "press",
-   "disputed": false,
+   "disputed": true,
    "units_affected": null,
    "incident_reports": null,
    "events": 4,
    "published_at": "2026-11-27 08:23:50.539641+00",
-   "updated_at": "2026-11-27 08:23:50.539641+00"
+   "updated_at": "2026-11-29 08:13:58.577485+00"
   },
   {
    "ref": "TMR-0961",
@@ -7937,6 +7937,32 @@
    "events": 1,
    "published_at": "2026-11-27 11:25:00.404113+00",
    "updated_at": "2026-11-27 12:05:55.085332+00"
+  },
+  {
+   "ref": "TMR-0969",
+   "url": "https://themachinerecord.com/case/an-amazon-prime-air-delivery-drone-struck-a-fiber-optic-cable-and-crashed-onto-a-0969",
+   "title": "An Amazon Prime Air delivery drone struck a fiber-optic cable and crashed onto a garage in Huntington Woods, Michigan, after a shampoo delivery.",
+   "date_of_incident": "2026-11-20",
+   "company": "Amazon",
+   "category": "delivery",
+   "incident_type": "collision",
+   "severity": "property_damage",
+   "location": "Huntington Woods, Michigan",
+   "escalation_stage": "report",
+   "sources": 4,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": "MK30",
+   "company_slug": "amazon",
+   "summary": "On Friday 20 November 2026, an Amazon Prime Air drone delivered a package in Huntington Woods, a Detroit suburb, then struck a fiber-optic cable while climbing away and lost a propeller. It came down on a neighbor's garage or shed roof and became entangled in power lines, so DTE Energy briefly cut power to the nearby home to remove it. Amazon said there were no injuries, and the FAA is investigating while the NTSB is gathering information.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 4,
+   "published_at": "2026-11-29 07:59:35.175359+00",
+   "updated_at": "2026-11-29 07:59:35.175359+00"
   }
  ]
 }
