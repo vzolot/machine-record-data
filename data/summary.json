@@ -1,8 +1,8 @@
 {
  "total": 306,
- "events": 495,
- "sources": 800,
- "distinct_source_domains": 368,
+ "events": 487,
+ "sources": 803,
+ "distinct_source_domains": 369,
  "sgo_links": 17,
  "by_category": {
   "autonomous_vehicle": 136,
@@ -123,11 +123,11 @@
  },
  "by_source_language": {
   "unknown": 712,
-  "en": 48,
+  "en": 51,
   "ja": 24,
   "sv": 11,
   "de": 3,
   "zh": 2
  },
- "exported_at": "2026-11-29T16:39:18+00:00"
+ "exported_at": "2026-11-30T20:41:49+00:00"
 }
