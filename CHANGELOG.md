@@ -28,6 +28,7 @@ Data
 Data, 2026-12-01
 
 - `severity` lowered to `no_harm` where no source reports an injury: TMR-0177 (an alleged touch at a launch in Riyadh), TMR-0131 (a humanoid at a festival in China moved toward attendees and guards intervened; `incident_type` now `malfunction`) and TMR-0890 (an alleged touch in Cologne under police investigation; `incident_type` now `investigation`). TMR-0125 stays `minor_injury`: the sources report a bleeding nose and only a possible fracture.
+- TMR-0968 (Underåsgatan, Gothenburg, 23 October 2025): `incident_type` `malfunction` -> `collision`, new title and summary. On 2026-12-01 Transportstyrelsen released the operator's incident notice of 24 October 2025 and the supplier's undated, largely redacted investigation report: the autonomous bus touched the open rear door of a parked van, damaging the bus's front right lidar mount. Both documents are now sources of the case; the notice adds a timeline event. `severity` stays `property_damage`. Neither document states whether the automated system was driving.
 
 Data, 2026-11-27
 
