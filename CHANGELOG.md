@@ -25,6 +25,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-01
+
+- `severity` lowered to `no_harm` where no source reports an injury: TMR-0177 (an alleged touch at a launch in Riyadh), TMR-0131 (a humanoid at a festival in China moved toward attendees and guards intervened; `incident_type` now `malfunction`) and TMR-0890 (an alleged touch in Cologne under police investigation; `incident_type` now `investigation`). TMR-0125 stays `minor_injury`: the sources report a bleeding nose and only a possible fracture.
+
 Data, 2026-11-27
 
 - Eight cases from reports that trial permit holders filed with the Swedish Transport Agency (Transportstyrelsen), released to the register under the Swedish principle of public access on 2026-11-26: TMR-0961 to TMR-0966 and TMR-0968 with the new `origin` value `transportstyrelsen` (the source is a register page per document at themachinerecord.com/documents, with the agency's case number and the passages relied on; the files are not republished because they carry staff names), and TMR-0967, a press case (25 May 2026, Gothenburg) whose timeline adds the operator's internal investigation. `incident_type` on `transportstyrelsen` rows is coded from the reported event, since the document is the operator's account, not a regulatory action.
