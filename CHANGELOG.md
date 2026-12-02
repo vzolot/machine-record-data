@@ -25,6 +25,12 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-03
+
+- TMR-0976 merged into TMR-0948 as one event (its reference redirects): it restated the California DMV freeway order of 11 November 2026 and the Waymo recalls already in TMR-0948 and TMR-0954. Its three sources, French-language retellings of that coverage, moved to TMR-0948 and are not counted as independent.
+- TMR-0217 (Unitree H1, 1500-meter race, 15 August 2025): `severity` lowered from `minor_injury` to `no_harm`, no source reports an injury. The person knocked down was a human operator accompanying another team's robot, not a bystander; the remote-control handover is given as the likely cause, as its source does. Yicai added as a second, independent source; `location` now `Beijing, China`.
+- TMR-0975 (AmiGo pilot, eastern Switzerland, 10 November 2026) returned to the register. It had been withdrawn automatically on 2 December because the test vehicle was driven in manual mode; the event is recorded in the ASTRA overview of pilot trial events and the title states the manual mode.
+
 Data, 2026-12-01
 
 - `severity` lowered to `no_harm` where no source reports an injury: TMR-0177 (an alleged touch at a launch in Riyadh), TMR-0131 (a humanoid at a festival in China moved toward attendees and guards intervened; `incident_type` now `malfunction`) and TMR-0890 (an alleged touch in Cologne under police investigation; `incident_type` now `investigation`). TMR-0125 stays `minor_injury`: the sources report a bleeding nose and only a possible fracture.
