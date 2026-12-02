@@ -1,31 +1,31 @@
 {
- "total": 306,
- "events": 487,
- "sources": 803,
- "distinct_source_domains": 369,
+ "total": 310,
+ "events": 452,
+ "sources": 848,
+ "distinct_source_domains": 391,
  "sgo_links": 17,
  "by_category": {
-  "autonomous_vehicle": 136,
-  "industrial": 40,
+  "autonomous_vehicle": 140,
+  "industrial": 41,
   "humanoid": 29,
   "delivery": 24,
   "consumer": 24,
   "robot_arm": 18,
   "surgical": 17,
   "service": 8,
-  "other": 7,
+  "other": 6,
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 80,
+  "minor_injury": 77,
+  "property_damage": 69,
   "serious_injury": 67,
-  "property_damage": 66,
-  "no_harm": 62,
+  "no_harm": 66,
   "fatality": 31
  },
  "by_escalation_stage": {
-  "report": 185,
-  "investigation": 49,
+  "report": 190,
+  "investigation": 48,
   "follow_up": 31,
   "recall": 24,
   "lawsuit": 11,
@@ -38,11 +38,12 @@
   "nhtsa": 57,
   "osha": 39,
   "transportstyrelsen": 7,
+  "astra": 4,
   "cpsc": 3,
   "safetygate": 3
  },
  "by_company": {
-  "unattributed": 88,
+  "unattributed": 86,
   "Waymo": 82,
   "Tesla": 14,
   "Starship Technologies": 10,
@@ -63,6 +64,7 @@
   "Globus Medical": 2,
   "Figure AI": 2,
   "Honda": 2,
+  "Swiss Transit Lab": 2,
   "Navya": 2,
   "Adastec": 2,
   "Ocado": 1,
@@ -86,6 +88,7 @@
   "KUKA": 1,
   "Bear Robotics": 1,
   "Lifeward": 1,
+  "Ventra Ionia": 1,
   "Aiper": 1,
   "DoorDash": 1,
   "Qualcomm": 1,
@@ -100,7 +103,10 @@
   "Grab": 1,
   "BOLDLY": 1,
   "Tier IV": 1,
-  "Scania": 1
+  "Scania": 1,
+  "LOXO": 1,
+  "TGA Technische Gesellschaft Arbon": 1,
+  "Swiss Post": 1
  },
  "by_year": {
   "1979": 1,
@@ -119,15 +125,15 @@
   "2023": 18,
   "2024": 27,
   "2025": 69,
-  "2026": 104
+  "2026": 108
  },
  "by_source_language": {
   "unknown": 712,
-  "en": 51,
-  "ja": 24,
-  "sv": 11,
-  "de": 3,
-  "zh": 2
+  "en": 80,
+  "ja": 26,
+  "sv": 12,
+  "zh": 11,
+  "de": 7
  },
- "exported_at": "2026-11-30T20:41:49+00:00"
+ "exported_at": "2026-12-02T05:16:42+00:00"
 }
