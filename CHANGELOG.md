@@ -33,6 +33,7 @@ Data, 2026-12-03
 - TMR-0977 added: a driverless Waymo vehicle drove through the South Pearl Street Farmers Market in Denver during setup on 20 September 2026 (`malfunction`, `no_harm`), from KDVR and Denver7; both accounts of how it passed the barricades are given with attribution.
 - TMR-0978 added: NHTSA preliminary evaluation PE26003 into Avride's automated driving system, opened 6 May 2026 (`investigation`, stage `investigation`). The timeline event about it had been attached to TMR-0928 (a duck killed in Austin, March 2026) and moved here; TMR-0928 returns to stage `report`, is linked to Avride's Standing General Order report 31101-14654 and loses "resident says" from its title.
 - TMR-0960 (Starship robot and city bus, Tallinn, 26 October 2026): timeline event added from ERR of 29 October 2026 (the company's explanation, the bus operator's statement to the police); stage now `follow_up`.
+- TMR-0975: the operator is now named as in the ASTRA overview, Swiss Post Move AG (it was "Swiss Post"); title and robot model follow, the old reference redirects.
 
 Data, 2026-12-01
 
