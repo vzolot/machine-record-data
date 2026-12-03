@@ -25,6 +25,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-04
+
+- TMR-0037 (a humanoid fell during a Michael Jackson dance routine, Shenzhen, May 2026): `environment` `other` -> `retail`, the performance was at an event of the robot store Future Era. The timeline entry from SAYS described the same performance but read as a different robot: it now attributes the AGIBOT Expedition A3 identification to that article and notes that VnExpress and Livemint describe a Unitree robot.
+
 Data, 2026-12-03
 
 - TMR-0976 merged into TMR-0948 as one event (its reference redirects): it restated the California DMV freeway order of 11 November 2026 and the Waymo recalls already in TMR-0948 and TMR-0954. Its three sources, French-language retellings of that coverage, moved to TMR-0948 and are not counted as independent.
