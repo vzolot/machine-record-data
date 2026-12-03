@@ -5,7 +5,7 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-03T10:11:07+00:00",
+ "exported_at": "2026-12-03T10:11:58+00:00",
  "total": 312,
  "cases": [
   {
@@ -8044,10 +8044,10 @@
   },
   {
    "ref": "TMR-0975",
-   "url": "https://themachinerecord.com/case/a-reversing-vehicle-touched-a-swiss-post-amigo-test-vehicle-in-eastern-switzerla-0975",
-   "title": "A reversing vehicle touched a Swiss Post AmiGo test vehicle in eastern Switzerland while it was driven in manual mode, injuring someone",
+   "url": "https://themachinerecord.com/case/a-reversing-vehicle-touched-an-amigo-test-vehicle-of-swiss-post-move-ag-in-easte-0975",
+   "title": "A reversing vehicle touched an AmiGo test vehicle of Swiss Post Move AG in eastern Switzerland while it was driven in manual mode, injuring someone",
    "date_of_incident": "2026-11-10",
-   "company": "Swiss Post",
+   "company": "Swiss Post Move AG",
    "category": "autonomous_vehicle",
    "incident_type": "collision",
    "severity": "minor_injury",
@@ -8056,7 +8056,7 @@
    "sources": 1,
    "date_precision": "day",
    "environment": "street",
-   "robot_model": "AmiGo test vehicle (Swiss Post Move)",
+   "robot_model": "AmiGo test vehicle (Swiss Post Move AG)",
    "company_slug": "swiss-post",
    "summary": "On 10 November 2026 a conventional vehicle that was reversing touched a moving test vehicle of the AmiGo pilot trial in eastern Switzerland (cantons of St. Gallen and the two Appenzells), run by Swiss Post Move AG. The test vehicle was in manual mode with a safety driver at the wheel. According to an overview of pilot trial events that the Swiss Federal Roads Office (ASTRA) released under the Freedom of Information Act on 30 November 2026, there was personal injury and property damage and the police were called. The document does not say who was hurt or how badly.",
    "origin": "astra",
@@ -8066,7 +8066,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-12-01 09:48:02.567873+00",
-   "updated_at": "2026-12-02 22:56:12.798646+00"
+   "updated_at": "2026-12-03 09:53:57.650407+00"
   },
   {
    "ref": "TMR-0977",
