@@ -27,6 +27,7 @@ Data
 
 Data, 2026-12-04
 
+- `environment` set to `street` on four NHTSA cases the pipeline had left empty (TMR-0938 to TMR-0941), under the rule above. No published NHTSA case has an empty `environment` now.
 - Six NHTSA Standing General Order reports whose highest alleged injury is "Serious W/ Hospitalization" had not become cases, because the pipeline's severity table did not know that category name. They are now TMR-0980 to TMR-0985 (Waymo; Scottsdale, Las Vegas, Miami Beach, Los Angeles twice, Atlanta; June to October 2026), `serious_injury`. TMR-0983 (Los Angeles, Pico-Union, 2026-07-26) also carries two press reports and is dated to the day.
 - New case TMR-0979: a four-vehicle crash involving two stopped Waymo robotaxis in Phoenix on 2026-11-16, three people taken to hospital, one with life-threatening injuries (`serious_injury`, four local outlets).
 - TMR-0947 (Waymo and the Highway Patrol traffic break on I-280): stage `recall` -> `investigation`. The recall entry came from a CNBC article about recall 26E-086 that does not mention this incident and is already in TMR-0954. Four timeline entries that describe only the US-101 construction closure moved to TMR-0948; three repeats of the same articles removed.
