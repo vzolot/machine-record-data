@@ -27,6 +27,10 @@ Data
 
 Data, 2026-12-04
 
+- Six NHTSA Standing General Order reports whose highest alleged injury is "Serious W/ Hospitalization" had not become cases, because the pipeline's severity table did not know that category name. They are now TMR-0980 to TMR-0985 (Waymo; Scottsdale, Las Vegas, Miami Beach, Los Angeles twice, Atlanta; June to October 2026), `serious_injury`. TMR-0983 (Los Angeles, Pico-Union, 2026-07-26) also carries two press reports and is dated to the day.
+- New case TMR-0979: a four-vehicle crash involving two stopped Waymo robotaxis in Phoenix on 2026-11-16, three people taken to hospital, one with life-threatening injuries (`serious_injury`, four local outlets).
+- TMR-0947 (Waymo and the Highway Patrol traffic break on I-280): stage `recall` -> `investigation`. The recall entry came from a CNBC article about recall 26E-086 that does not mention this incident and is already in TMR-0954. Four timeline entries that describe only the US-101 construction closure moved to TMR-0948; three repeats of the same articles removed.
+- TMR-0978 (NHTSA PE26003, Avride): recall 26E-059 added (223 vehicles, received by NHTSA 2026-08-20); stage `investigation` -> `recall`, `units_affected` 223. NHTSA's recall record names PE26003 as the associated action.
 - TMR-0037 (a humanoid fell during a Michael Jackson dance routine, Shenzhen, May 2026): `environment` `other` -> `retail`, the performance was at an event of the robot store Future Era. The timeline entry from SAYS described the same performance but read as a different robot: it now attributes the AGIBOT Expedition A3 identification to that article and notes that VnExpress and Livemint describe a Unitree robot.
 
 Data, 2026-12-03
