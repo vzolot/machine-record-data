@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-05T16:43:57+00:00",
- "total": 324,
+ "exported_at": "2026-12-06T16:44:30+00:00",
+ "total": 323,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -487,7 +487,7 @@
    "severity": "fatality",
    "location": "Flat Rock, Michigan, USA",
    "escalation_stage": "report",
-   "sources": 1,
+   "sources": 3,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
@@ -500,7 +500,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-11-24 15:50:08.814797+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0024",
@@ -873,8 +873,8 @@
    "date_of_incident": "2025-01-27",
    "company": "Pet Pivot",
    "category": "consumer",
-   "incident_type": "injury",
-   "severity": "fatality",
+   "incident_type": "malfunction",
+   "severity": "property_damage",
    "location": "Bronx, New York, USA",
    "escalation_stage": "report",
    "sources": 1,
@@ -890,7 +890,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-07 07:25:50.521981+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0048",
@@ -929,7 +929,7 @@
    "severity": "no_harm",
    "location": "Atlanta, Georgia, USA",
    "escalation_stage": "recall",
-   "sources": 22,
+   "sources": 25,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -938,11 +938,11 @@
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
-   "units_affected": null,
+   "units_affected": 3067,
    "incident_reports": null,
-   "events": 6,
+   "events": 7,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-11-19 16:32:19.916592+00"
+   "updated_at": "2026-12-05 22:14:17.501804+00"
   },
   {
    "ref": "TMR-0050",
@@ -1032,8 +1032,8 @@
    "incident_type": "recall",
    "severity": "minor_injury",
    "location": "Europe",
-   "escalation_stage": "report",
-   "sources": 1,
+   "escalation_stage": "recall",
+   "sources": 2,
    "date_precision": "day",
    "environment": "hospital",
    "robot_model": "Hugo",
@@ -1044,9 +1044,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-07 07:25:51.320929+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0054",
@@ -1812,8 +1812,8 @@
    "incident_type": "injury",
    "severity": "minor_injury",
    "location": "San Francisco, California, USA",
-   "escalation_stage": "investigation",
-   "sources": 3,
+   "escalation_stage": "recall",
+   "sources": 6,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -1822,11 +1822,11 @@
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
-   "units_affected": null,
+   "units_affected": 258,
    "incident_reports": null,
-   "events": 2,
+   "events": 3,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-10-25 21:07:54.911463+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0091",
@@ -1968,8 +1968,8 @@
    "incident_type": "recall",
    "severity": "no_harm",
    "location": null,
-   "escalation_stage": "report",
-   "sources": 1,
+   "escalation_stage": "recall",
+   "sources": 2,
    "date_precision": "day",
    "environment": "home",
    "robot_model": "Roomba Auto-Emptying Dock",
@@ -1980,9 +1980,9 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-07 07:25:56.982833+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0097",
@@ -2098,8 +2098,8 @@
    "incident_type": "recall",
    "severity": "no_harm",
    "location": null,
-   "escalation_stage": "report",
-   "sources": 1,
+   "escalation_stage": "recall",
+   "sources": 3,
    "date_precision": "day",
    "environment": "hospital",
    "robot_model": "Senhance",
@@ -2108,11 +2108,11 @@
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
-   "units_affected": null,
+   "units_affected": 21,
    "incident_reports": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-07 07:25:57.636386+00"
+   "updated_at": "2026-12-06 06:49:43.288041+00"
   },
   {
    "ref": "TMR-0102",
@@ -2581,32 +2581,6 @@
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
    "updated_at": "2026-10-25 21:07:54.911463+00"
-  },
-  {
-   "ref": "TMR-0124",
-   "url": "https://themachinerecord.com/case/zoox-issued-a-voluntary-software-recall-for-258-vehicles-equipped-with-autonomou-0124",
-   "title": "Zoox issued a voluntary software recall for 258 vehicles equipped with autonomous driving software released before November 5, 2024, following two incidents in which motorcyclists collided with the rear of Zoox-equipped Toyota Highlanders that were operating with their autonomous systems engaged.",
-   "date_of_incident": "2025-03-19",
-   "company": "Zoox",
-   "category": "autonomous_vehicle",
-   "incident_type": "recall",
-   "severity": "minor_injury",
-   "location": null,
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "street",
-   "robot_model": null,
-   "company_slug": "zoox",
-   "summary": "Zoox issued a voluntary software recall for 258 vehicles equipped with autonomous driving software released before November 5, 2024, following two incidents in which motorcyclists collided with the rear of Zoox-equipped Toyota Highlanders that were operating with their autonomous systems engaged.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-22 07:32:52.357688+00"
   },
   {
    "ref": "TMR-0125",
@@ -6068,8 +6042,8 @@
   },
   {
    "ref": "TMR-0768",
-   "url": "https://themachinerecord.com/case/zoox-recalled-software-on-all-105-robotaxis-after-one-vehicle-drove-into-an-acti-0768",
-   "title": "Zoox recalled software on all 105 robotaxis after one vehicle drove into an active fire scene obscured by heavy smoke in Las Vegas on June 20, 2026.",
+   "url": "https://themachinerecord.com/case/zoox-recalled-automated-driving-software-on-105-robotaxis-after-one-vehicle-drov-0768",
+   "title": "Zoox recalled automated driving software on 105 robotaxis after one vehicle drove into an active fire scene obscured by heavy smoke in Las Vegas on June 20, 2026.",
    "date_of_incident": "2026-06-20",
    "company": "Zoox",
    "category": "autonomous_vehicle",
@@ -6077,20 +6051,20 @@
    "severity": "no_harm",
    "location": "Las Vegas, Nevada",
    "escalation_stage": "recall",
-   "sources": 23,
+   "sources": 25,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
    "company_slug": "zoox",
-   "summary": "On June 20, 2026, a Zoox robotaxi with no passengers on board encountered heavy smoke obscuring an active emergency fire scene in Las Vegas that had not been cordoned off with cones. The vehicle braked hard while attempting to steer away and came to a stop; a Zoox teleoperator then took remote control and reversed the vehicle out, after which first responders placed cones to block off two of three travel lanes. No injuries were reported. Zoox notified NHTSA on July 8 and issued a software recall covering its entire fleet of 105 robotaxis to enhance smoke detection capability.",
+   "summary": "On June 20, 2026, a Zoox robotaxi with no passengers on board encountered heavy smoke obscuring an active emergency fire scene in Las Vegas that had not been cordoned off with cones. The vehicle braked hard while attempting to steer away and came to a stop; a Zoox teleoperator then took remote control and reversed the vehicle out, after which first responders placed cones to block off two of three travel lanes. No injuries were reported. Zoox notified NHTSA of the recall on July 8; the recall covers the automated driving software on 105 robotaxis and improves smoke detection.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
-   "units_affected": null,
+   "units_affected": 105,
    "incident_reports": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-09-15 07:37:23.372723+00",
-   "updated_at": "2026-10-25 21:07:54.911463+00"
+   "updated_at": "2026-12-06 16:07:36.36727+00"
   },
   {
    "ref": "TMR-0770",

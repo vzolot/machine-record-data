@@ -1,11 +1,11 @@
 {
- "total": 324,
- "events": 495,
- "sources": 897,
- "distinct_source_domains": 410,
+ "total": 323,
+ "events": 500,
+ "sources": 910,
+ "distinct_source_domains": 418,
  "sgo_links": 17,
  "by_category": {
-  "autonomous_vehicle": 154,
+  "autonomous_vehicle": 153,
   "industrial": 41,
   "humanoid": 29,
   "delivery": 24,
@@ -18,23 +18,23 @@
  },
  "by_severity": {
   "serious_injury": 78,
-  "minor_injury": 78,
-  "property_damage": 69,
+  "minor_injury": 77,
+  "property_damage": 70,
   "no_harm": 68,
-  "fatality": 31
+  "fatality": 30
  },
  "by_escalation_stage": {
-  "report": 202,
-  "investigation": 47,
+  "report": 198,
+  "investigation": 46,
   "follow_up": 32,
-  "recall": 25,
+  "recall": 29,
   "lawsuit": 12,
   "criminal_charge": 3,
   "regulator": 2,
   "settlement": 1
  },
  "by_origin": {
-  "news": 200,
+  "news": 199,
   "nhtsa": 68,
   "osha": 39,
   "transportstyrelsen": 7,
@@ -48,8 +48,8 @@
   "Tesla": 14,
   "Unitree Robotics": 11,
   "Starship Technologies": 10,
-  "Zoox": 9,
   "Cruise": 9,
+  "Zoox": 8,
   "Intuitive Surgical": 7,
   "Avride": 6,
   "Coco Robotics": 4,
@@ -124,12 +124,12 @@
   "2022": 10,
   "2023": 19,
   "2024": 29,
-  "2025": 70,
+  "2025": 69,
   "2026": 117
  },
  "by_source_language": {
   "unknown": 723,
-  "en": 112,
+  "en": 125,
   "ja": 26,
   "zh": 12,
   "sv": 12,
@@ -138,5 +138,5 @@
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-05T16:43:57+00:00"
+ "exported_at": "2026-12-06T16:44:30+00:00"
 }
