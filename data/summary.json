@@ -1,18 +1,18 @@
 {
  "total": 323,
- "events": 508,
- "sources": 926,
- "distinct_source_domains": 427,
+ "events": 511,
+ "sources": 934,
+ "distinct_source_domains": 431,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 153,
   "industrial": 41,
   "humanoid": 29,
-  "delivery": 24,
+  "delivery": 25,
   "consumer": 24,
   "robot_arm": 18,
   "surgical": 17,
-  "service": 8,
+  "service": 7,
   "other": 6,
   "warehouse_amr": 3
  },
@@ -26,10 +26,10 @@
  "by_escalation_stage": {
   "report": 195,
   "investigation": 46,
-  "follow_up": 32,
+  "follow_up": 31,
   "recall": 29,
   "lawsuit": 12,
-  "criminal_charge": 4,
+  "criminal_charge": 5,
   "regulator": 2,
   "fine": 2,
   "settlement": 1
@@ -45,7 +45,7 @@
  },
  "by_company": {
   "Waymo": 94,
-  "unattributed": 85,
+  "unattributed": 84,
   "Tesla": 14,
   "Unitree Robotics": 11,
   "Starship Technologies": 10,
@@ -53,7 +53,7 @@
   "Zoox": 8,
   "Intuitive Surgical": 7,
   "Avride": 6,
-  "Coco Robotics": 4,
+  "Coco Robotics": 5,
   "Boston Dynamics": 4,
   "Amazon": 3,
   "iRobot": 3,
@@ -129,15 +129,16 @@
   "2026": 117
  },
  "by_source_language": {
-  "unknown": 723,
-  "en": 141,
+  "unknown": 724,
+  "en": 146,
   "ja": 26,
   "zh": 12,
   "sv": 12,
   "de": 7,
   "fr": 3,
+  "el": 2,
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-07T21:15:49+00:00"
+ "exported_at": "2026-12-08T19:56:39+00:00"
 }
