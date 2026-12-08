@@ -25,6 +25,57 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-08
+
+- TMR-0034 merged into TMR-0219 as one event (its reference redirects): both recorded the dancing humanoid robot at the Haidilao restaurant at Main Street Cupertino, California; "China" in TMR-0034 came from a retelling of social media posts. TMR-0219: `date_of_incident` 2026-03-20 (the date of an article) -> March 2026 (month precision), no source gives the day; the summary now carries Haidilao's statement to NBC News that the robot was not malfunctioning, the different account reported via The Mercury News, and the robot's model as TechCrunch's identification; NBC News and TechCrunch added as sources; `disputed` set.
+- TMR-0967: the Teknikveckan timeline entry said only that no one was reported injured; it now adds that Vy's later investigation says passengers went to emergency care on their own initiative to be checked.
+- TMR-0777: no longer merged into TMR-0159; published again as a separate case that records only the Coco Robotics incident (bus shelter at North Avenue and Larrabee Street, Old Town, Chicago, 24 March 2026); new title, summary, slug and location; sources Block Club Chicago, ABC7 Chicago and Fox Business.
+- TMR-0159: `date_of_incident` 2026-03-23 (the date of the first article) -> 2026-03-22; summary written; a duplicate timeline entry for the ABC7 Chicago article removed and the remaining one dated 25 March 2026.
+- TMR-0169: title and summary rewritten from the HSENI press release of 21 March 2019 (new slug); the Belfast Live timeline entry reworded.
+- TMR-0011: CBS Austin report of 2 October 2025 (published by KABB) added as a second independent source, with a timeline entry.
+- TMR-0005: the Nj.com timeline entry reworded without the name of the injured cyclist.
+- TMR-0156: `escalation_stage` report -> criminal_charge: timeline entry for the verdict of the three-judge misdemeanour court in Alexandroupolis of 10 June 2026 (three of eight defendants convicted of negligent homicide by omission); sources Voria.gr and Eleftheri Thraki added; title and summary no longer say the man was "reaching inside the bin", which the source does not state.
+- TMR-0119: title and summary said California regulators revoked Cruise's robotaxi permits; corrected to say California's DMV suspended Cruise's driverless permits (DMV statement of 24 October 2023). A Guardian timeline entry that spoke of a "revocation" reworded.
+
+Data, 2026-12-07
+
+- TMR-0090: `date_of_incident` 2024-05-13 -> April 2024 (month precision); the case covers two crashes, so the title and summary no longer say "in San Francisco" and the location lists San Francisco and Spring Valley, Nevada; SGO reports 30610-7589 and 30610-7578 linked as probable (an inference, stated in the summary); timeline entries added for the opening of NHTSA investigation PE24015 (10 May 2024) and for its closure (press reports of 3 and 4 April 2025).
+- TMR-0768: timeline entry added for Zoox's notification to NHTSA on 25 June 2026; Automotive World added as a source.
+- TMR-0157: `date_of_incident` 2016-07-07 -> 2016-07-08 (the robot was used in the early hours of 8 July); sources CBS News and PBS NewsHour added.
+- TMR-0167: `date_of_incident` 2025-05-26 (the day of the sentence) -> 2019-02-15; fine entry added from the Health and Safety Authority press release of 26 May 2025; `escalation_stage` report -> fine, `stage_evidence` document; Kildare Nationalist added as a source.
+- TMR-0169: `date_of_incident` 2019-03-22 (the date of an article) -> 2016-08-11; location Lurgan; fine entry added from the HSENI press release of 21 March 2019; `escalation_stage` report -> fine, `stage_evidence` document; Irish News added as a source.
+- TMR-0020: three timeline entries added (company convicted of corporate manslaughter 14 January 2022, owner convicted 24 April 2023, sentence reported 18 June 2023); `escalation_stage` report -> criminal_charge; Health and Safety Matters added as a source.
+- TMR-0020: withdrawn automatically on 7 December 2026 as "source went dead" after the publisher moved the Health and Safety Matters article; the source address is corrected and the case is published again. The sentence entry is dated 9 June 2023 (was the report's date, 18 June 2023). Kingsley Napley and Yorkshire Post added as sources, not counted as independent.
+- TMR-0090: the closure of NHTSA investigation PE24015 is dated 31 March 2025 from NHTSA's own investigation record (was 3 April 2025, the first press report); the record and the closing resume added as sources.
+
+Data, 2026-12-06
+
+- TMR-0049: a July 2026 timeline entry that presented the December 2025 recall of 3,067 vehicles as a new recall removed (its source, a review article, stays in the source list); the recall is now a December 2025 entry sourced to NHTSA record 25E-084, `units_affected` 3067; the NTSB preliminary report of 3 March 2026 (HWY26FH007) on the 12 January 2026 incident in Austin added to the timeline.
+- TMR-0047: `severity` fatality -> property_damage, `incident_type` injury -> malfunction. Severity records the worst outcome to a person; the animal that died is coded as property damage.
+- TMR-0023: two independent sources added (Guinness World Records, Computer History Museum); the name of the worker who died removed from the working texts of the case.
+- TMR-0124 merged into TMR-0090: the Zoox recall of 258 vehicles (NHTSA 25E-019, 14 March 2025) is the outcome of investigation PE24015, which TMR-0090 follows. TMR-0090: recall entry added, `units_affected` 258, `escalation_stage` investigation -> recall; a wrong automatic link to SGO report 30610-7819 rejected.
+- TMR-0101: recall entry added (FDA Class I, recall Z-0170-2024, 15 September 2023), `units_affected` 21, `escalation_stage` report -> recall.
+- TMR-0053: recall entry added (field safety corrective action FA1492, listed by the UK MHRA on 10 June 2025), `escalation_stage` report -> recall.
+- TMR-0096: recall entry added (Health Canada RA-74597, 21 December 2020), `escalation_stage` report -> recall.
+- TMR-0768: "all 105 robotaxis" and "entire fleet of 105" removed from the title and summary (the NHTSA recall record gives 105 potentially affected vehicles and does not state the size of the fleet); recall entry added (NHTSA 26E-044, received 10 July 2026), `units_affected` 105.
+
+Data, 2026-12-05
+
+- TMR-0118: linked to NHTSA SGO reports 30412-6144 and 540-6148 (the operator's and the manufacturer's copy of the same crash report); six links to other August 2023 crashes rejected. The summary now records that the report lists the highest injury severity as Serious, while the case keeps `minor_injury` on Cruise's statement at the time.
+- TMR-0162: linked to SGO reports 30412-6051 and 540-6057 as probable; six links to other crashes rejected.
+- TMR-0119: the manufacturer's copy 540-6400 of SGO report 30412-6395 linked.
+- TMR-0954: a timeline entry about the California DMV freeway ban moved to TMR-0948; two repeats of one article and an entry from a news feed that gave "about 4,400" vehicles removed (NHTSA's records list 4,488 for each recall); one entry reworded to match its article.
+- TMR-0947: a recall entry that belongs to TMR-0954 removed again; `escalation_stage` back from `recall` to `investigation`.
+- TMR-0038: `location` China -> United States (China was the maker's country); `date_of_incident` 2025-11-05 (day) -> 2025-10 (month), the earliest dated copy of the footage being 31 October 2025; title and summary rewritten, the man slipping is now attributed to the one report that says so; three sources added.
+- TMR-0987..TMR-0991: five cases added from archive NHTSA SGO reports with reported severity Serious that had never become cases: 30270-6579 (Waymo, San Francisco, 3 November 2023, with ABC7 News), 30270-7681 (Waymo, Los Angeles, 13 May 2024, with ABC7; `minor_injury` on the CHP's account, the reported severity is recorded in the summary), 30270-8968 (Waymo, San Francisco, October 2024), 30270-10112 (Waymo, Chandler, Arizona, February 2025) and 30412-2588 with the manufacturer's copy 540-2590 (Cruise, San Francisco, March 2022).
+- TMR-0770: three press sources added to the NHTSA report; `date_of_incident` 2026-08 (month) -> 2026-08-07 (day), `location` Maple Avenue, Dallas; title and summary rewritten, the redacted narrative is no longer used as the summary.
+- TMR-0218: second independent source added; `date_of_incident` 2026-03-25 -> 2026-03-21 (the earlier value was the date of an article).
+- TMR-0133: two sources added; `company` set to Unitree Robotics, both name the G1; `date_of_incident` 2025-12-29 (day) -> 2025-12 (month); title and summary rewritten.
+- TMR-0029: second independent source added; `date_of_incident` 2026-07-17 -> 2026-07-16; `location` now names the venue.
+- TMR-0011: lawsuit entry added to the timeline (filed in Travis County in September 2025); `escalation_stage` report -> lawsuit; the summary gives the claim as the complaint's and carries Avride's denial.
+- TMR-0005: two independent sources added; summary rewritten. No lawsuit entry yet: the court docket could not be read.
+- TMR-0037: `date_of_incident` 2026-05-20 (day) -> 2026-05 (month), no source dates the performance; `escalation_stage` follow_up -> report, the second article retells the same video.
+
 Data, 2026-12-04
 
 - `environment` set to `street` on four NHTSA cases the pipeline had left empty (TMR-0938 to TMR-0941), under the rule above. No published NHTSA case has an empty `environment` now.
