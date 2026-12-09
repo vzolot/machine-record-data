@@ -10,6 +10,7 @@ Vocabulary and rules, following the pilot
 
 - `incident_type` on rows from regulator documents is the type of the document: `collision` for NHTSA, `investigation` for OSHA, `recall` for CPSC and Safety Gate. The harm is in `severity`.
 - `severity` of a case built on a court filing is what the filing alleges. A unit that catches fire is `property_damage` only when something other than the unit was damaged.
+- `severity` records the outcome to a person: harm to an animal is `property_damage`, and the `injury` and `fatality` incident types are for people only (added 2026-12-09).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
