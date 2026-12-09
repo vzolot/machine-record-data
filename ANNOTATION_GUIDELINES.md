@@ -79,6 +79,8 @@ The worst outcome to a person the sources establish. `no_harm` < `property_damag
 
 Two conventions the first inter-rater pilot showed were missing. A case built on a court filing takes the severity the filing alleges; the `lawsuit` stage already marks it as an allegation, and coding every complaint as `no_harm` would empty the field. A unit that catches fire or overheats is `property_damage` only when the sources report damage to something other than the unit itself; a recall after fires contained to the device is `no_harm` with `incident_type = recall` or `fire`.
 
+Harm to an animal is coded as `property_damage`, never as an injury or a fatality: severity records the outcome to a person. The `injury` and `fatality` incident types are likewise for people only.
+
 ### `environment` (closed set)
 
 Where the machine was operating: `street` (roads, sidewalks, parking, public space outdoors), `factory`, `warehouse`, `home`, `hospital`, `retail`, `venue` (events, sports halls, exhibitions, gyms, stages, festivals), `other`. Every NHTSA-origin row is `street`. Rows from OSHA inspection records are left empty until the record says whether the workplace was a factory or a warehouse.
