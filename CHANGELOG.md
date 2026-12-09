@@ -26,6 +26,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-09
+
+- Four cases added from fatality investigations of the NIOSH FACE program and state FACE programs (`origin` `niosh_face`, a new value; `incident_type` `investigation`, `severity` `fatality`, stage `investigation`): TMR-0993 (FACE 84-20, Michigan, 21 July 1984, die cast operator pinned by a Unimate robot), TMR-0994 (Nebraska FACE 99NE017, 8 June 1999, robotic platform of a boxed-meat handling system), TMR-0995 (MIFACE 01MI002, Michigan, 19 January 2001, gantry robot on an injection molding machine) and TMR-0996 (Washington State FACE 71-171-2018, 9 December 2015, driverless laser guided forklift). FACE reports name neither the employer nor the worker, so the company is empty and the location is the state.
+
 Data, 2026-12-08
 
 - TMR-0034 merged into TMR-0219 as one event (its reference redirects): both recorded the dancing humanoid robot at the Haidilao restaurant at Main Street Cupertino, California; "China" in TMR-0034 came from a retelling of social media posts. TMR-0219: `date_of_incident` 2026-03-20 (the date of an article) -> March 2026 (month precision), no source gives the day; the summary now carries Haidilao's statement to NBC News that the robot was not malfunctioning, the different account reported via The Mercury News, and the robot's model as TechCrunch's identification; NBC News and TechCrunch added as sources; `disputed` set.
