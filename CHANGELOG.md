@@ -26,6 +26,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-10
+
+- TMR-0897 (Waymo recall of 3,791 robotaxis after the San Antonio flood) was withdrawn automatically on 10 December for a few hours and is back unchanged. One of its 14 sources went offline, and because the pipeline's automatic publication switch was off at the time, the re-check refused the case without weighing its evidence; thirteen sources are online. The Disputed mark on TMR-0987, TMR-0988 and TMR-0996 was set in error by the automatic re-check and is removed: for the two Waymo cases it compared the press report with text stored under the shared NHTSA source that belongs to another crash report, and for TMR-0996 it listed no disagreement at all.
+
 Data, 2026-12-09
 
 - Four cases added from fatality investigations of the NIOSH FACE program and state FACE programs (`origin` `niosh_face`, a new value; `incident_type` `investigation`, `severity` `fatality`, stage `investigation`): TMR-0993 (FACE 84-20, Michigan, 21 July 1984, die cast operator pinned by a Unimate robot), TMR-0994 (Nebraska FACE 99NE017, 8 June 1999, robotic platform of a boxed-meat handling system), TMR-0995 (MIFACE 01MI002, Michigan, 19 January 2001, gantry robot on an injection molding machine) and TMR-0996 (Washington State FACE 71-171-2018, 9 December 2015, driverless laser guided forklift). FACE reports name neither the employer nor the worker, so the company is empty and the location is the state.
