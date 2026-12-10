@@ -8,6 +8,8 @@ One case is one real-world event: something that happened at a time and a place 
 
 Out of scope: product launches, demos that went as planned, funding news, opinion pieces, fiction, military and police robots in combat use, and anything where no physical machine was involved.
 
+A surgical case is in scope when a source or a court document ties the harm to the machine or to the robotic procedure itself: a malfunction, a defect, an injury by the instruments, or harm that arose during the operation (its length, the patient's positioning, monitoring). Harm attributed to care before or after a robotic procedure (medication, a missed diagnosis, a late transfer) is out of scope, even when the operation was robotic.
+
 ## What counts as an incident
 
 An event counts when a person, a vehicle or a piece of property was affected, or when a regulator, a court or a manufacturer acted (investigation, recall, lawsuit, fine, settlement). An event with `severity = no_harm` is kept only when `incident_type` is one of the acting or failing types: collision, malfunction, near_miss, fire, recall, investigation, lawsuit, settlement, fine, citation, runaway, entrapment. "No harm" plus "injury" is a contradiction and is rejected.

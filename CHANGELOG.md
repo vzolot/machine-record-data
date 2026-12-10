@@ -11,6 +11,7 @@ Vocabulary and rules, following the pilot
 - `incident_type` on rows from regulator documents is the type of the document: `collision` for NHTSA, `investigation` for OSHA, `recall` for CPSC and Safety Gate. The harm is in `severity`.
 - `severity` of a case built on a court filing is what the filing alleges. A unit that catches fire is `property_damage` only when something other than the unit was damaged.
 - `severity` records the outcome to a person: harm to an animal is `property_damage`, and the `injury` and `fatality` incident types are for people only (added 2026-12-09).
+- Scope of surgical cases: in scope when a source or a court document ties the harm to the machine or to the robotic procedure itself; harm attributed to care before or after a robotic procedure is out of scope (added 2026-12-10).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -28,6 +29,9 @@ Data
 
 Data, 2026-12-10
 
+- TMR-0018 (Penukonda, India) withdrawn: it names a company and reports a death on a single news source, where the rule asks for three independent sources or an official document; searches in English and Telugu found no second report. It returns if such sources appear.
+- TMR-0044 (New London, Connecticut) withdrawn as out of scope: its only source describes a lawsuit about anticoagulant dosing, a missed bleed and a late transfer after a robotic operation, and reports no malfunction of the machine and no injury by its instruments (see the scope rule for surgical cases above).
+- TMR-0168 rebuilt on sources that were read: the sentencing remarks R v Gallaher (JTI) Limited [2012] NICC 32, the trade journal SHP (30 October 2012, archived copy) and 4ni.co.uk (26 July 2011). `date_of_incident` 2013-12-04 (the date of a newspaper article) -> 2011-07-25; location Ballymena, Northern Ireland; company Gallaher Ltd (JTI); new title and summary (a maintenance engineer, the unsupported arm of a robotic palletiser); timeline entries for 26 July 2011, 26 October 2012 (`fine`) and 30 October 2012; stage `report` -> `fine` on the court document. The entry that rested on a Belfast Telegraph article nobody could open is removed; the article stays in the source list, not counted. The sentencing remarks do not describe the machine, so that account is attributed to SHP.
 - TMR-0897 (Waymo recall of 3,791 robotaxis after the San Antonio flood) was withdrawn automatically on 10 December for a few hours and is back unchanged. One of its 14 sources went offline, and because the pipeline's automatic publication switch was off at the time, the re-check refused the case without weighing its evidence; thirteen sources are online. The Disputed mark on TMR-0987, TMR-0988 and TMR-0996 was set in error by the automatic re-check and is removed: for the two Waymo cases it compared the press report with text stored under the shared NHTSA source that belongs to another crash report, and for TMR-0996 it listed no disagreement at all.
 
 Data, 2026-12-09
