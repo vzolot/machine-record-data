@@ -12,6 +12,7 @@ Vocabulary and rules, following the pilot
 - `severity` of a case built on a court filing is what the filing alleges. A unit that catches fire is `property_damage` only when something other than the unit was damaged.
 - `severity` records the outcome to a person: harm to an animal is `property_damage`, and the `injury` and `fatality` incident types are for people only (added 2026-12-09).
 - Scope of surgical cases: in scope when a source or a court document ties the harm to the machine or to the robotic procedure itself; harm attributed to care before or after a robotic procedure is out of scope (added 2026-12-10).
+- Manual driving: an automated vehicle driven by hand by a person at the wheel is out of scope unless a source says the automated driving system was engaged at the moment or within the 30 seconds before it, or that the event arose from the handover itself; remote driving through the operator's system stays in scope, and a case whose mode no source states stays with that said in its summary (added 2026-12-11).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
