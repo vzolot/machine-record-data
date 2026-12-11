@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-09T22:59:24+00:00",
- "total": 327,
+ "exported_at": "2026-12-11T00:56:49+00:00",
+ "total": 325,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -371,32 +371,6 @@
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
    "updated_at": "2026-10-25 21:07:54.911463+00"
-  },
-  {
-   "ref": "TMR-0018",
-   "url": "https://themachinerecord.com/case/a-22-year-old-trainee-engineer-was-fatally-injured-after-being-caught-in-a-robot-0018",
-   "title": "A 22-year-old trainee engineer was fatally injured after being caught in a robotic arm at NPH Industries, a Kia ancillary unit in Penukonda, Andhra Pradesh.",
-   "date_of_incident": "2026-05-08",
-   "company": null,
-   "category": "robot_arm",
-   "incident_type": "fatality",
-   "severity": "fatality",
-   "location": "Penukonda, Andhra Pradesh, India",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "factory",
-   "robot_model": null,
-   "company_slug": null,
-   "summary": "A 22-year-old trainee engineer was fatally injured after being caught in a robotic arm at NPH Industries, a Kia ancillary unit in Penukonda, Andhra Pradesh.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-11-12 13:29:38.912735+00"
   },
   {
    "ref": "TMR-0019",
@@ -787,32 +761,6 @@
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
    "updated_at": "2026-11-20 21:18:43.493342+00"
-  },
-  {
-   "ref": "TMR-0044",
-   "url": "https://themachinerecord.com/case/a-71-year-old-man-died-on-june-26-2022-after-undergoing-robotic-surgery-to-remov-0044",
-   "title": "A 71-year-old man died on June 26, 2022, after undergoing robotic surgery to remove prostate cancer at Lawrence + Memorial Hospital in New London on June 3, 2022, with a lawsuit alleging the hospital lacked the resources to safely perform the procedure and failed to transfer him sooner to a major medical center.",
-   "date_of_incident": "2022-06-03",
-   "company": null,
-   "category": "surgical",
-   "incident_type": "lawsuit",
-   "severity": "fatality",
-   "location": "New London, Connecticut, USA",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "hospital",
-   "robot_model": null,
-   "company_slug": null,
-   "summary": "A 71-year-old man died on June 26, 2022, after undergoing robotic surgery to remove prostate cancer at Lawrence + Memorial Hospital in New London on June 3, 2022, with a lawsuit alleging the hospital lacked the resources to safely perform the procedure and failed to transfer him sooner to a major medical center.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-11-12 16:18:03.451866+00"
   },
   {
    "ref": "TMR-0046",
@@ -3494,29 +3442,29 @@
   },
   {
    "ref": "TMR-0168",
-   "url": "https://themachinerecord.com/case/a-worker-was-crushed-to-death-under-a-robotic-arm-0168",
-   "title": "A worker was crushed to death under a robotic arm.",
-   "date_of_incident": "2013-12-04",
-   "company": null,
+   "url": "https://themachinerecord.com/case/a-maintenance-engineer-died-after-the-unsupported-arm-of-a-robotic-palletiser-fe-0168",
+   "title": "A maintenance engineer died after the unsupported arm of a robotic palletiser fell on him during repair work at the Gallaher (JTI) cigarette factory in Ballymena, Northern Ireland.",
+   "date_of_incident": "2011-07-25",
+   "company": "Gallaher Ltd (JTI)",
    "category": "robot_arm",
    "incident_type": "fatality",
    "severity": "fatality",
-   "location": null,
-   "escalation_stage": "report",
-   "sources": 1,
+   "location": "Ballymena, Northern Ireland, UK",
+   "escalation_stage": "fine",
+   "sources": 4,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
-   "company_slug": null,
-   "summary": "A worker was crushed to death under a robotic arm.",
+   "company_slug": "gallaher",
+   "summary": "On 25 July 2011 a maintenance engineer was repairing a robotic palletiser at the Gallaher cigarette factory in Ballymena, Northern Ireland, owned by Japan Tobacco International, when the unsupported robot arm, weighing about a quarter of a tonne, dropped onto him, according to the trade journal SHP. He died four days later. The Health and Safety Executive for Northern Ireland investigated and, SHP reports, found no risk assessment, no maintenance manual and untrained staff. Gallaher (JTI) Ltd pleaded guilty to two counts under the Health and Safety at Work (Northern Ireland) Order 1978 and on 26 October 2012 was fined 75,000 pounds on each count, 150,000 pounds in total, plus costs (R v Gallaher (JTI) Limited [2012] NICC 32). The published sentencing remarks do not describe the machine; the account of the robotic palletiser comes from SHP.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 1,
+   "events": 3,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-09-07 07:26:06.237722+00"
+   "updated_at": "2026-12-10 12:34:54.620036+00"
   },
   {
    "ref": "TMR-0169",
@@ -6402,7 +6350,7 @@
    "incident_reports": 1,
    "events": 3,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-11-19 14:01:01.396151+00"
+   "updated_at": "2026-12-10 12:09:38.431556+00"
   },
   {
    "ref": "TMR-0898",
@@ -8295,12 +8243,12 @@
    "summary": "At about 10:40 p.m. on Friday 3 November 2023, a car being pursued by the California Highway Patrol crashed at Folsom and 11th streets in San Francisco. According to Waymo's crash report to NHTSA under the Standing General Order (report 30270-6579), a driverless Waymo robotaxi and a passenger car beside it had entered the intersection on a green light when a car ran the red light and struck both of them; that car then struck pedestrians who had been standing on the sidewalk at the corner. ABC7 News reported, citing the CHP, that officers had been chasing a silver sedan from the Bay Bridge, that it hit two cars, one of them a Waymo carrying passengers, and that no one in the Waymo was hurt. Two pedestrians were taken to hospital, one with major injuries and one with minor injuries; the driver of the pursued car was also taken to hospital, and a passenger in one of the cars that were hit was injured and declined hospital care. Waymo's report lists the highest injury severity as Serious, says all three vehicles were towed and names the CHP as the investigating agency.",
    "origin": "nhtsa",
    "stage_evidence": "document",
-   "disputed": true,
+   "disputed": false,
    "units_affected": null,
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-12-05 16:15:19.708863+00",
-   "updated_at": "2026-12-07 08:11:46.825146+00"
+   "updated_at": "2026-12-10 12:09:38.431556+00"
   },
   {
    "ref": "TMR-0988",
@@ -8321,12 +8269,12 @@
    "summary": "A little before 1 a.m. on Monday 13 May 2024, a passenger car struck a Waymo vehicle from behind in the eastbound lanes of the 10 Freeway near Bundy Drive in West Los Angeles. The Waymo was in autonomous mode with a test driver in the driver's seat, according to Waymo's crash report to NHTSA under the Standing General Order (report 30270-7681). The report says a car approaching at a high rate of speed hit the rear left corner of the Waymo and then the center median, after which the test driver took manual control and stopped on the right-hand shoulder. ABC7 reported, citing the California Highway Patrol, that the person in the Waymo and the driver of the other car had mild to moderate injuries, that speed was believed to be a factor and that authorities could not say which vehicle was at fault. Waymo said its autonomous specialist reported back pain and was taken to a medical facility by ambulance, and that the other vehicle was traveling at about 86 mph in a 65 mph zone. Waymo's report lists the highest injury severity as Serious, updated from Unknown after Waymo received notice of an allegation of injury; this case is recorded as a minor injury on the CHP's account.",
    "origin": "nhtsa",
    "stage_evidence": "document",
-   "disputed": true,
+   "disputed": false,
    "units_affected": null,
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-12-05 16:15:19.708863+00",
-   "updated_at": "2026-12-07 08:11:54.026647+00"
+   "updated_at": "2026-12-10 12:09:38.431556+00"
   },
   {
    "ref": "TMR-0989",
@@ -8508,7 +8456,7 @@
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2026-12-09 07:48:33.671112+00"
+   "updated_at": "2026-12-10 12:09:38.431556+00"
   }
  ]
 }

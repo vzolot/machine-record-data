@@ -1,8 +1,8 @@
 {
- "total": 327,
+ "total": 325,
  "events": 517,
- "sources": 940,
- "distinct_source_domains": 433,
+ "sources": 941,
+ "distinct_source_domains": 434,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 153,
@@ -10,8 +10,8 @@
   "humanoid": 29,
   "delivery": 25,
   "consumer": 24,
-  "robot_arm": 20,
-  "surgical": 17,
+  "robot_arm": 19,
+  "surgical": 16,
   "service": 7,
   "other": 6,
   "warehouse_amr": 4
@@ -21,21 +21,21 @@
   "minor_injury": 77,
   "property_damage": 70,
   "no_harm": 68,
-  "fatality": 34
+  "fatality": 32
  },
  "by_escalation_stage": {
-  "report": 195,
+  "report": 192,
   "investigation": 50,
   "follow_up": 31,
   "recall": 29,
   "lawsuit": 12,
   "criminal_charge": 5,
+  "fine": 3,
   "regulator": 2,
-  "fine": 2,
   "settlement": 1
  },
  "by_origin": {
-  "news": 199,
+  "news": 197,
   "nhtsa": 68,
   "osha": 39,
   "transportstyrelsen": 7,
@@ -46,7 +46,7 @@
  },
  "by_company": {
   "Waymo": 94,
-  "unattributed": 88,
+  "unattributed": 85,
   "Tesla": 14,
   "Unitree Robotics": 11,
   "Starship Technologies": 10,
@@ -91,6 +91,7 @@
   "Bear Robotics": 1,
   "Lifeward": 1,
   "Ventra Ionia": 1,
+  "Gallaher Ltd (JTI)": 1,
   "Aiper": 1,
   "DoorDash": 1,
   "Qualcomm": 1,
@@ -116,8 +117,9 @@
   "1999": 1,
   "2001": 1,
   "2009": 1,
+  "2011": 1,
   "2012": 2,
-  "2013": 3,
+  "2013": 2,
   "2014": 1,
   "2015": 6,
   "2016": 6,
@@ -126,15 +128,15 @@
   "2019": 14,
   "2020": 11,
   "2021": 18,
-  "2022": 10,
+  "2022": 9,
   "2023": 19,
   "2024": 29,
   "2025": 68,
-  "2026": 117
+  "2026": 116
  },
  "by_source_language": {
-  "unknown": 724,
-  "en": 152,
+  "unknown": 722,
+  "en": 155,
   "ja": 26,
   "zh": 12,
   "sv": 12,
@@ -144,5 +146,5 @@
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-09T22:59:24+00:00"
+ "exported_at": "2026-12-11T00:56:49+00:00"
 }
