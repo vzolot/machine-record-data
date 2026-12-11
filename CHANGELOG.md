@@ -27,6 +27,16 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-11
+
+- TMR-0060 (Miami Gardens house fire) withdrawn: only a relative quoted by Local 10 named a robotic vacuum cleaner as the cause, the fire service did not confirm it and iRobot did not confirm the brand. Its date is corrected from 2026-02-05 to 2024-01-30, the company and model are removed, and WSVN is added (it reports the fire and the burns, not the robot).
+- TMR-0064 (Cruise passenger lawsuit) rebuilt on the California Court of Appeal opinion A173832 of 14 July 2026: `date_of_incident` 2023-05 (`month`, the opinion refers to the May 2023 accident) in place of a 2026 article date; `severity` `serious_injury` -> `minor_injury` (the opinion says only "injured"); stage `report` -> `lawsuit` on the court document.
+- TMR-0056 (Globus Medical, Excelsius GPS) linked to FDA Warning Letter 685606 of 15 July 2024: stage `regulator` on the document, `incident_type` `other` -> `citation`, date of the letter in place of an article date; "spinal cord damage" replaced by the letter's wording (damage to the dural lining of the spinal cord that required surgical repair).
+- TMR-0028 (Hunan factory worker): dated 2018-12-04 and located in Hunan, China, after Yahoo News Australia, added as a source; it and the existing source both retell People's Daily, so neither is counted as independent.
+- TMR-0224 merged into TMR-0102: both were the same lawsuit against Intuitive Surgical in Santa Clara County Superior Court (1-12-CV-237723). TMR-0102 now carries the settlement of 20 April 2016 (stage `settlement`), Law360 and Mealey's as sources, `year` precision for the 2009 operation and the court's county as location.
+- TMR-0213 (Cruise recall 24E-067) rebuilt on NHTSA's recall record and the closing resume of investigation PE22-014: 1,194 vehicles, dated 9 August 2024 (the filing) in place of an article date, timeline entries for the opening (12 December 2022), the recall and the closing (20 August 2024); new title without "stemming from a crash". The ten Standing General Order reports NHTSA names are listed in the summary.
+- The Disputed mark set on TMR-0168 by the automatic 24-hour re-check on 11 December, with no disagreement listed, is removed.
+
 Data, 2026-12-10
 
 - TMR-0018 (Penukonda, India) withdrawn: it names a company and reports a death on a single news source, where the rule asks for three independent sources or an official document; searches in English and Telugu found no second report. It returns if such sources appear.
