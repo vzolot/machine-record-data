@@ -29,9 +29,13 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-12
+
+- TMR-0088 (Waymo, cyclist, San Francisco): added Waymo's own report to NHTSA (SGO 30270-9987) and The Mercury News report of 10 June 2025, so the case rests on three independent sources; the lawsuit entry is dated to the filing, 6 June 2025. Waymo's report says the first vehicle was parked at the curb with the bike lane between the two vehicles, the lawsuit says it stopped in the bike lane: the title and summary now give both accounts and the case is marked Disputed.
+
 Data, 2026-12-11
 
-- TMR-0199 withdrawn by the editor's decision: a Waymo robotaxi briefly blocked an ambulance near the scene of a shooting in Austin until a police officer drove it aside; no one was hurt, nothing was damaged and no regulator action is recorded. TMR-0042: company set to FANUC, the maker of the robot arm, in place of Tesla, the operator, which stays in the title and summary.
+- TMR-0199 withdrawn as a one-off decision of the register's owner, with no change to the scope rules: a Waymo robotaxi briefly blocked an ambulance near the scene of a shooting in Austin until a police officer drove it aside; no one was hurt, nothing was damaged and no regulator action is recorded. TMR-0042: company set to FANUC, the maker of the robot arm, in place of Tesla, the operator, which stays in the title and summary.
 - 59 NHTSA SGO cases (TMR-0682 to 0717, 0719, 0720, 0722 to 0725, 0758 to 0761, 0771, 0772, 0778, 0888, 0889, 0938, 0940, 0941, 0980 to 0982, 0984, 0985): the summary was the raw report narrative with NHTSA's "[XXX]" redaction placeholders in place of streets and the day. Each summary is rewritten from the same narrative without the placeholders (an intersection, the cross street, the month), attributed to the company's report, with no facts added. TMR-0687 no longer opens with the report's correction note. No severity, date or other field changed.
 - TMR-0060 (Miami Gardens house fire) withdrawn: only a relative quoted by Local 10 named a robotic vacuum cleaner as the cause, the fire service did not confirm it and iRobot did not confirm the brand. Its date is corrected from 2026-02-05 to 2024-01-30, the company and model are removed, and WSVN is added (it reports the fire and the burns, not the robot).
 - TMR-0064 (Cruise passenger lawsuit) rebuilt on the California Court of Appeal opinion A173832 of 14 July 2026: `date_of_incident` 2023-05 (`month`, the opinion refers to the May 2023 accident) in place of a 2026 article date; `severity` `serious_injury` -> `minor_injury` (the opinion says only "injured"); stage `report` -> `lawsuit` on the court document.
