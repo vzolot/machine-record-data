@@ -32,6 +32,7 @@ Data
 
 Data, 2026-12-12
 
+- TMR-0999 (Waymo, Miami-Dade, 7 December 2026): the title no longer states as fact that the app sent passengers to residential pickup points; it gives that as the passengers' account and the blocked driveways as the residents' account, and adds Waymo's apology. TMR-0123 (Zoox recall): a next-day retelling of the recall, attached by the pipeline as a report entry, was removed from the timeline.
 - TMR-0997 merged into TMR-0959, which stays withdrawn: the pipeline had published the Yahiko Village bus accident of 12 April 2026 a second time from articles of 8 December 2026, although the case was withdrawn on 11 December under the rule on manual mode. TMR-0954: a retelling attached again by the pipeline as a recall entry was removed from the timeline.
 - TMR-0939 (Tesla, Dallas, NHTSA SGO report 13781-17015): the machine-built title and the raw report text shown as the summary are replaced with a plain-language title and summary taken from the same report and attributed to it; no other field changed.
 - TMR-0088 (Waymo, cyclist, San Francisco): added Waymo's own report to NHTSA (SGO 30270-9987) and The Mercury News report of 10 June 2025, so the case rests on three independent sources; the lawsuit entry is dated to the filing, 6 June 2025. Waymo's report says the first vehicle was parked at the curb with the bike lane between the two vehicles, the lawsuit says it stopped in the bike lane: the title and summary now give both accounts and the case is marked Disputed.
