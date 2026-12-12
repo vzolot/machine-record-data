@@ -14,6 +14,7 @@ Vocabulary and rules, following the pilot
 - Scope of surgical cases: in scope when a source or a court document ties the harm to the machine or to the robotic procedure itself; harm attributed to care before or after a robotic procedure is out of scope (added 2026-12-10).
 - Manual driving: an automated vehicle driven by hand by a person at the wheel is out of scope unless a source says the automated driving system was engaged at the moment or within the 30 seconds before it, or that the event arose from the handover itself; remote driving through the operator's system stays in scope, and a case whose mode no source states stays with that said in its summary (added 2026-12-11).
 - Scope: lawsuits not about a physical event (contract, antitrust, shareholder suits), analyses and compilations of many events, business news, security vulnerabilities with no physical effect and no regulator action, service disputes, contests where damage is the purpose, and a claim made only in one unconfirmed social media post are out of scope; a machine that fails in real use stays in scope as a malfunction even when nobody was hurt (added 2026-12-11).
+- `disputed`: the definition now matches how the mark is applied. It is set when the sources of a case contradict each other on a material fact and the case page shows it: found by re-verification, or a named company publicly denies a source's account, or its official filing to a regulator or a court contradicts another source. A right-of-reply request alone does not set it (added 2026-12-12).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -32,6 +33,7 @@ Data
 Data, 2026-12-12
 
 - TMR-0088 (Waymo, cyclist, San Francisco): added Waymo's own report to NHTSA (SGO 30270-9987) and The Mercury News report of 10 June 2025, so the case rests on three independent sources; the lawsuit entry is dated to the filing, 6 June 2025. Waymo's report says the first vehicle was parked at the curb with the bike lane between the two vehicles, the lawsuit says it stopped in the bike lane: the title and summary now give both accounts and the case is marked Disputed.
+- Titles of 60 cases built from NHTSA Standing General Order reports (TMR-0682 to TMR-0725 except TMR-0718, then TMR-0758 to 0761, 0771, 0772, 0778, 0888, 0889, 0938, 0940, 0941, 0980 to 0982, 0984, 0985) rewritten from machine-built strings ("was involved in a crash with suv ... reported to NHTSA as moderate w/ hospitalization") into one factual sentence taken from the case summary: who hit whom, the city and state, the harm as the report states it, attributed to the company's report. No other field changed; old addresses redirect.
 
 Data, 2026-12-11
 

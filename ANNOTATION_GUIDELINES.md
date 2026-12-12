@@ -103,7 +103,7 @@ Names of private individuals never appear: victims, patients, drivers, workers, 
 
 ### `disputed`
 
-True when a named company has used the right of reply and the dispute is published on the case page. The mark follows the evidence, not the request: the re-verification runs the same gates on the same sources.
+True when the sources of a case contradict each other on a material fact (what happened, who or what caused it, the harm) and the case page shows the disagreement. Three situations set it: the re-verification of a case finds such a contradiction between its sources; a named company has publicly denied a source's account; or a named company has given, in an official filing to a regulator or a court, an account that contradicts another source. The mark follows the evidence, not the request: a company's reply alone does not set it, and the re-verification runs the same gates on the same sources. A difference of wording or detail that leaves the material facts the same is not a dispute, and the mark is removed when no material disagreement is recorded.
 
 ## Sources and tiers
 
