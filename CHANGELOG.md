@@ -15,6 +15,7 @@ Vocabulary and rules, following the pilot
 - Manual driving: an automated vehicle driven by hand by a person at the wheel is out of scope unless a source says the automated driving system was engaged at the moment or within the 30 seconds before it, or that the event arose from the handover itself; remote driving through the operator's system stays in scope, and a case whose mode no source states stays with that said in its summary (added 2026-12-11).
 - Scope: lawsuits not about a physical event (contract, antitrust, shareholder suits), analyses and compilations of many events, business news, security vulnerabilities with no physical effect and no regulator action, service disputes, contests where damage is the purpose, and a claim made only in one unconfirmed social media post are out of scope; a machine that fails in real use stays in scope as a malfunction even when nobody was hurt (added 2026-12-11).
 - `disputed`: the definition now matches how the mark is applied. It is set when the sources of a case contradict each other on a material fact and the case page shows it: found by re-verification, or a named company publicly denies a source's account, or its official filing to a regulator or a court contradicts another source. A right-of-reply request alone does not set it (added 2026-12-12).
+- `severity` on NHTSA rows: the operator's label sets the field (hospitalisation is `serious_injury`, a minor or moderate label without it is `minor_injury`) even where the narrative words the harm differently; the title and summary give the narrative's words (clarified 2026-12-12).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -32,6 +33,7 @@ Data
 
 Data, 2026-12-12
 
+- The trailing full stop is removed from the titles of 152 published cases (headings carry no full stop); no word, slug or other field changed.
 - TMR-0999 (Waymo, Miami-Dade, 7 December 2026): the title no longer states as fact that the app sent passengers to residential pickup points; it gives that as the passengers' account and the blocked driveways as the residents' account, and adds Waymo's apology. TMR-0123 (Zoox recall): a next-day retelling of the recall, attached by the pipeline as a report entry, was removed from the timeline.
 - TMR-0997 merged into TMR-0959, which stays withdrawn: the pipeline had published the Yahiko Village bus accident of 12 April 2026 a second time from articles of 8 December 2026, although the case was withdrawn on 11 December under the rule on manual mode. TMR-0954: a retelling attached again by the pipeline as a recall entry was removed from the timeline.
 - TMR-0939 (Tesla, Dallas, NHTSA SGO report 13781-17015): the machine-built title and the raw report text shown as the summary are replaced with a plain-language title and summary taken from the same report and attributed to it; no other field changed.
