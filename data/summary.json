@@ -1,14 +1,14 @@
 {
- "total": 308,
- "events": 501,
- "sources": 933,
+ "total": 310,
+ "events": 511,
+ "sources": 942,
  "distinct_source_domains": 434,
  "sgo_links": 30,
  "by_category": {
   "autonomous_vehicle": 148,
   "industrial": 42,
   "humanoid": 27,
-  "delivery": 24,
+  "delivery": 26,
   "consumer": 22,
   "robot_arm": 19,
   "surgical": 12,
@@ -19,15 +19,15 @@
  "by_severity": {
   "minor_injury": 77,
   "serious_injury": 71,
-  "property_damage": 68,
-  "no_harm": 61,
+  "property_damage": 69,
+  "no_harm": 62,
   "fatality": 31
  },
  "by_escalation_stage": {
-  "report": 175,
-  "investigation": 50,
+  "report": 174,
+  "investigation": 52,
   "recall": 30,
-  "follow_up": 28,
+  "follow_up": 29,
   "lawsuit": 14,
   "criminal_charge": 4,
   "regulator": 3,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 181,
+  "news": 183,
   "nhtsa": 68,
   "osha": 39,
   "transportstyrelsen": 7,
@@ -54,12 +54,12 @@
   "Zoox": 8,
   "Avride": 6,
   "Intuitive Surgical": 5,
+  "Amazon": 4,
   "Coco Robotics": 4,
   "Boston Dynamics": 4,
   "Baidu": 3,
   "Ecovacs": 3,
   "EasyMile": 3,
-  "Amazon": 2,
   "Serve Robotics": 2,
   "Husqvarna": 2,
   "Globus Medical": 2,
@@ -126,12 +126,12 @@
   "2022": 8,
   "2023": 20,
   "2024": 28,
-  "2025": 66,
+  "2025": 68,
   "2026": 105
  },
  "by_source_language": {
-  "unknown": 693,
-  "en": 181,
+  "unknown": 623,
+  "en": 260,
   "ja": 22,
   "zh": 12,
   "sv": 12,
@@ -141,5 +141,5 @@
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-12T23:35:15+00:00"
+ "exported_at": "2026-12-13T23:23:22+00:00"
 }

@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-12T23:35:15+00:00",
- "total": 308,
+ "exported_at": "2026-12-13T23:23:22+00:00",
+ "total": 310,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -97,12 +97,12 @@
    "severity": "serious_injury",
    "location": "Jersey City, New Jersey, USA",
    "escalation_stage": "report",
-   "sources": 3,
+   "sources": 4,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
    "company_slug": "avride",
-   "summary": "At about 5 p.m. on 22 October 2025, an Uber Eats delivery robot developed by Avride moved into the bike lane on Varick Street in Jersey City, New Jersey, in front of a cyclist riding home from work, who was thrown over his handlebars, according to his account reported by Newsweek and NJ.com. He sustained a concussion and a broken clavicle; News 12 New Jersey described the injuries as a broken shoulder and a head injury. A witness told News 12 that the robot pulled into the street directly into the cyclist's path and then tried to continue its delivery until she blocked it. The cyclist retained a lawyer to sue Uber and Avride; Newsweek reported in May 2026 that the suit had not yet been filed. Avride said it could not comment because the incident was an active legal matter and that its fleet is programmed to operate in strict accordance with traffic laws and safety regulations. Uber did not respond to Newsweek's requests for comment.",
+   "summary": "At about 5 p.m. on 22 October 2025, an Uber Eats delivery robot developed by Avride moved into the bike lane on Varick Street in Jersey City, New Jersey, in front of a cyclist riding home from work, who was thrown over his handlebars, according to his account reported by Newsweek and NJ.com. He sustained a concussion and a broken clavicle; News 12 New Jersey described the injuries as a broken shoulder and a head injury. A witness told News 12 that the robot pulled into the street directly into the cyclist's path and then tried to continue its delivery until she blocked it. The cyclist retained a lawyer to sue Uber and Avride; Newsweek reported in May 2026 that the suit had not yet been filed. Avride said it could not comment because the incident was an active legal matter and that its fleet is programmed to operate in strict accordance with traffic laws and safety regulations. Uber did not respond to Newsweek's requests for comment. The New York Times reported in October 2026 that he collided with the robot in a crosswalk and that he said he planned to sue; Avride declined to comment to the newspaper on the crash.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -110,7 +110,7 @@
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-13 06:39:12.831809+00"
   },
   {
    "ref": "TMR-0006",
@@ -2124,21 +2124,21 @@
    "incident_type": "fatality",
    "severity": "fatality",
    "location": "Tempe, Arizona, USA",
-   "escalation_stage": "report",
-   "sources": 2,
+   "escalation_stage": "follow_up",
+   "sources": 5,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
    "company_slug": "waymo",
    "summary": "A Waymo robotaxi slowing to turn into a parking lot on Rural Road near Arizona State University was rear-ended by a motorcyclist, who was then struck by a hit-and-run human driver and later died at the hospital.",
    "origin": "news",
-   "stage_evidence": "document",
+   "stage_evidence": "press",
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 1,
+   "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-13 06:39:12.831809+00"
   },
   {
    "ref": "TMR-0118",
@@ -4114,7 +4114,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-06 12:00:04.905026+00",
-   "updated_at": "2026-12-12 06:40:51.006815+00"
+   "updated_at": "2026-12-13 09:01:44.114086+00"
   },
   {
    "ref": "TMR-0689",
@@ -4426,7 +4426,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-06 12:00:11.507224+00",
-   "updated_at": "2026-12-12 06:40:51.006815+00"
+   "updated_at": "2026-12-13 09:01:44.114086+00"
   },
   {
    "ref": "TMR-0701",
@@ -4556,7 +4556,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-06 12:00:14.387728+00",
-   "updated_at": "2026-12-12 06:40:51.006815+00"
+   "updated_at": "2026-12-13 09:01:44.114086+00"
   },
   {
    "ref": "TMR-0706",
@@ -7148,7 +7148,7 @@
    "environment": "street",
    "robot_model": null,
    "company_slug": "waymo",
-   "summary": "A driverless Waymo robotaxi became stranded on trolley tracks at a rail crossing near the County Center/Little Italy station in downtown San Diego. With the crossing gates lowered and warning lights flashing, the vehicle reversed through the gate arm to clear the tracks. The barrier was damaged, no train strike is reported, and video of the event spread on social media on November 17. S1 dates the event to Tuesday, November 17, 2026, and S2 shows the footage being shared on that date.",
+   "summary": "A driverless Waymo robotaxi became stranded on trolley tracks at a rail crossing near the County Center/Little Italy station in downtown San Diego. With the crossing gates lowered and warning lights flashing, the vehicle reversed through the gate arm to clear the tracks. The barrier was damaged and no train strike is reported. The event took place on Tuesday, November 17, 2026, and video of it spread on social media the same day.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -7156,7 +7156,7 @@
    "incident_reports": null,
    "events": 3,
    "published_at": "2026-11-23 08:20:00.94669+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-13 09:01:44.114086+00"
   },
   {
    "ref": "TMR-0957",
@@ -8015,6 +8015,58 @@
    "events": 3,
    "published_at": "2026-12-12 07:59:37.573628+00",
    "updated_at": "2026-12-12 08:48:26.899274+00"
+  },
+  {
+   "ref": "TMR-1000",
+   "url": "https://themachinerecord.com/case/two-amazon-prime-air-mk30-delivery-drones-struck-the-boom-of-a-stationary-constr-1000",
+   "title": "Two Amazon Prime Air MK30 delivery drones struck the boom of a stationary construction crane in Tolleson, Arizona, and crashed",
+   "date_of_incident": "2025-10-01",
+   "company": "Amazon",
+   "category": "delivery",
+   "incident_type": "collision",
+   "severity": "no_harm",
+   "location": "Tolleson, Arizona, USA",
+   "escalation_stage": "investigation",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": "MK30",
+   "company_slug": "amazon",
+   "summary": "On 1 October 2025, around 10 a.m. according to the Federal Aviation Administration, two Amazon Prime Air MK30 delivery drones struck the boom of a stationary construction crane in Tolleson, Arizona, west of Phoenix. Tolleson police said the crane was being used for roof work on a distribution facility. According to the FAA, both drones sustained substantial damage; CNN reported that the crash also caused a fire. The FAA said no injuries were reported; police said one person was evaluated at the scene for possible smoke inhalation. Amazon paused drone deliveries in Tolleson and said they would resume on 3 October. It said its own review found no issue with the drones or the technology that supports them, and that it had added visual inspections to watch for moving obstructions such as cranes. The National Transportation Safety Board and the FAA said they were investigating.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 3,
+   "published_at": "2026-12-13 06:39:12.831809+00",
+   "updated_at": "2026-12-13 06:39:12.831809+00"
+  },
+  {
+   "ref": "TMR-1001",
+   "url": "https://themachinerecord.com/case/an-amazon-prime-air-mk30-delivery-drone-clipped-and-severed-an-overhead-internet-1001",
+   "title": "An Amazon Prime Air MK30 delivery drone clipped and severed an overhead internet cable while climbing out of a customer's yard in Waco, Texas",
+   "date_of_incident": "2025-11-18",
+   "company": "Amazon",
+   "category": "delivery",
+   "incident_type": "collision",
+   "severity": "property_damage",
+   "location": "Waco, Texas, USA",
+   "escalation_stage": "investigation",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "home",
+   "robot_model": "MK30",
+   "company_slug": "amazon",
+   "summary": "On 18 November 2025, about 12:45 p.m. local time, an Amazon Prime Air MK30 drone that had just dropped off a package caught one of its propellers in an overhead internet cable while climbing out of a customer's yard in Waco, Texas, and severed the line. The drone then made what Amazon calls a safe contingent landing, with damage to one propeller. Amazon said there were no injuries or widespread internet outages, that it paid for the repair of the cable and that it reported the incident to the Federal Aviation Administration itself. The FAA said it was investigating; the National Transportation Safety Board said it was not investigating.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 3,
+   "published_at": "2026-12-13 06:39:12.831809+00",
+   "updated_at": "2026-12-13 06:39:12.831809+00"
   }
  ]
 }
