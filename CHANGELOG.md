@@ -31,6 +31,12 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-13
+
+- Two new cases with Amazon Prime Air MK30 delivery drones, each from news reports read by the editor: TMR-1000 (Tolleson, Arizona, 1 October 2025: two drones struck the boom of a stationary construction crane; `no_harm`, stage `investigation`; CNBC, NBC News, CNN; details found only in the NTSB preliminary report are left out because the report could not be read) and TMR-1001 (Waco, Texas, 18 November 2025: a drone severed an overhead internet cable while climbing out of a customer's yard; `property_damage`, stage `investigation`; CNBC, Fox Business).
+- TMR-0117 (Waymo, Tempe, 14 September 2025): added reports by Arizona's Family and FOX 10 Phoenix and timeline entries for Waymo's report to NHTSA and for 9 April 2026, when police submitted a charge of leaving the scene against the driver of the car that struck the motorcyclist; stage `report` to `follow_up`. Waymo's report to NHTSA is counted as the official document.
+- TMR-0005 (Avride, Jersey City): added The New York Times report of 1 October 2026; the summary now says that it places the collision in a crosswalk, where the other reports place it in the bike lane.
+
 Data, 2026-12-12
 
 - The trailing full stop is removed from the titles of 152 published cases (headings carry no full stop); no word, slug or other field changed.
