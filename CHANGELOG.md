@@ -31,6 +31,11 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-14
+
+- TMR-1002 (Tesla Cybercab, Miami, 13 December 2026): the case had been published on three retellings; the two original reports, WSVN and NBC 6, are now its counted sources and the retellings stay attached but are not counted. The summary no longer says the pickup driver was cited: WSVN reports only that police said the driver was cited, without saying which one. Four timeline entries that were raw headlines of retellings are replaced by two written from the original reports.
+- TMR-0999 (Waymo, Miami-Dade, 7 December 2026): removed a timeline entry of 9 December that retold the same night with no new step.
+
 Data, 2026-12-13
 
 - Two new cases with Amazon Prime Air MK30 delivery drones, each from news reports read by the editor: TMR-1000 (Tolleson, Arizona, 1 October 2025: two drones struck the boom of a stationary construction crane; `no_harm`, stage `investigation`; CNBC, NBC News, CNN; details found only in the NTSB preliminary report are left out because the report could not be read) and TMR-1001 (Waco, Texas, 18 November 2025: a drone severed an overhead internet cable while climbing out of a customer's yard; `property_damage`, stage `investigation`; CNBC, Fox Business).
