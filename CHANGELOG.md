@@ -34,6 +34,9 @@ Data
 Data, 2026-12-15
 
 - New cases TMR-1003 and TMR-1004: two collisions involving a Verne robotaxi in the Zagreb area, a four-car chain collision in Velika Gorica on 8 December 2026 (one person taken to hospital, `minor_injury`) and a three-car collision on Jadranska avenija on 9 December 2026 (`property_damage`). New company Verne. The driving mode, who was aboard and the sequence of impacts are given as the company's statements; the summary of TMR-1004 says that no source states the driving mode.
+- TMR-0194 (Waymo, a child struck outside a school in Santa Monica, January 2026): the automatic link to NHTSA SGO report 30270-13606 was wrong (a parking lot bump the same month, property damage only) and is rejected; the case is now linked to report 30270-13850, the only Waymo report of a pedestrian struck in Santa Monica that month.
+- `stage_evidence` `press` to `document` on six cases whose recall stage rests on a regulator's record already linked in the timeline: TMR-0049, TMR-0090 and TMR-0768 (NHTSA), TMR-0096 (Health Canada), TMR-0101 (FDA), TMR-0053 (MHRA).
+- TMR-0768 (Zoox, Las Vegas): the summary said Zoox notified NHTSA of the recall on 8 July 2026; NHTSA's record gives 10 July 2026 as the day it received the recall report, and 8 July is the end of the software production period.
 
 Data, 2026-12-14
 
