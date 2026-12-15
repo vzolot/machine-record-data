@@ -520,7 +520,7 @@ TMR-0167,https://hsa.ie/eng/news_events_media/news/press_releases_2025/kildare_c
 TMR-0167,https://www.kfmradio.com/news/localnews/kilmeague-company-fined-after-man-struck-and-killed-by-rotating-robotic-arm/,kfmradio.com,2,2,False,,2025-05-26,2026-11-21 08:47:40.0411+00,http://web.archive.org/web/20260316142219/https://www.kfmradio.com/news/localnews/kilmeague-company-fined-after-man-struck-and-killed-by-rotating-robotic-arm/,True
 TMR-0167,https://www.kildare-nationalist.ie/kildare-firm-fined-75000-following-death-of-worker_arid-59243.html,kildare-nationalist.ie,2,2,True,en,2025-05-27,2026-12-12 08:37:31.2071+00,,False
 TMR-0168,https://www.4ni.co.uk/northern-ireland-news/129597/ballymena-factory-accident-probed,4ni.co.uk,2,2,True,en,2011-07-26,2026-12-10 12:34:54.620036+00,,False
-TMR-0168,https://judiciaryni.uk/files/judiciaryni/decisions/R%20v%20Gallaher%20%28JTI%29%20Ltd.pdf,judiciaryni.uk,2,2,True,en,2012-10-26,2026-12-10 12:34:54.620036+00,,False
+TMR-0168,https://judiciaryni.uk/files/judiciaryni/decisions/R%20v%20Gallaher%20%28JTI%29%20Ltd.pdf,judiciaryni.uk,1,2,True,en,2012-10-26,2026-12-10 12:34:54.620036+00,,False
 TMR-0168,https://web.archive.org/web/20240811024158/https://www.shponline.co.uk/safety-management/major-tobacco-firm-handed-big-fine-for-crush-death/,shponline.co.uk,2,2,True,en,2012-10-30,2026-12-10 12:34:54.620036+00,,False
 TMR-0168,https://www.belfasttelegraph.co.uk/news/northern-ireland/worker-crushed-under-robotic-arm/a/119069027.html,belfasttelegraph.co.uk,2,2,False,,2013-12-04,2026-12-06 06:30:11.049263+00,http://web.archive.org/web/20261206063005/https://www.belfasttelegraph.co.uk/news/northern-ireland/worker-crushed-under-robotic-arm/a/119069027.html,True
 TMR-0169,https://www.hseni.gov.uk/news/lurgan-company-sentenced-after-death-employee,hseni.gov.uk,1,1,True,en,2019-03-21,2026-12-07 06:10:40.729067+00,,False
@@ -941,3 +941,8 @@ TMR-1000,https://www.cnn.com/2025/10/02/us/arizona-amazon-drones-crash,cnn.com,1
 TMR-1000,https://www.nbcnews.com/news/us-news/ntsb-faa-investigate-2-amazon-delivery-drones-crash-arizona-rcna235345,nbcnews.com,1,1,True,en,2025-10-02,2026-12-13 06:39:12.831809+00,,False
 TMR-1001,https://www.cnbc.com/2025/11/25/amazon-faa-probe-delivery-drone-incident-texas.html,cnbc.com,1,1,True,en,2025-11-25,2026-12-13 06:39:12.831809+00,,False
 TMR-1001,https://www.foxbusiness.com/retail/amazon-investigated-faa-after-delivery-drone-strikes-internet-cable,foxbusiness.com,2,2,True,en,2025-11-26,2026-12-13 06:39:12.831809+00,,False
+TMR-1002,https://eletric-vehicles.com/tesla/tesla-cybercab-hit-in-miami-by-pickup-making-improper-left-turn/,eletric-vehicles.com,2,2,False,en,2026-12-13,2026-12-14 09:06:35.516517+00,,True
+TMR-1002,https://fr.cibercuba.com/noticias/2026-12-13-u1-e208933-s27061-nid348070-solo-tres-dias-estreno-miami-chocan-contra-robotaxi,fr.cibercuba.com,2,2,False,fr,2026-12-13,2026-12-14 09:06:35.516517+00,,True
+TMR-1002,https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-crash/,wsvn.com,2,2,True,en,2026-12-13,2026-12-14 09:49:49.288587+00,,False
+TMR-1002,https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/,nbcmiami.com,2,2,True,en,2026-12-13,2026-12-14 09:49:49.288587+00,,False
+TMR-1002,https://www.neoteo.com/fr/un-cybercab-de-tesla-et-un-pickup-entrent-en-collision-a-miami,neoteo.com,2,2,False,fr,2026-12-13,2026-12-14 09:06:35.516517+00,,True

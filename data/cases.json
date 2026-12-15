@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-13T23:23:22+00:00",
- "total": 310,
+ "exported_at": "2026-12-15T04:18:53+00:00",
+ "total": 311,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -8014,7 +8014,7 @@
    "incident_reports": null,
    "events": 3,
    "published_at": "2026-12-12 07:59:37.573628+00",
-   "updated_at": "2026-12-12 08:48:26.899274+00"
+   "updated_at": "2026-12-14 09:49:49.288587+00"
   },
   {
    "ref": "TMR-1000",
@@ -8067,6 +8067,32 @@
    "events": 3,
    "published_at": "2026-12-13 06:39:12.831809+00",
    "updated_at": "2026-12-13 06:39:12.831809+00"
+  },
+  {
+   "ref": "TMR-1002",
+   "url": "https://themachinerecord.com/case/miami-police-say-a-pickup-truck-making-an-improper-left-turn-hit-a-tesla-cyberca-1002",
+   "title": "Miami police say a pickup truck making an improper left turn hit a Tesla Cybercab robotaxi in downtown Miami three days after the vehicle's commercial launch in the city",
+   "date_of_incident": "2026-12-13",
+   "company": "Tesla",
+   "category": "autonomous_vehicle",
+   "incident_type": "collision",
+   "severity": "property_damage",
+   "location": "Northwest 7th Avenue and 19th Street, downtown Miami, Florida, USA",
+   "escalation_stage": "report",
+   "sources": 5,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": "Cybercab",
+   "company_slug": "tesla",
+   "summary": "On Sunday morning, 13 December 2026, a white pickup truck struck a Tesla Cybercab at Northwest 7th Avenue and 19th Street in downtown Miami. Miami police said the Cybercab was turning left from the correct lane when the pickup made an improper left turn and hit it. Footage showed damage to the Cybercab's rear and the pickup's front bumper, with debris on the road. No injuries were reported. According to WSVN, police said the driver was cited; the report does not say which driver or for what, and neither WSVN nor NBC 6 says whether the Cybercab had passengers.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 2,
+   "published_at": "2026-12-14 09:06:35.516517+00",
+   "updated_at": "2026-12-14 09:49:49.288587+00"
   }
  ]
 }

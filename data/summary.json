@@ -1,11 +1,11 @@
 {
- "total": 310,
- "events": 511,
- "sources": 942,
- "distinct_source_domains": 434,
- "sgo_links": 30,
+ "total": 311,
+ "events": 513,
+ "sources": 947,
+ "distinct_source_domains": 435,
+ "sgo_links": 32,
  "by_category": {
-  "autonomous_vehicle": 148,
+  "autonomous_vehicle": 149,
   "industrial": 42,
   "humanoid": 27,
   "delivery": 26,
@@ -19,12 +19,12 @@
  "by_severity": {
   "minor_injury": 77,
   "serious_injury": 71,
-  "property_damage": 69,
+  "property_damage": 70,
   "no_harm": 62,
   "fatality": 31
  },
  "by_escalation_stage": {
-  "report": 174,
+  "report": 175,
   "investigation": 52,
   "recall": 30,
   "follow_up": 29,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 183,
+  "news": 184,
   "nhtsa": 68,
   "osha": 39,
   "transportstyrelsen": 7,
@@ -47,9 +47,9 @@
  "by_company": {
   "Waymo": 93,
   "unattributed": 82,
+  "Tesla": 11,
   "Unitree Robotics": 11,
   "Starship Technologies": 10,
-  "Tesla": 10,
   "Cruise": 9,
   "Zoox": 8,
   "Avride": 6,
@@ -127,19 +127,19 @@
   "2023": 20,
   "2024": 28,
   "2025": 68,
-  "2026": 105
+  "2026": 106
  },
  "by_source_language": {
   "unknown": 623,
-  "en": 260,
+  "en": 263,
   "ja": 22,
   "zh": 12,
   "sv": 12,
   "de": 6,
-  "fr": 3,
+  "fr": 5,
   "el": 2,
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-13T23:23:22+00:00"
+ "exported_at": "2026-12-15T04:18:53+00:00"
 }
