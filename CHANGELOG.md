@@ -37,7 +37,7 @@ Data, 2026-12-15
 - TMR-0194 (Waymo, a child struck outside a school in Santa Monica, January 2026): the automatic link to NHTSA SGO report 30270-13606 was wrong (a parking lot bump the same month, property damage only) and is rejected; the case is now linked to report 30270-13850, the only Waymo report of a pedestrian struck in Santa Monica that month.
 - `stage_evidence` `press` to `document` on six cases whose recall stage rests on a regulator's record already linked in the timeline: TMR-0049, TMR-0090 and TMR-0768 (NHTSA), TMR-0096 (Health Canada), TMR-0101 (FDA), TMR-0053 (MHRA).
 - TMR-0768 (Zoox, Las Vegas): the summary said Zoox notified NHTSA of the recall on 8 July 2026; NHTSA's record gives 10 July 2026 as the day it received the recall report, and 8 July is the end of the software production period.
-- TMR-0007 (Serve Robotics delivery robot and a man on a mobility scooter, West Hollywood, September 2025): `severity` `minor_injury` to `no_harm`. CBS Los Angeles reports that he was not injured, and no source read reports an injury or damage to the scooter. One source was detached: an article about a different event that mentions this one only as background.
+- TMR-0007 (Serve Robotics delivery robot and a man on a mobility scooter, West Hollywood, September 2025): `severity` `minor_injury` to `no_harm`. CBS Los Angeles reports that he was not injured, and no source read reports an injury or damage to the scooter. One source was detached: an article about a different event that mentions this one only as background. `escalation_stage` `follow_up` to `report`: the timeline holds one event, the first report.
 
 Data, 2026-12-14
 
