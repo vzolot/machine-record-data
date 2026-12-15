@@ -31,6 +31,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-15
+
+- New cases TMR-1003 and TMR-1004: two collisions involving a Verne robotaxi in the Zagreb area, a four-car chain collision in Velika Gorica on 8 December 2026 (one person taken to hospital, `minor_injury`) and a three-car collision on Jadranska avenija on 9 December 2026 (`property_damage`). New company Verne. The driving mode, who was aboard and the sequence of impacts are given as the company's statements; the summary of TMR-1004 says that no source states the driving mode.
+
 Data, 2026-12-14
 
 - TMR-1002 (Tesla Cybercab, Miami, 13 December 2026): the case had been published on three retellings; the two original reports, WSVN and NBC 6, are now its counted sources and the retellings stay attached but are not counted. The summary no longer says the pickup driver was cited: WSVN reports only that police said the driver was cited, without saying which one. Four timeline entries that were raw headlines of retellings are replaced by two written from the original reports.
