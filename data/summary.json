@@ -1,42 +1,42 @@
 {
- "total": 313,
- "events": 515,
- "sources": 952,
- "distinct_source_domains": 438,
+ "total": 321,
+ "events": 540,
+ "sources": 963,
+ "distinct_source_domains": 439,
  "sgo_links": 32,
  "by_category": {
-  "autonomous_vehicle": 151,
+  "autonomous_vehicle": 161,
   "industrial": 42,
-  "humanoid": 27,
   "delivery": 26,
+  "humanoid": 26,
   "consumer": 22,
   "robot_arm": 19,
-  "surgical": 12,
+  "surgical": 11,
   "service": 7,
   "other": 4,
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 77,
-  "serious_injury": 71,
+  "minor_injury": 83,
+  "serious_injury": 73,
   "property_damage": 71,
   "no_harm": 63,
   "fatality": 31
  },
  "by_escalation_stage": {
-  "report": 178,
+  "report": 186,
   "investigation": 52,
-  "recall": 30,
+  "recall": 31,
   "follow_up": 28,
-  "lawsuit": 14,
+  "lawsuit": 13,
   "criminal_charge": 4,
   "regulator": 3,
   "fine": 3,
   "settlement": 1
  },
  "by_origin": {
-  "news": 186,
-  "nhtsa": 68,
+  "news": 184,
+  "nhtsa": 78,
   "osha": 39,
   "transportstyrelsen": 7,
   "niosh_face": 4,
@@ -45,17 +45,17 @@
   "astra": 3
  },
  "by_company": {
-  "Waymo": 93,
+  "Waymo": 100,
   "unattributed": 82,
   "Tesla": 11,
-  "Unitree Robotics": 11,
   "Starship Technologies": 10,
+  "Unitree Robotics": 10,
   "Cruise": 9,
+  "Avride": 8,
   "Zoox": 8,
-  "Avride": 6,
-  "Intuitive Surgical": 5,
   "Amazon": 4,
   "Coco Robotics": 4,
+  "Intuitive Surgical": 4,
   "Boston Dynamics": 4,
   "Baidu": 3,
   "Ecovacs": 3,
@@ -106,7 +106,8 @@
   "Tier IV": 1,
   "Scania": 1,
   "LOXO": 1,
-  "TGA Technische Gesellschaft Arbon": 1
+  "TGA Technische Gesellschaft Arbon": 1,
+  "Nuro": 1
  },
  "by_year": {
   "1979": 1,
@@ -115,7 +116,7 @@
   "2001": 1,
   "2009": 1,
   "2011": 1,
-  "2012": 2,
+  "2012": 1,
   "2013": 2,
   "2015": 6,
   "2016": 5,
@@ -127,21 +128,21 @@
   "2022": 8,
   "2023": 20,
   "2024": 28,
-  "2025": 68,
-  "2026": 108
+  "2025": 67,
+  "2026": 118
  },
  "by_source_language": {
-  "unknown": 622,
-  "en": 264,
+  "unknown": 630,
+  "en": 265,
   "ja": 22,
-  "zh": 12,
+  "zh": 13,
   "sv": 12,
   "de": 6,
+  "hr": 6,
   "fr": 5,
-  "hr": 5,
   "el": 2,
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-16T03:22:49+00:00"
+ "exported_at": "2026-12-16T18:34:49+00:00"
 }
