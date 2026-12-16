@@ -31,6 +31,11 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-16
+
+- TMR-1003 (Verne, Velika Gorica, 8 December 2026): the original report by Index, which the other outlets cite for the police details and the injured person, is now a counted source; the summary gives the call at about 18:50 and the transfer to hospital as what police told Index. Severity unchanged.
+- TMR-0245 (surgical robot, Portland, 2012) withdrawn: it names a company and reports a serious injury on a single 2014 news report, where the rule asks for three independent sources with a tier 1 outlet among them or a court document; no court record or other independent report was found. It returns if such a source appears.
+
 Data, 2026-12-15
 
 - New cases TMR-1003 and TMR-1004: two collisions involving a Verne robotaxi in the Zagreb area, a four-car chain collision in Velika Gorica on 8 December 2026 (one person taken to hospital, `minor_injury`) and a three-car collision on Jadranska avenija on 9 December 2026 (`property_damage`). New company Verne. The driving mode, who was aboard and the sequence of impacts are given as the company's statements; the summary of TMR-1004 says that no source states the driving mode.
