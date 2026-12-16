@@ -1,11 +1,11 @@
 {
- "total": 311,
- "events": 513,
- "sources": 947,
- "distinct_source_domains": 435,
+ "total": 313,
+ "events": 515,
+ "sources": 952,
+ "distinct_source_domains": 438,
  "sgo_links": 32,
  "by_category": {
-  "autonomous_vehicle": 149,
+  "autonomous_vehicle": 151,
   "industrial": 42,
   "humanoid": 27,
   "delivery": 26,
@@ -19,15 +19,15 @@
  "by_severity": {
   "minor_injury": 77,
   "serious_injury": 71,
-  "property_damage": 70,
-  "no_harm": 62,
+  "property_damage": 71,
+  "no_harm": 63,
   "fatality": 31
  },
  "by_escalation_stage": {
-  "report": 175,
+  "report": 178,
   "investigation": 52,
   "recall": 30,
-  "follow_up": 29,
+  "follow_up": 28,
   "lawsuit": 14,
   "criminal_charge": 4,
   "regulator": 3,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 184,
+  "news": 186,
   "nhtsa": 68,
   "osha": 39,
   "transportstyrelsen": 7,
@@ -69,6 +69,7 @@
   "Swiss Transit Lab": 2,
   "Navya": 2,
   "Adastec": 2,
+  "Verne": 2,
   "Ocado": 1,
   "Kiwibot": 1,
   "Knightscope": 1,
@@ -127,19 +128,20 @@
   "2023": 20,
   "2024": 28,
   "2025": 68,
-  "2026": 106
+  "2026": 108
  },
  "by_source_language": {
-  "unknown": 623,
-  "en": 263,
+  "unknown": 622,
+  "en": 264,
   "ja": 22,
   "zh": 12,
   "sv": 12,
   "de": 6,
   "fr": 5,
+  "hr": 5,
   "el": 2,
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-15T04:18:53+00:00"
+ "exported_at": "2026-12-16T03:22:49+00:00"
 }

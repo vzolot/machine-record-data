@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-15T04:18:53+00:00",
- "total": 311,
+ "exported_at": "2026-12-16T03:22:49+00:00",
+ "total": 313,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -146,10 +146,10 @@
    "company": "Serve Robotics",
    "category": "delivery",
    "incident_type": "collision",
-   "severity": "minor_injury",
+   "severity": "no_harm",
    "location": "West Hollywood, California, USA",
-   "escalation_stage": "follow_up",
-   "sources": 7,
+   "escalation_stage": "report",
+   "sources": 6,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -162,7 +162,7 @@
    "incident_reports": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 11:57:02.94244+00"
   },
   {
    "ref": "TMR-0008",
@@ -832,13 +832,13 @@
    "company_slug": "waymo",
    "summary": "Waymo announced a voluntary software recall after its robotaxis were found to have illegally passed stopped school buses with extended stop signs and flashing lights on multiple occasions in Atlanta and Austin, with no injuries reported. On 6 November 2026 NHTSA's Office of Defects Investigation opened recall query RQ26006 into 2,895 Waymo vehicles to examine whether that recall worked, saying most of the reported incidents occurred after the remedy date of 17 November 2025.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": 3067,
    "incident_reports": null,
    "events": 7,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0050",
@@ -936,13 +936,13 @@
    "company_slug": "medtronic",
    "summary": "Medtronic issued an urgent field safety notice in Europe for its Hugo surgical robot's surgeon consoles due to potential main power supply failures, with 25 complaints received including six non-serious injuries and no serious patient harm reported.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0054",
@@ -1638,13 +1638,13 @@
    "company_slug": "zoox",
    "summary": "In April 2024 two Toyota Highlander test vehicles running Zoox's automated driving system braked unexpectedly and were struck from behind by motorcyclists. NHTSA said both crashes happened in daylight and the motorcyclists had minor injuries, and it opened preliminary evaluation PE24015 on May 10, 2024. Two crash reports that Zoox filed under NHTSA's Standing General Order for April 2024 fit this description. In San Francisco a lane-splitting motorcyclist hit the rear of a Zoox vehicle that had braked after a light turned green; the rider appeared to have scraped his hands and declined medical attention. In Spring Valley, Nevada, a motorcyclist trying to overtake hit the rear of a Zoox vehicle that had braked during a right turn; the rider reported no injuries and the Zoox operator later reported lower back pain. The match between the investigation and these two reports is inferred by The Machine Record from the dates, the vehicles and the crash partners: no other Zoox report from that period involves a motorcycle. Zoox recalled the software on 258 vehicles in March 2025 (NHTSA recall 25E-019).",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": 258,
    "incident_reports": null,
    "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0091",
@@ -1794,13 +1794,13 @@
    "company_slug": "irobot",
    "summary": "iRobot warned owners that certain Roomba i7+ Clean Base docking stations could malfunction and present a hazard if liquids collected by the robot vacuum were deposited into the unit.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0097",
@@ -1872,13 +1872,13 @@
    "company_slug": "asensus-surgical",
    "summary": "Asensus Surgical issued a customer alert on September 15, 2023, warning that the Senhance surgical robot's laparoscope instrument actuator could rotate continuously after disconnection from its remote control, posing a risk of tissue trauma, though no patient harm occurred, and the FDA classified it as a Class I recall.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": 21,
    "incident_reports": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0102",
@@ -5562,15 +5562,15 @@
    "environment": "street",
    "robot_model": null,
    "company_slug": "zoox",
-   "summary": "On June 20, 2026, a Zoox robotaxi with no passengers on board encountered heavy smoke obscuring an active emergency fire scene in Las Vegas that had not been cordoned off with cones. The vehicle braked hard while attempting to steer away and came to a stop; a Zoox teleoperator then took remote control and reversed the vehicle out, after which first responders placed cones to block off two of three travel lanes. No injuries were reported. Zoox notified NHTSA of the recall on July 8; the recall covers the automated driving software on 105 robotaxis and improves smoke detection.",
+   "summary": "On June 20, 2026, a Zoox robotaxi with no passengers on board encountered heavy smoke obscuring an active emergency fire scene in Las Vegas that had not been cordoned off with cones. The vehicle braked hard while attempting to steer away and came to a stop; a Zoox teleoperator then took remote control and reversed the vehicle out, after which first responders placed cones to block off two of three travel lanes. No injuries were reported. NHTSA received Zoox's recall report on July 10, 2026; the recall covers the automated driving software on 105 robotaxis and improves smoke detection.",
    "origin": "news",
-   "stage_evidence": "press",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": 105,
    "incident_reports": null,
    "events": 3,
    "published_at": "2026-09-15 07:37:23.372723+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-15 08:55:37.439433+00"
   },
   {
    "ref": "TMR-0770",
@@ -8093,6 +8093,58 @@
    "events": 2,
    "published_at": "2026-12-14 09:06:35.516517+00",
    "updated_at": "2026-12-14 09:49:49.288587+00"
+  },
+  {
+   "ref": "TMR-1003",
+   "url": "https://themachinerecord.com/case/a-verne-robotaxi-was-in-a-four-car-chain-collision-in-velika-gorica-croatia-and--1003",
+   "title": "A Verne robotaxi was in a four-car chain collision in Velika Gorica, Croatia, and one person was taken to hospital; Verne says its vehicle, with no one aboard, was stopped at a red light and was hit from behind",
+   "date_of_incident": "2026-12-08",
+   "company": "Verne",
+   "category": "autonomous_vehicle",
+   "incident_type": "collision",
+   "severity": "minor_injury",
+   "location": "Velika Gorica, Croatia, intersection of Zagrebačka ulica and Ulica Rudolfa Fizira",
+   "escalation_stage": "report",
+   "sources": 4,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": null,
+   "company_slug": "verne",
+   "summary": "Four cars were involved in a collision on Zagrebačka ulica in Velika Gorica, near Zagreb, Croatia, on the evening of 8 December 2026; one of them was a robotaxi of Verne, a company of the Rimac group. According to Croatian media citing the news site Index, police received the call at about 18:50 and one person was injured and taken to hospital (KBC Zagreb); the reports do not say which vehicle that person was in or how badly the person was hurt. According to Verne, its vehicle was stopped at a red light at the intersection with Ulica Rudolfa Fizira when another car hit it from behind and pushed it into the car in front. The company said the vehicle was taking part in regular autonomous-driving tests between Buzin and Zagreb Airport, a phase in which it drives without a safety operator, and that neither a passenger nor a safety operator was aboard. Verne said it would give police all relevant footage and data. Verne launched its robotaxi service in Zagreb in April 2026 in partnership with Pony.ai, tportal reported. Police were investigating at the scene; no finding on fault had been published at the time of the reports.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 1,
+   "published_at": "2026-12-15 05:58:24.695037+00",
+   "updated_at": "2026-12-15 05:58:24.695037+00"
+  },
+  {
+   "ref": "TMR-1004",
+   "url": "https://themachinerecord.com/case/a-verne-robotaxi-was-in-a-three-car-collision-on-jadranska-avenija-in-zagreb-pol-1004",
+   "title": "A Verne robotaxi was in a three-car collision on Jadranska avenija in Zagreb; police said no one was injured, and Verne says its vehicle had stopped for roadworks and was hit by a car pushed into it from behind",
+   "date_of_incident": "2026-12-09",
+   "company": "Verne",
+   "category": "autonomous_vehicle",
+   "incident_type": "collision",
+   "severity": "property_damage",
+   "location": "Zagreb, Croatia, Jadranska avenija near Arena Zagreb",
+   "escalation_stage": "report",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": null,
+   "company_slug": "verne",
+   "summary": "Three cars collided at about 10:50 on 9 December 2026 on Jadranska avenija near Arena Zagreb, one of them a Verne robotaxi. Zagreb police confirmed to the newspaper 24sata that no one was injured and that there was only property damage, tportal and N1 reported. According to Verne, its vehicle had stopped because of roadworks, a third car hit the car directly behind it, and that car was pushed into the robotaxi. According to Verne, a passenger and a safety operator were aboard and the damage was minor. The reports do not say whether the vehicle was driving itself before it stopped. Verne said it would give police all relevant footage and data. Police were still investigating at the scene when the reports appeared, and no finding on fault had been published. It was the second collision involving a Verne robotaxi in less than 24 hours, after the one in Velika Gorica the evening before (TMR-1003).",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "events": 1,
+   "published_at": "2026-12-15 05:58:24.695037+00",
+   "updated_at": "2026-12-15 05:58:24.695037+00"
   }
  ]
 }
