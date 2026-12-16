@@ -35,6 +35,9 @@ Data, 2026-12-16
 
 - TMR-1003 (Verne, Velika Gorica, 8 December 2026): the original report by Index, which the other outlets cite for the police details and the injured person, is now a counted source; the summary gives the call at about 18:50 and the transfer to hospital as what police told Index. Severity unchanged.
 - TMR-0245 (surgical robot, Portland, 2012) withdrawn: it names a company and reports a serious injury on a single 2014 news report, where the rule asks for three independent sources with a tier 1 outlet among them or a court document; no court record or other independent report was found. It returns if such a source appears.
+- TMR-0235 (Unitree G1 and a man in a motion-capture suit, December 2025) merged into TMR-0133: both describe the same viral video. The only source of TMR-0235, a retelling that describes the blow differently, is not carried over. TMR-0133 is unchanged; humanoid cases are now 26, four of them with a minor injury.
+- TMR-1005 to TMR-1014 (from the NHTSA SGO release of December 2026): plain-language titles and summaries written from the operators' latest reports, without street names, days or the report template. In TMR-1006, TMR-1007, TMR-1008 and TMR-1010 a human was driving at the moment of impact, and the title and summary say so. TMR-1007 is assigned to the new company Nuro. Severity, dates and stages unchanged.
+- TMR-0957 and TMR-0979 (Waymo, November 2026): automatic links to SGO reports 30270-17591 and 30270-17557 rejected; both reports describe other crashes (different time and sequence). No matching report is in the file yet.
 
 Data, 2026-12-15
 
