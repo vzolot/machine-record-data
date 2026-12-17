@@ -17,6 +17,7 @@ Vocabulary and rules, following the pilot
 - `disputed`: the definition now matches how the mark is applied. It is set when the sources of a case contradict each other on a material fact and the case page shows it: found by re-verification, or a named company publicly denies a source's account, or its official filing to a regulator or a court contradicts another source. A right-of-reply request alone does not set it (added 2026-12-12).
 - `severity` on NHTSA rows: the operator's label sets the field (hospitalisation is `serious_injury`, a minor or moderate label without it is `minor_injury`) even where the narrative words the harm differently; the title and summary give the narrative's words (clarified 2026-12-12).
 - Scope of automated machines: industrial palletizers and automated guided vehicles are in scope even when the source does not call them robots; other industrial machinery (a packaging, press or processing line) is in scope when an official source or the machine's maker calls it a robot (added 2026-12-17).
+- `incident_type` with `origin = arbetsmiljoverket`: a row built on an employer's notification to the Swedish Work Environment Authority is coded from the event it reports (`injury`, `fatality`), like Transportstyrelsen operator reports; a row built on the authority's own investigation file is `investigation`. An employer's notification obtained through a records request sets `stage_evidence = document` (added 2026-12-18).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -31,6 +32,10 @@ Data
 - Duplicate sweep, same day. The two duplicates the pilot had found were of a kind the rule-based merge does not catch: one event written up twice from different articles, with dates a year or more apart. All 227 non-NHTSA published cases were scored into 322 candidate pairs by shared words, place, company and date; a language model (claude-opus-5-5) read each pair's titles, summaries and timelines and judged 33 pairs the same event; 29 were merged after the editor's read, into 23 surviving cases (the Waymo school-drop-off strike, the Austin shooting blockage and the Xi'an hug each had three or four rows). Each merged reference redirects to its survivor and the merge is on the corrections page. Published cases went from 284 to 253.
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
+
+Data, 2026-12-18
+
+- TMR-1019 to TMR-1024 (new): six workplace accidents in Sweden from 2014 to 2016 in which a robot itself caused the harm, from employers' notifications to Arbetsmiljöverket under chapter 3, section 3a of the Work Environment Act, released on request as case 26-9917 on 17 December 2026 (a first batch: notifications filed in 2015 and 2016). Category `industrial`, incident type `injury`, stage `report` on the document; one serious injury (broken ribs and a punctured lung, Örebro County, 2015) and five minor injuries, the first minor injuries among industrial cases. The employers are not named and no company is assigned; places are given at most as a county. In the same files, notifications where a robot was only nearby (falls, burns, electric shock) or where the injury is not described were not added, and the one death in them is TMR-1018.
 
 Data, 2026-12-17
 
