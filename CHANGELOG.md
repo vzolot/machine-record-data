@@ -31,6 +31,14 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-17
+
+- TMR-0135 (Goseong, South Korea, 2023): a timeline entry and five articles about a different death (a pizza plant in West Milwaukee, Wisconsin, September 2025) removed from the case. None was counted toward the publication rule.
+- TMR-1016 (new): a worker died at a pizza plant in West Milwaukee, Wisconsin, on 17 September 2025 after being crushed by what the Milwaukee County Medical Examiner called a robotic machine (FOX6, Spectrum News 1). No company is assigned: the plant operator is the employer, not the maker of the machine. Stage report.
+- TMR-0115 (Pony.ai, Fremont, 2021): the recall and NHTSA review entries now rest on NHTSA's own documents instead of press reports: Part 573 recall report 22E-016 (3 March 2022, three automated driving system units), Audit Query AQ22-001 on crash reporting (opened 24 March 2022, closed 16 January 2025 without a finding on compliance) and Recall Query RQ22-001 (opened 10 April 2022, closed 30 October 2023 without further action). Units affected 3. Stage unchanged (recall).
+- TMR-0074 (Tesla, Austin): the case summarised three SGO reports of July 2025, two of which are separate cases (TMR-0084, TMR-0721). It now covers report 13781-11459 only: a teleoperator took over the stopped robotaxi and drove it up a curb into a metal fence. Date July 2025 (month); a wrong link to a September report removed. Severity unchanged.
+- TMR-0070 (Tesla, Austin, October 2025): linked to SGO report 13781-11986, the one its source names, instead of a September report; severity raised from no harm to property damage as in the report; title and summary rewritten from the report narrative (the side mirror hit a trailer hitch).
+
 Data, 2026-12-16
 
 - TMR-1003 (Verne, Velika Gorica, 8 December 2026): the original report by Index, which the other outlets cite for the police details and the injured person, is now a counted source; the summary gives the call at about 18:50 and the transfer to hospital as what police told Index. Severity unchanged.
