@@ -6,6 +6,8 @@ How the fields of a case are assigned. The register assigns them with a language
 
 One case is one real-world event: something that happened at a time and a place involving a commercial physical robot or automated machine. A collision, the investigation of it, the recall it caused and the lawsuit that followed are one case with several timeline events, not four cases. Two articles about the same event are two sources of one case. Two events on different days are two cases even if the same machine was involved.
 
+Automated machines include industrial palletizers and automated guided vehicles even when the source does not call them robots. Other industrial machinery, such as a packaging, press or processing line, is in scope when an official source or the machine's maker calls it a robot.
+
 Out of scope: product launches, demos that went as planned, funding news, opinion pieces, fiction, military and police robots in combat use, and anything where no physical machine was involved.
 
 Also out of scope: lawsuits and claims that are not about a physical event (contract, antitrust and shareholder suits), analyses and video compilations that collect many events (each event in them can be a case of its own, with its own sources), business news about a machine (production delays, waiting times, service quality), security vulnerabilities with no physical effect and no regulator action, service and warranty disputes, contests in which damage to the machines is the purpose (robot combat), and a claim made only in one social media post that no outlet, company or authority confirmed. A machine that fails in real use, including at a show or in a private home, stays in scope as a malfunction even when nobody was hurt.
