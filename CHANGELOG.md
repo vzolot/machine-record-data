@@ -45,6 +45,8 @@ Data, 2026-12-18
 - TMR-0082 (Waymo stopped past a lowered crossing gate): place Austin, Texas, date 2026-03-07; CBS Austin and KXAN added; "within inches" removed (Waymo gives 2.5 meters before the tracks).
 - TMR-0069: was a summary of 17 Tesla SGO reports; now the one crash it can stand for, SGO 13781-14043 (a teleoperator who had taken over drove into a construction barricade, Austin, January 2026, month precision), severity `minor_injury` -> `property_damage`. A rule-made link to report 13781-15400 (a different crash) rejected. TMR-0721 linked to report 13781-11375.
 - TMR-0063: robot model Model Y (was "Robotaxi (Cybercab)").
+- TMR-1027 (a warehouse AGV that fell from a crane hook in Shanghai, 9 September 2025) withdrawn as out of scope: the robot was a load being lifted, not operating; the cause was the crane hook (Songjiang District investigation report).
+- TMR-1029 (a robot vacuum that dragged a cat by its tail, Zhejiang, 2 March 2026): incident type `injury` -> `malfunction` (injury types are for people; harm to an animal is property damage). The Phoenix (ifeng) item is a self-media retelling and is no longer counted; the Yangtse Evening Post and Xinwang reports are the two counted sources.
 
 Data, 2026-12-17
 
