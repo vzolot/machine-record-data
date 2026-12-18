@@ -36,6 +36,7 @@ Data
 Data, 2026-12-18
 
 - TMR-1019 to TMR-1024 (new): six workplace accidents in Sweden from 2014 to 2016 in which a robot itself caused the harm, from employers' notifications to Arbetsmiljöverket under chapter 3, section 3a of the Work Environment Act, released on request as case 26-9917 on 17 December 2026 (a first batch: notifications filed in 2015 and 2016). Category `industrial`, incident type `injury`, stage `report` on the document; one serious injury (broken ribs and a punctured lung, Örebro County, 2015) and five minor injuries, the first minor injuries among industrial cases. The employers are not named and no company is assigned; places are given at most as a county. In the same files, notifications where a robot was only nearby (falls, burns, electric shock) or where the injury is not described were not added, and the one death in them is TMR-1018.
+- TMR-0084 (Tesla Robotaxi, Austin): InsideEVs and Engadget added as second and third sources. Date of incident 2025-07-06 (the date of a press article) -> June 2025, month precision: the first video of the ride was posted on 24 June 2025 and no source gives the day. Title and summary reworded to "made light contact with a parked Toyota"; the sources read do not say the robotaxi drove into the side of the car or grazed its tire.
 
 Data, 2026-12-17
 
