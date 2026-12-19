@@ -37,6 +37,7 @@ Data
 Data, 2026-12-19
 
 - TMR-0047 (PetPivot Autoscooper 11, Bronx, January 2025): the opinion and order of the U.S. District Court for the Southern District of New York of 24 February 2026 (No. 25-cv-5622) added as a source; stage report -> lawsuit, with a lawsuit event (filed 9 June 2025, moved to federal court 8 July 2025) and a follow-up event for the order. Title and summary rewritten: the court took the complaint's facts as true only for the motion, so the incident and the alleged sensor failure are attributed to the lawsuit, not stated as fact. Company name Pet Pivot -> PetPivot (chief #914).
+- TMR-1028 (Tesla Cybercab, Round Rock): seven retellings added by the 19 December cycle removed from the timeline; the CBS Austin report of 18 December kept as a follow-up entry (police expect an update the following week) and counted as an independent source; stage report -> follow_up (chief #936).
 - TMR-0183 (Aiper Elite Pro GS100, CPSC recall 23-784): severity no_harm -> minor_injury (the notice gives 17 reports of overheating including one minor burn); title and summary, which were the raw CPSC headline, written from the notice; the CPSC notice added as a source (chief #915).
 - TMR-0914 and TMR-0749 (OSHA): summaries that had been cut at 1,200 characters in mid-sentence completed from the OSHA accident abstracts (chief #915).
 - TMR-1031 (Tesla Cybercab, Miami Beach): "pedestrian-only" removed from the title; the Beachwalk is for pedestrians and cyclists (chief #915).
