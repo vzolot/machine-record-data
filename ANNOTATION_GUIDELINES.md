@@ -8,7 +8,7 @@ One case is one real-world event: something that happened at a time and a place 
 
 Automated machines include industrial palletizers and automated guided vehicles even when the source does not call them robots. Other industrial machinery, such as a packaging, press or processing line, is in scope when an official source or the machine's maker calls it a robot.
 
-A workplace accident is a case when the robot itself caused the harm: its movement, its start, or a load or tooling that came loose from its gripper and struck someone. An accident near a robot that the robot did not cause (a fall in the cell, a hand tool, a part carried by a hoist) is not a case.
+A workplace accident is a case when the robot itself caused the harm: its movement, its start, or a load or tooling that came loose from its gripper and caused the harm. An accident near a robot that the robot did not cause (a fall in the cell, a hand tool, a part carried by a hoist) is not a case.
 
 Out of scope: product launches, demos that went as planned, funding news, opinion pieces, fiction, military and police robots in combat use, and anything where no physical machine was involved.
 
