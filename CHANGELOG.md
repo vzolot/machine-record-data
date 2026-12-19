@@ -34,6 +34,11 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-20
+
+- TMR-0234 (Xinjiang performance): severity minor_injury -> no_harm, incident_type injury -> malfunction. No source read establishes an injury: SCMP reports the mother saying the boy was unharmed; VnExpress and The Cool Down, citing Chinese media, say he was not seriously injured (chief #988).
+- TMR-0172 (humanoid collapse at Computex 2026): category other -> humanoid, company Qualcomm -> NEURA Robotics (the maker; Tom's Hardware identifies the machine as NEURA's 4NE-1 prototype shown by its partner Qualcomm, which stays in the summary), robot_model 4NE-1, location Taipei, Taiwan, new title. Date 2026-07-26 (the day of a social media post) -> June 2026, month precision: the show opened on 2 June 2026 and no source read gives the day (chief #988).
+
 Data, 2026-12-19
 
 - TMR-0047 (PetPivot Autoscooper 11, Bronx, January 2025): the opinion and order of the U.S. District Court for the Southern District of New York of 24 February 2026 (No. 25-cv-5622) added as a source; stage report -> lawsuit, with a lawsuit event (filed 9 June 2025, moved to federal court 8 July 2025) and a follow-up event for the order. Title and summary rewritten: the court took the complaint's facts as true only for the motion, so the incident and the alleged sensor failure are attributed to the lawsuit, not stated as fact. Company name Pet Pivot -> PetPivot (chief #914).
