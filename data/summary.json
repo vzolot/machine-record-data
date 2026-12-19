@@ -1,14 +1,14 @@
 {
- "total": 331,
- "events": 572,
- "sources": 991,
+ "total": 336,
+ "events": 580,
+ "sources": 999,
  "distinct_source_domains": 447,
  "sgo_links": 32,
  "by_category": {
-  "autonomous_vehicle": 162,
-  "industrial": 53,
+  "autonomous_vehicle": 161,
+  "industrial": 60,
   "delivery": 25,
-  "humanoid": 25,
+  "humanoid": 24,
   "consumer": 23,
   "robot_arm": 19,
   "surgical": 11,
@@ -17,28 +17,28 @@
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 87,
-  "serious_injury": 74,
+  "minor_injury": 93,
+  "serious_injury": 75,
   "property_damage": 73,
-  "no_harm": 61,
+  "no_harm": 59,
   "fatality": 36
  },
  "by_escalation_stage": {
-  "report": 194,
+  "report": 197,
   "investigation": 52,
   "recall": 31,
-  "follow_up": 28,
-  "lawsuit": 13,
+  "follow_up": 29,
+  "lawsuit": 14,
   "criminal_charge": 4,
   "regulator": 4,
   "fine": 4,
   "settlement": 1
  },
  "by_origin": {
-  "news": 184,
+  "news": 182,
   "nhtsa": 78,
   "osha": 39,
-  "arbetsmiljoverket": 8,
+  "arbetsmiljoverket": 15,
   "transportstyrelsen": 7,
   "niosh_face": 4,
   "cpsc": 3,
@@ -47,11 +47,11 @@
   "cn_report": 2
  },
  "by_company": {
-  "Waymo": 99,
-  "unattributed": 92,
+  "unattributed": 99,
+  "Waymo": 98,
   "Tesla": 13,
-  "Unitree Robotics": 10,
   "Starship Technologies": 9,
+  "Unitree Robotics": 9,
   "Cruise": 9,
   "Avride": 8,
   "Zoox": 8,
@@ -79,7 +79,7 @@
   "Volkswagen": 1,
   "AIDOL": 1,
   "FANUC": 1,
-  "Pet Pivot": 1,
+  "PetPivot": 1,
   "Wybotics": 1,
   "Medtronic": 1,
   "Daxbot": 1,
@@ -125,7 +125,7 @@
   "2014": 1,
   "2015": 8,
   "2016": 8,
-  "2017": 9,
+  "2017": 16,
   "2018": 9,
   "2019": 15,
   "2020": 12,
@@ -134,12 +134,12 @@
   "2023": 20,
   "2024": 26,
   "2025": 67,
-  "2026": 122
+  "2026": 120
  },
  "by_source_language": {
-  "unknown": 622,
-  "en": 284,
-  "sv": 23,
+  "unknown": 620,
+  "en": 287,
+  "sv": 30,
   "ja": 22,
   "zh": 18,
   "de": 7,
@@ -149,5 +149,5 @@
   "et": 1,
   "es": 1
  },
- "exported_at": "2026-12-18T14:35:04+00:00"
+ "exported_at": "2026-12-19T13:45:19+00:00"
 }
