@@ -36,6 +36,7 @@ Data
 
 Data, 2026-12-19
 
+- TMR-0081 (Waymo, drive-thru in Los Angeles, April 2026) removed from the published set: the case rested on a single viral social media video retold by one outlet, with no independent reporting or company statement and no harm (source audit, chief #912).
 - TMR-1032 to TMR-1038 (new): seven workplace accidents in Sweden in 2017 in which a robot itself caused the harm, from employers' notifications to Arbetsmiljöverket released as case 26-9917 (second batch: the 17 notifications filed in 2017). Category `industrial`, incident type `injury`, stage `report` on the document; one serious injury (a hand driven onto knives by a sack that slipped from a robot's vacuum gripper, three severed nerves) and six minor injuries, four of them coded `minor_injury` because the notification reports a person caught or struck without describing the injury, which each summary says. In three cases the harm came from a load or tooling that came loose from the robot. TMR-1035 rests on two notifications of one accident that give different days, so its date has month precision. The employers are not named and no company is assigned. Nine notifications of 2017 were not added: a window-installation robot and a demolition robot (classes outside the register), and seven where the robot did not cause the harm or the mechanism is unclear.
 
 Data, 2026-12-18
