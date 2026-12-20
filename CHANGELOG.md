@@ -37,6 +37,8 @@ Data
 
 Data, 2026-12-20
 
+- TMR-1028, TMR-0068, TMR-1031: timeline entries that only retold what was already recorded, with no new step in the case, removed (eight, six and two entries). TMR-0068: the New York Times article of 1 April 2026 is typed as a report and counted as an independent source (chief #1048).
+- TMR-1025, TMR-1026, TMR-1040: the timeline entry for the local government's investigation report is now an English description written from the report, in place of the Chinese document title (chief #1048).
 - TMR-0234 (Xinjiang performance): severity minor_injury -> no_harm, incident_type injury -> malfunction. No source read establishes an injury: SCMP reports the mother saying the boy was unharmed; VnExpress and The Cool Down, citing Chinese media, say he was not seriously injured (chief #988).
 - TMR-0172 (humanoid collapse at Computex 2026): category other -> humanoid, company Qualcomm -> NEURA Robotics (the maker; Tom's Hardware identifies the machine as NEURA's 4NE-1 prototype shown by its partner Qualcomm, which stays in the summary), robot_model 4NE-1, location Taipei, Taiwan, new title. Date 2026-07-26 (the day of a social media post) -> June 2026, month precision: the show opened on 2 June 2026 and no source read gives the day (chief #988).
 - TMR-0056 (Globus Medical, FDA Warning Letter 685606): third independent source added (Regulatory Focus, 14 August 2024, own reporting from the letter); Globus Medical's Form 8-K (filed 13 August 2024) as the company's statement; FDA's close-out letter of 14 October 2026 as a regulator event. Stage unchanged. The case now meets the three-domain rule for serious harm with a named company (chief #990).
