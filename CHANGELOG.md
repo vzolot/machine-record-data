@@ -44,6 +44,11 @@ Data, 2026-12-20
 - TMR-0158 (Honda seat recall): NHTSA Part 573 report 26V-054 and the NHTSA record of recall 24V-859 added; stage report -> recall, severity property_damage -> no_harm (no damage or injury reported), new title without "at Honda factory" (the report names the seat frame supplier), summary written from the documents. Date 2026-02-05 (a news article) -> 2024-11-15, the day NHTSA received the first recall report (chief #993).
 - TMR-0170 (Aiper pool cleaner, Canada): Health Canada recall RA-77225 added as the source of the recall; date 2025-04-12 (a news article) -> 2025-04-09, the day the recall was published; summary written from the notice; the title no longer says the fire prompted the recall (the notice reports a joint recall with the United States and one fire report in Canada) (chief #994).
 - TMR-0205 (Husqvarna Automower, UK): OPSS notice 2111-0087 added as the source of the recall; date 2022-07-05 (a news article) -> 2021-10-20, the recall date in the notice; title no longer says the recall was made by the OPSS; location United Kingdom; summary written from the notice (chief #995).
+- TMR-0158: company Honda -> Adient. Honda's report 26V-054 names Adient US LLC as the seat frame supplier and says the supplier changed the software of the bolt tightening equipment; Honda stays in the title and summary as the company that recalled the vehicles (chief #997).
+- TMR-0234: stage follow_up -> report; the timeline holds one report entry (chief #999).
+- TMR-0755 (Steinbach pool cleaning robot) and TMR-0756 (Honda Miimo): title and summary were the raw EU Safety Gate record and are now written from alerts SR/00867/25 and A12/03112/24; severity property_damage -> no_harm (the alerts describe a risk and report no damage or injury); robot_model holds the model, not the brand. TMR-0756: date 2024-11-08 (the weekly report) -> 2024-07-29, the date of the recall measure in the alert (chief #998).
+- TMR-0898 (iamo test vehicle, Dänikon): summary attributes each account (NZZ, Tages-Anzeiger) and adds ASTRA's description of the event; a wrong archive copy removed from the NZZ source.
+- TMR-0954 (Waymo recalls): summary gives dates instead of weekdays (announced 20 November 2026, filed the day before; NHTSA's records are dated 20 November).
 
 Data, 2026-12-19
 
