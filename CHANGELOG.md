@@ -37,6 +37,7 @@ Data
 
 Data, 2026-12-20
 
+- TMR-0068 (Baidu Apollo Go, Wuhan): stage follow_up -> report. After the retellings were removed, every entry in the timeline is a first report of the same evening and no later development is recorded (chief #1054).
 - TMR-1028, TMR-0068, TMR-1031: timeline entries that only retold what was already recorded, with no new step in the case, removed (eight, six and two entries). TMR-0068: the New York Times article of 1 April 2026 is typed as a report and counted as an independent source (chief #1048).
 - TMR-1025, TMR-1026, TMR-1040: the timeline entry for the local government's investigation report is now an English description written from the report, in place of the Chinese document title (chief #1048).
 - TMR-0234 (Xinjiang performance): severity minor_injury -> no_harm, incident_type injury -> malfunction. No source read establishes an injury: SCMP reports the mother saying the boy was unharmed; VnExpress and The Cool Down, citing Chinese media, say he was not seriously injured (chief #988).
