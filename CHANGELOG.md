@@ -19,6 +19,7 @@ Vocabulary and rules, following the pilot
 - Scope of automated machines: industrial palletizers and automated guided vehicles are in scope even when the source does not call them robots; other industrial machinery (a packaging, press or processing line) is in scope when an official source or the machine's maker calls it a robot (added 2026-12-17).
 - `incident_type` with `origin = arbetsmiljoverket`: a row built on an employer's notification to the Swedish Work Environment Authority is coded from the event it reports (`injury`, `fatality`), like Transportstyrelsen operator reports; a row built on the authority's own investigation file is `investigation`. An employer's notification obtained through a records request sets `stage_evidence = document` (added 2026-12-18).
 - Scope of workplace accidents: a case when the robot itself caused the harm (its movement, its start, or a load or tooling that came loose from its gripper and caused the harm); an accident near a robot that the robot did not cause is not a case. An employer's notification that reports a person caught or struck by a robot without describing the injury is `minor_injury`, under the existing rule for "injured" without detail (added 2026-12-19).
+- Scope of recalls: a recall or withdrawal of a robot over the substances it is made of (restricted chemicals in solder, cables or plastics) is out of scope; a recall over what the machine does or can do in use (cuts, fire, overheating, electric shock, unexpected movement) stays in scope (added 2026-12-20).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -49,6 +50,9 @@ Data, 2026-12-20
 - TMR-0755 (Steinbach pool cleaning robot) and TMR-0756 (Honda Miimo): title and summary were the raw EU Safety Gate record and are now written from alerts SR/00867/25 and A12/03112/24; severity property_damage -> no_harm (the alerts describe a risk and report no damage or injury); robot_model holds the model, not the brand. TMR-0756: date 2024-11-08 (the weekly report) -> 2024-07-29, the date of the recall measure in the alert (chief #998).
 - TMR-0898 (iamo test vehicle, Dänikon): summary attributes each account (NZZ, Tages-Anzeiger) and adds ASTRA's description of the event; a wrong archive copy removed from the NZZ source.
 - TMR-0954 (Waymo recalls): summary gives dates instead of weekdays (announced 20 November 2026, filed the day before; NHTSA's records are dated 20 November).
+- TMR-1039 added: an Amazon Prime Air MK30 delivery drone came down in a residential garden in Darlington, England, on 29 July 2026 (collision, property_damage, stage investigation). Sources: Teesside Live, GB News (the AAIB confirmed it had begun inquiries) and the Press Association via The Irish News; the cause, an object on a passing vehicle, is given as Amazon's account (chief #992).
+- TMR-0757 (EU Safety Gate alert A12/03051/23, a robotic vacuum cleaner) withdrawn: the alert is about restricted substances in the solder and the cable, not about how the machine works or fails, which is outside the scope of the register (chief #998).
+- TMR-1028 (Tesla Cybercab, Round Rock): a retelling attached by the 20 December cycle and typed as a regulator step removed from the timeline; stage back to follow_up (NHTSA has not opened an investigation).
 
 Data, 2026-12-19
 
