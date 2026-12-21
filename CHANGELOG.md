@@ -38,6 +38,7 @@ Data
 Data, 2026-12-21
 
 - TMR-0119 (Cruise, San Francisco, 2 October 2023): the timeline goes from 21 entries to 13. Removed: repeats of the DMV suspension of 24 October 2023 (three) and of the recall of 950 vehicles of 8 November 2023 (three), a headline-only entry that repeated the federal probes of 25 January 2024, and the recall of 1,194 vehicles over hard braking of 22 August 2024, which belongs to TMR-0213 (its article is no longer a source of this case). The entry of 27 October 2023 is now a follow-up dated 26 October 2023: Cruise paused driverless operations across all its fleets (Smart Cities Dive). Stage unchanged.
+- TMR-1031 (Tesla Cybercab, Miami Beach Beachwalk, 16 December 2026): "driverless" removed from the title, because no source says whether anyone was inside the vehicle. New slug; the old address redirects.
 
 Data, 2026-12-20
 
