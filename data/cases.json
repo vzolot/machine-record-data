@@ -5,7 +5,7 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-20T13:59:04+00:00",
+ "exported_at": "2026-12-21T17:27:09+00:00",
  "total": 337,
  "cases": [
   {
@@ -1162,7 +1162,7 @@
    "incident_type": "malfunction",
    "severity": "no_harm",
    "location": "Wuhan, China",
-   "escalation_stage": "follow_up",
+   "escalation_stage": "report",
    "sources": 22,
    "date_precision": "day",
    "environment": "street",
@@ -1176,7 +1176,7 @@
    "incident_reports": null,
    "events": 15,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-20 08:49:16.181212+00"
+   "updated_at": "2026-12-20 19:08:49.570068+00"
   },
   {
    "ref": "TMR-0069",
@@ -2099,7 +2099,7 @@
    "severity": "serious_injury",
    "location": "San Francisco, California, USA",
    "escalation_stage": "criminal_charge",
-   "sources": 46,
+   "sources": 43,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
@@ -2110,7 +2110,7 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "events": 21,
+   "events": 13,
    "published_at": "2026-08-02 21:58:43.286187+00",
    "updated_at": "2026-12-12 16:08:16.683438+00"
   },

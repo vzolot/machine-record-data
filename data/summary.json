@@ -1,7 +1,7 @@
 {
  "total": 337,
- "events": 592,
- "sources": 1013,
+ "events": 584,
+ "sources": 1012,
  "distinct_source_domains": 453,
  "sgo_links": 31,
  "by_category": {
@@ -24,10 +24,10 @@
   "fatality": 37
  },
  "by_escalation_stage": {
-  "report": 198,
+  "report": 199,
   "investigation": 53,
   "recall": 31,
-  "follow_up": 28,
+  "follow_up": 27,
   "lawsuit": 14,
   "criminal_charge": 4,
   "regulator": 4,
@@ -139,7 +139,7 @@
   "2026": 120
  },
  "by_source_language": {
-  "unknown": 619,
+  "unknown": 618,
   "en": 300,
   "sv": 30,
   "ja": 22,
@@ -151,5 +151,5 @@
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-20T13:59:04+00:00"
+ "exported_at": "2026-12-21T17:27:09+00:00"
 }
