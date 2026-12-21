@@ -35,6 +35,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-21
+
+- TMR-0119 (Cruise, San Francisco, 2 October 2023): the timeline goes from 21 entries to 13. Removed: repeats of the DMV suspension of 24 October 2023 (three) and of the recall of 950 vehicles of 8 November 2023 (three), a headline-only entry that repeated the federal probes of 25 January 2024, and the recall of 1,194 vehicles over hard braking of 22 August 2024, which belongs to TMR-0213 (its article is no longer a source of this case). The entry of 27 October 2023 is now a follow-up dated 26 October 2023: Cruise paused driverless operations across all its fleets (Smart Cities Dive). Stage unchanged.
+
 Data, 2026-12-20
 
 - TMR-0068 (Baidu Apollo Go, Wuhan): stage follow_up -> report. After the retellings were removed, every entry in the timeline is a first report of the same evening and no later development is recorded (chief #1054).
