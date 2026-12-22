@@ -39,6 +39,10 @@ Data, 2026-12-22
 
 - TMR-0237 (chess robot, Moscow): date corrected from 21 to 19 July 2022, the day given by the Guardian and NBC News (CBS News says Thursday, 21 July); NBC News added as a source. TMR-0171 (DoorDash robot, Chandler, Arizona): dated to 15 June 2026 instead of the month. These two and TMR-0160 (robotic vacuum fire, Fenton, Missouri) now have a summary of the facts instead of a repeat of the title.
 - TMR-0160 (robotic vacuum fire, Fenton, Missouri, March 2024): severity `property_damage` -> `no_harm`, because the source read reports no damage to anything but the vacuum itself. The title and the timeline entry now say that it caught fire, not that it exploded, and no longer mention a broader safety problem. New slug; the old address redirects (chief #1136).
+- TMR-0160: date corrected from 5 to 1 March 2024 (5 March is the day of the KSDK report); summary and timeline entry rewritten from the KSDK report itself (chief #1137).
+- TMR-0905 (autonomous bus, Toyooka, Japan, 9 November 2026): summary and the timeline entry of 21 December rewritten from the city's own interim report on the causes, added as a source. The entry and the stage are `follow_up`, not `investigation`, because the city runs the trial.
+- TMR-0084 (Tesla Robotaxi, Austin, June 2025): Torque News added as a source, not counted as independent; the summary now says that the published accounts rest on one rider's video (chief #1138).
+- TMR-0068 (Baidu Apollo Go, Wuhan, 31 March 2026): a Bloomberg report of 29 April 2026 on suspended licences added; the entry sourced to the South China Morning Post now says what that article reports, a scaling back of licences short of a complete halt. TMR-1040 (Luntai County, Xinjiang): the investigation report is dated 17 July 2025 (chief #1139).
 
 Data, 2026-12-21
 
