@@ -43,6 +43,8 @@ Data, 2026-12-22
 - TMR-0905 (autonomous bus, Toyooka, Japan, 9 November 2026): summary and the timeline entry of 21 December rewritten from the city's own interim report on the causes, added as a source. The entry and the stage are `follow_up`, not `investigation`, because the city runs the trial.
 - TMR-0084 (Tesla Robotaxi, Austin, June 2025): Torque News added as a source, not counted as independent; the summary now says that the published accounts rest on one rider's video (chief #1138).
 - TMR-0068 (Baidu Apollo Go, Wuhan, 31 March 2026): a Bloomberg report of 29 April 2026 on suspended licences added; the entry sourced to the South China Morning Post now says what that article reports, a scaling back of licences short of a complete halt. TMR-1040 (Luntai County, Xinjiang): the investigation report is dated 17 July 2025 (chief #1139).
+- TMR-1041 added: four encounters between police drones and Amazon delivery drones reported by the police in Meridian, Idaho, dated by the first dated one, 18 November 2026 (`near_miss`, `no_harm`; KBOI and Idaho News 6). Marked `disputed`: Amazon says none of the four was a near midair collision (chief #1140).
+- Four cases withdrawn: TMR-0151 (exoskeleton session) and TMR-0046 (private hospital, Tasmania), because the date of the event is not known and each rests on one source; TMR-0144 (demolition robots, Washington State), because the official alert describes two separate incidents and gives no dates; TMR-0028 (porcelain factory, Hunan), because the reports found repeat one account (chief #1141, #1143, #1144, #1145).
 
 Data, 2026-12-21
 
