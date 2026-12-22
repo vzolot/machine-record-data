@@ -1,32 +1,32 @@
 {
  "total": 337,
- "events": 584,
- "sources": 1012,
- "distinct_source_domains": 453,
+ "events": 589,
+ "sources": 1020,
+ "distinct_source_domains": 455,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 161,
-  "industrial": 61,
-  "delivery": 26,
+  "industrial": 60,
+  "delivery": 27,
   "humanoid": 25,
   "consumer": 22,
-  "robot_arm": 19,
-  "surgical": 11,
+  "robot_arm": 18,
+  "surgical": 10,
   "service": 6,
-  "warehouse_amr": 3,
-  "other": 3
+  "other": 5,
+  "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 92,
-  "serious_injury": 75,
-  "property_damage": 70,
-  "no_harm": 63,
+  "minor_injury": 93,
+  "serious_injury": 71,
+  "property_damage": 69,
+  "no_harm": 67,
   "fatality": 37
  },
  "by_escalation_stage": {
-  "report": 199,
+  "report": 196,
   "investigation": 53,
-  "recall": 31,
+  "recall": 34,
   "follow_up": 27,
   "lawsuit": 14,
   "criminal_charge": 4,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 183,
+  "news": 180,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -44,18 +44,19 @@
   "cpsc": 3,
   "astra": 3,
   "cn_report": 3,
+  "fda": 3,
   "safetygate": 2
  },
  "by_company": {
-  "unattributed": 98,
   "Waymo": 98,
+  "unattributed": 94,
   "Tesla": 13,
   "Starship Technologies": 9,
   "Unitree Robotics": 9,
   "Cruise": 9,
   "Avride": 8,
   "Zoox": 8,
-  "Amazon": 5,
+  "Amazon": 6,
   "Coco Robotics": 4,
   "Intuitive Surgical": 4,
   "Baidu": 3,
@@ -70,6 +71,7 @@
   "Navya": 2,
   "Adastec": 2,
   "Verne": 2,
+  "Lifeward": 2,
   "Ocado": 1,
   "Kiwibot": 1,
   "Knightscope": 1,
@@ -113,7 +115,8 @@
   "Nuro": 1,
   "CRRC Shandong Locomotive & Rolling Stock Co., Ltd": 1,
   "Guangzhou Wanbao Special Refrigeration Equipment Co., Ltd": 1,
-  "Xinjiang Yonghe Trading Co., Ltd": 1
+  "Xinjiang Yonghe Trading Co., Ltd": 1,
+  "Wandercraft": 1
  },
  "by_year": {
   "1979": 1,
@@ -127,29 +130,29 @@
   "2014": 1,
   "2015": 8,
   "2016": 8,
-  "2017": 16,
-  "2018": 9,
-  "2019": 15,
-  "2020": 12,
+  "2017": 17,
+  "2018": 8,
+  "2019": 14,
+  "2020": 13,
   "2021": 18,
   "2022": 7,
   "2023": 19,
-  "2024": 27,
+  "2024": 26,
   "2025": 68,
-  "2026": 120
+  "2026": 121
  },
  "by_source_language": {
-  "unknown": 618,
-  "en": 300,
+  "unknown": 614,
+  "en": 309,
   "sv": 30,
-  "ja": 22,
+  "ja": 24,
   "zh": 19,
   "de": 7,
+  "fr": 6,
   "hr": 6,
-  "fr": 5,
   "el": 2,
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-21T17:27:09+00:00"
+ "exported_at": "2026-12-22T15:28:21+00:00"
 }
