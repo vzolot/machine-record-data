@@ -39,6 +39,7 @@ Data
 
 Data, 2026-12-22
 
+- New case TMR-1045: on 4 February 2026 an Amazon Prime Air MK30 delivery drone hit the side of an apartment building in Richardson, Texas, and came down on a walkway; no one was hurt and no cause has been reported. `delivery`, `collision`, `property_damage`, stage `report`, from FOX 4 (KDFW) and FLYING (chief #1175).
 - TMR-0237 (chess robot, Moscow): date corrected from 21 to 19 July 2022, the day given by the Guardian and NBC News (CBS News says Thursday, 21 July); NBC News added as a source. TMR-0171 (DoorDash robot, Chandler, Arizona): dated to 15 June 2026 instead of the month. These two and TMR-0160 (robotic vacuum fire, Fenton, Missouri) now have a summary of the facts instead of a repeat of the title.
 - TMR-0160 (robotic vacuum fire, Fenton, Missouri, March 2024): severity `property_damage` -> `no_harm`, because the source read reports no damage to anything but the vacuum itself. The title and the timeline entry now say that it caught fire, not that it exploded, and no longer mention a broader safety problem. New slug; the old address redirects (chief #1136).
 - TMR-0160: date corrected from 5 to 1 March 2024 (5 March is the day of the KSDK report); summary and timeline entry rewritten from the KSDK report itself (chief #1137).
