@@ -115,7 +115,7 @@ True when the sources of a case contradict each other on a material fact (what h
 
 Every source carries its tier at the time of publication. Tier 1: wire agencies, national outlets, public broadcasters, regulators, courts. Tier 2: every other outlet that does its own reporting, including unknown regional papers. Tier 3: social networks, blogs, tabloids, content farms and syndication portals; never counted as corroboration. The lists are published in [tmr-gates](https://github.com/vzolot/tmr-gates). `counted_independent` marks the sources that counted toward the two-domain rule when the case was published.
 
-Independence is about where the account comes from, not about how many outlets carry it. Outlets whose own staff examined the same recording of the event and describe what it shows each count. Outlets that repeat one person's words, one press release or another outlet's report count once. When every account rests on a single recording, the summary says so.
+Independence is about where the account comes from, not about how many outlets carry it. Outlets whose own staff examined the same recording of the event and describe what it shows each count, but only when the reports establish who made the recording and where and when it was made. A clip of unknown origin stays one unconfirmed social media post, however many outlets describe it. Outlets that repeat one person's words, one press release or another outlet's report count once. When every account rests on a single recording, the summary says so.
 
 ## Publication gates
 
