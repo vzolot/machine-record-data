@@ -59,7 +59,7 @@ The kind of machine, not what happened to it.
 | `consumer` | home robot: vacuum, lawn mower, pool cleaner, toy, companion |
 | `service` | commercial service robot: quadruped, security, cleaning, hospitality, patrol |
 | `agricultural` | farm or field robot |
-| `other` | physical robot that fits none of the above |
+| `other` | physical robot that fits none of the above, including a powered exoskeleton worn by a person, in a clinic or at home |
 
 ### `incident_type` (closed set)
 
@@ -83,7 +83,7 @@ What happened, one value. When several apply, the most consequential wins in thi
 | `fine` | the case is a fine or penalty |
 | `citation` | the case is a regulator's citation |
 
-A row created from a regulator's document carries the type of that document, not of the underlying event: `origin = nhtsa` is `collision` (a Standing General Order filing is a crash report), `origin = osha` is `investigation` (an inspection record), `origin = cpsc` and `origin = safetygate` are `recall`. `origin = transportstyrelsen` is coded from the event the operator reports (a collision report is `collision`), because the document is the operator's own account of the incident, not a regulatory action. For the same reason a row with `origin = arbetsmiljoverket` built on an employer's notification to the Swedish Work Environment Authority (chapter 3, section 3a of the Work Environment Act) is coded from the event it reports (a worker pinned by a robot is `injury`), while a row built on the authority's own investigation file is `investigation`. The harm is in `severity`. A press case about the same event is coded from the event, and so is a row with `origin = cn_report`: a Chinese government accident investigation report goes through the same pipeline as the press, so its type is the event the report investigates (a worker crushed by a robot arm is coded from that), not `investigation`.
+A row created from a regulator's document carries the type of that document, not of the underlying event: `origin = nhtsa` is `collision` (a Standing General Order filing is a crash report), `origin = osha` is `investigation` (an inspection record), `origin = cpsc`, `origin = safetygate` and `origin = fda` (a recall record of the U.S. Food and Drug Administration) are `recall`. `origin = transportstyrelsen` is coded from the event the operator reports (a collision report is `collision`), because the document is the operator's own account of the incident, not a regulatory action. For the same reason a row with `origin = arbetsmiljoverket` built on an employer's notification to the Swedish Work Environment Authority (chapter 3, section 3a of the Work Environment Act) is coded from the event it reports (a worker pinned by a robot is `injury`), while a row built on the authority's own investigation file is `investigation`. The harm is in `severity`. A press case about the same event is coded from the event, and so is a row with `origin = cn_report`: a Chinese government accident investigation report goes through the same pipeline as the press, so its type is the event the report investigates (a worker crushed by a robot arm is coded from that), not `investigation`.
 
 ### `severity` (closed set, ordered)
 

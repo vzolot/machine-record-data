@@ -20,6 +20,7 @@ Vocabulary and rules, following the pilot
 - `incident_type` with `origin = arbetsmiljoverket`: a row built on an employer's notification to the Swedish Work Environment Authority is coded from the event it reports (`injury`, `fatality`), like Transportstyrelsen operator reports; a row built on the authority's own investigation file is `investigation`. An employer's notification obtained through a records request sets `stage_evidence = document` (added 2026-12-18).
 - Scope of workplace accidents: a case when the robot itself caused the harm (its movement, its start, or a load or tooling that came loose from its gripper and caused the harm); an accident near a robot that the robot did not cause is not a case. An employer's notification that reports a person caught or struck by a robot without describing the injury is `minor_injury`, under the existing rule for "injured" without detail (added 2026-12-19).
 - Scope of recalls: a recall or withdrawal of a robot over the substances it is made of (restricted chemicals in solder, cables or plastics) is out of scope; a recall over what the machine does or can do in use (cuts, fire, overheating, electric shock, unexpected movement) stays in scope (added 2026-12-20).
+- `origin` gains the value `fda`: a case built on a recall record of the U.S. Food and Drug Administration, with `incident_type = recall`. A powered exoskeleton worn by a person is `category = other`, in a clinic or at home (added 2026-12-22).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -45,6 +46,7 @@ Data, 2026-12-22
 - TMR-0068 (Baidu Apollo Go, Wuhan, 31 March 2026): a Bloomberg report of 29 April 2026 on suspended licences added; the entry sourced to the South China Morning Post now says what that article reports, a scaling back of licences short of a complete halt. TMR-1040 (Luntai County, Xinjiang): the investigation report is dated 17 July 2025 (chief #1139).
 - TMR-1041 added: four encounters between police drones and Amazon delivery drones reported by the police in Meridian, Idaho, dated by the first dated one, 18 November 2026 (`near_miss`, `no_harm`; KBOI and Idaho News 6). Marked `disputed`: Amazon says none of the four was a near midair collision (chief #1140).
 - Four cases withdrawn: TMR-0151 (exoskeleton session) and TMR-0046 (private hospital, Tasmania), because the date of the event is not known and each rests on one source; TMR-0144 (demolition robots, Washington State), because the official alert describes two separate incidents and gives no dates; TMR-0028 (porcelain factory, Hunan), because the reports found repeat one account (chief #1141, #1143, #1144, #1145).
+- Three exoskeleton recalls added from FDA recall records: TMR-1042 (ReWalk Personal 6.0, August 2017, 127 units, Z-0944-2018), TMR-1043 (ReWalk, February 2020, 350 units, Z-1553-2021) and TMR-1044 (Wandercraft Atalante X, April 2025, three units, Z-1739-2025) (chief #1146, #1147).
 
 Data, 2026-12-21
 
