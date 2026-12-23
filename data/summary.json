@@ -1,13 +1,13 @@
 {
- "total": 337,
- "events": 589,
- "sources": 1020,
- "distinct_source_domains": 455,
+ "total": 343,
+ "events": 601,
+ "sources": 1038,
+ "distinct_source_domains": 463,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 161,
   "industrial": 60,
-  "delivery": 27,
+  "delivery": 33,
   "humanoid": 25,
   "consumer": 22,
   "robot_arm": 18,
@@ -17,15 +17,15 @@
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 93,
+  "minor_injury": 94,
   "serious_injury": 71,
-  "property_damage": 69,
-  "no_harm": 67,
+  "no_harm": 71,
+  "property_damage": 70,
   "fatality": 37
  },
  "by_escalation_stage": {
-  "report": 196,
-  "investigation": 53,
+  "report": 199,
+  "investigation": 56,
   "recall": 34,
   "follow_up": 27,
   "lawsuit": 14,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 180,
+  "news": 183,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -45,6 +45,7 @@
   "astra": 3,
   "cn_report": 3,
   "fda": 3,
+  "aaiu": 3,
   "safetygate": 2
  },
  "by_company": {
@@ -56,13 +57,14 @@
   "Cruise": 9,
   "Avride": 8,
   "Zoox": 8,
-  "Amazon": 6,
+  "Amazon": 7,
   "Coco Robotics": 4,
   "Intuitive Surgical": 4,
   "Baidu": 3,
   "Ecovacs": 3,
   "Boston Dynamics": 3,
   "EasyMile": 3,
+  "Manna": 3,
   "Serve Robotics": 2,
   "Husqvarna": 2,
   "Globus Medical": 2,
@@ -72,6 +74,7 @@
   "Adastec": 2,
   "Verne": 2,
   "Lifeward": 2,
+  "Wing": 2,
   "Ocado": 1,
   "Kiwibot": 1,
   "Knightscope": 1,
@@ -135,15 +138,15 @@
   "2019": 14,
   "2020": 13,
   "2021": 18,
-  "2022": 7,
-  "2023": 19,
-  "2024": 26,
+  "2022": 9,
+  "2023": 20,
+  "2024": 27,
   "2025": 68,
-  "2026": 121
+  "2026": 123
  },
  "by_source_language": {
   "unknown": 614,
-  "en": 309,
+  "en": 327,
   "sv": 30,
   "ja": 24,
   "zh": 19,
@@ -154,5 +157,5 @@
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-22T15:28:21+00:00"
+ "exported_at": "2026-12-23T15:25:14+00:00"
 }
