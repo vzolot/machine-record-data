@@ -12,7 +12,7 @@ A widely covered company accumulates more cases than a small manufacturer with t
 
 ## 3. There is a denominator only for driverless cars in California
 
-Rates per million miles exist where an operator reports both its crashes to NHTSA and its miles to the California Public Utilities Commission for the same months; the register publishes those on its site. For every other row there is a numerator and no base. Fleet sizes of delivery robots, humanoids, surgical systems and industrial arms are not public. A rate per unit is possible only for recalls, where `units_affected` is given.
+Rates per million miles exist where an operator reports both its crashes to NHTSA and its miles to the California Public Utilities Commission for the same months, and the miles are enough for a stable rate, which today means Waymo; the register publishes that rate on its site. For every other row there is a numerator and no base. Fleet sizes of delivery robots, humanoids, surgical systems and industrial arms are not public. A rate per unit is possible only for recalls, where `units_affected` is given.
 
 ## 4. Coverage was English-only until October 2026
 
