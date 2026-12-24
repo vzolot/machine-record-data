@@ -24,6 +24,7 @@ Vocabulary and rules, following the pilot
 - Independent sources: outlets that each examined the same recording of an event count separately when the reports establish who made it and where and when; a clip of unknown origin stays one unconfirmed post; outlets that repeat one person's words, one press release or another outlet count once; when every account rests on a single recording, the summary says so (added 2026-12-22).
 - Scope of tests: a failure during testing at a closed test site is a case only when a regulator or an accident investigation authority investigated or acted on that event and published a record of it, and the machine is of a model in commercial service; the title and summary say that it was a test. Testing on public roads or in flights over people is real use (added 2026-12-23).
 - `origin` gains the value `aaiu`: a case built on a final report or a listed investigation of Ireland's Air Accident Investigation Unit, with `incident_type = investigation`; the harm is in `severity` (added 2026-12-23).
+- New fields `software_cause`, `software_cause_by` and `software_cause_source_url` (in the public API and `cases.json`; the `cases.csv` columns follow): who named software as a cause of the event and where, `official` (the maker in its own recall report, a regulator or a court) or `alleged` (a party), empty otherwise. The mark is not a finding that software was the cause, and an empty value proves nothing (added 2026-12-25).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -38,6 +39,11 @@ Data
 - Duplicate sweep, same day. The two duplicates the pilot had found were of a kind the rule-based merge does not catch: one event written up twice from different articles, with dates a year or more apart. All 227 non-NHTSA published cases were scored into 322 candidate pairs by shared words, place, company and date; a language model (claude-opus-5-5) read each pair's titles, summaries and timelines and judged 33 pairs the same event; 29 were merged after the editor's read, into 23 surviving cases (the Waymo school-drop-off strike, the Austin shooting blockage and the Xi'an hug each had three or four rows). Each merged reference redirects to its survivor and the merge is on the corrections page. Published cases went from 284 to 253.
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
+
+Data, 2026-12-25
+
+- `software_cause = official` on eleven cases, each after the document was opened: the maker's recall report to NHTSA on TMR-0049, TMR-0059, TMR-0090, TMR-0115, TMR-0158, TMR-0213, TMR-0768, TMR-0954 and TMR-0978; the FDA recall record on TMR-0101 (root cause "Software design"); the OSHA accident record on TMR-0922, where a person's change to the vehicle's program is named. No case carries `alleged` yet (site change #1116).
+- TMR-1044 (Wandercraft Atalante X): the maker's own report to the FDA (MAUDE 3015000676-2025-00001) added as a source and a timeline entry: on 17 March 2025 in France an exoskeleton attached to a mobile patient lift lost lateral balance, the patient was not hurt and two staff members had minor injuries. No record says this incident led to the U.S. recall. Severity stays `no_harm` until the rule on such reports is written (chief #1332).
 
 Data, 2026-12-24
 
