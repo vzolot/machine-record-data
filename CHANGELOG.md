@@ -39,6 +39,12 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-24
+
+- TMR-0005 (Avride delivery robot, Jersey City): incident_type corrected from lawsuit to collision. No lawsuit is on record; the sources say the cyclist planned to sue, and the New York Times describes a collision. Stage and severity unchanged.
+- TMR-0094 (Ecovacs Deebot, proposed class action): lawsuit event dated 2023-05-11 added (United States District Court for the Northern District of California, case 3:23-cv-02319) and the stage raised from report to lawsuit; the summary now gives the filing facts as the plaintiff's allegations and says the outcome is not known to the register.
+- TMR-0993 (NIOSH FACE 84-20, Michigan, 1984): the summary and one timeline entry stated how the operator got into the robot's working area more firmly than the texts do. They now follow NIOSH's abstract of the report ("apparently entered") and its 1985 MMWR note (entered probably by climbing over, under or around the safety rail, reason unknown; rail on two sides).
+
 Data, 2026-12-23
 
 - TMR-0209 (XPeng IRON, shopping mall in southern China): date of the incident corrected from 2026-02-01 to 2026-01-31 (Business Insider and Interesting Engineering both place the fall on the Saturday). The title and summary no longer give a direction of the fall, because the sources describe it differently (fell backwards and ended up face down; fell face-first). New slug, the old one redirects. Two source titles replaced with the outlets' headlines and one unread source's title hidden.
