@@ -1,8 +1,8 @@
 {
- "total": 343,
- "events": 602,
- "sources": 1041,
- "distinct_source_domains": 464,
+ "total": 344,
+ "events": 607,
+ "sources": 1046,
+ "distinct_source_domains": 468,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 162,
@@ -12,19 +12,19 @@
   "consumer": 21,
   "robot_arm": 18,
   "surgical": 10,
-  "service": 6,
+  "service": 7,
   "other": 5,
   "warehouse_amr": 3
  },
  "by_severity": {
   "minor_injury": 94,
-  "serious_injury": 71,
+  "serious_injury": 72,
   "no_harm": 71,
   "property_damage": 70,
   "fatality": 37
  },
  "by_escalation_stage": {
-  "report": 198,
+  "report": 199,
   "investigation": 56,
   "recall": 34,
   "follow_up": 27,
@@ -35,7 +35,7 @@
   "settlement": 1
  },
  "by_origin": {
-  "news": 183,
+  "news": 184,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -116,8 +116,9 @@
   "LOXO": 1,
   "TGA Technische Gesellschaft Arbon": 1,
   "Nuro": 1,
+  "Stigtomta Kvarn": 1,
   "CRRC Shandong Locomotive & Rolling Stock Co., Ltd": 1,
-  "Guangzhou Wanbao Special Refrigeration Equipment Co., Ltd": 1,
+  "Guangzhou Nangong Automation Equipment Co., Ltd": 1,
   "Xinjiang Yonghe Trading Co., Ltd": 1,
   "Wandercraft": 1
  },
@@ -142,20 +143,20 @@
   "2023": 19,
   "2024": 27,
   "2025": 68,
-  "2026": 124
+  "2026": 125
  },
  "by_source_language": {
   "unknown": 613,
-  "en": 331,
+  "en": 332,
   "sv": 30,
   "ja": 24,
   "zh": 19,
+  "fr": 10,
   "de": 7,
-  "fr": 6,
   "hr": 6,
   "el": 2,
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-24T15:18:18+00:00"
+ "exported_at": "2026-12-25T15:23:33+00:00"
 }

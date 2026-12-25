@@ -1019,7 +1019,8 @@ TMR-1041,https://www.kivitv.com/nampa/meridian-police-report-4-close-calls-with-
 TMR-1042,https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0944-2018%22,fda.gov,1,1,True,en,2017-08-14,2026-12-22 08:18:11.199754+00,,True
 TMR-1043,https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-1553-2021%22,fda.gov,1,1,True,en,2020-02-28,2026-12-22 08:18:11.199754+00,,True
 TMR-1044,https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-1739-2025%22,fda.gov,1,1,True,en,2025-04-03,2026-12-22 08:18:11.199754+00,,True
-TMR-1044,https://ansm.sante.fr/informations-de-securite/aides-aux-soins-et-a-la-mobilite-divers-exosquelette-atalante-x-wandercraft,ansm.sante.fr,2,2,False,fr,2025-04-14,2026-12-22 08:18:11.199754+00,,True
+TMR-1044,https://api.fda.gov/device/event.json?search=report_number:%223015000676-2025-00001%22,fda.gov,1,1,False,en,2025-04-07,2026-12-24 22:49:26.398273+00,,True
+TMR-1044,https://ansm.sante.fr/informations-de-securite/aides-aux-soins-et-a-la-mobilite-divers-exosquelette-atalante-x-wandercraft,ansm.sante.fr,1,2,False,fr,2025-04-14,2026-12-22 08:18:11.199754+00,,True
 TMR-1045,https://www.fox4news.com/news/video-amazon-delivery-drone-crashes-texas,fox4news.com,2,2,True,en,2026-02-05,2026-12-22 19:08:13.978261+00,,True
 TMR-1045,https://www.flyingmag.com/amazon-drone-suffers-crash-texas/,flyingmag.com,2,2,True,en,2026-02-06,2026-12-22 19:08:13.978261+00,,True
 TMR-1046,https://kgtx7news.com/2026/03/01/delivery-drone-crashes-near-kemah-walmart-small-fire-reported/,kgtx7news.com,2,2,True,en,2026-03-01,2026-12-23 07:00:53.199878+00,,True
@@ -1027,12 +1028,12 @@ TMR-1046,https://dronexl.co/2026/11/22/amazon-mk30-drone-shampoo-delivery-risk-n
 TMR-1046,https://dronexl.co/tracker/drone-delivery/operators/wing/,dronexl.co,2,2,False,en,,2026-12-23 07:00:53.199878+00,,True
 TMR-1046,https://www.galvnews.com/news/drone-used-for-walmart-deliveries-crashes-catches-fire-in-kemah/article_d3fd72a6-6e4f-5966-8423-be8f9fdc1821.html,galvnews.com,2,2,False,en,,2026-12-23 07:00:53.199878+00,,False
 TMR-1047,https://www.siliconrepublic.com/machines/manna-drone-crash-balbriggan-dublin-delivery,siliconrepublic.com,2,2,False,en,2022-07-26,2026-12-23 07:02:31.406701+00,,True
-TMR-1047,https://aaiu.ie/wp-content/uploads/2023/11/Current-National-Investigations-2023-09-29-1.pdf,aaiu.ie,2,2,False,en,2023-09-29,2026-12-23 07:02:31.406701+00,,True
-TMR-1047,https://aaiu.ie/wp-content/uploads/2024/11/Final-Report-2024-011.pdf,aaiu.ie,2,2,True,en,2024-11-08,2026-12-23 07:02:31.406701+00,,True
+TMR-1047,https://aaiu.ie/wp-content/uploads/2023/11/Current-National-Investigations-2023-09-29-1.pdf,aaiu.ie,1,2,False,en,2023-09-29,2026-12-23 07:02:31.406701+00,,True
+TMR-1047,https://aaiu.ie/wp-content/uploads/2024/11/Final-Report-2024-011.pdf,aaiu.ie,1,2,True,en,2024-11-08,2026-12-23 07:02:31.406701+00,,True
 TMR-1048,https://www.dublininquirer.com/amid-plans-for-food-delivery-drones-to-spread-across-dublin-some-worry-about-safety/,dublininquirer.com,2,2,False,en,2025-02-19,2026-12-23 07:02:31.406701+00,,True
-TMR-1048,https://aaiu.ie/wp-content/uploads/2026/04/Report-2026-002.pdf,aaiu.ie,2,2,True,en,2026-04-24,2026-12-23 07:02:31.406701+00,,True
+TMR-1048,https://aaiu.ie/wp-content/uploads/2026/04/Report-2026-002.pdf,aaiu.ie,1,2,True,en,2026-04-24,2026-12-23 07:02:31.406701+00,,True
 TMR-1049,https://www.dublininquirer.com/amid-plans-for-food-delivery-drones-to-spread-across-dublin-some-worry-about-safety/,dublininquirer.com,2,2,False,en,2025-02-19,2026-12-23 07:02:31.406701+00,,True
-TMR-1049,https://aaiu.ie/wp-content/uploads/2026/10/Current-National-Investigations-2026-10-14-1.pdf,aaiu.ie,2,2,True,en,2026-10-15,2026-12-23 07:02:31.406701+00,,True
+TMR-1049,https://aaiu.ie/wp-content/uploads/2026/10/Current-National-Investigations-2026-10-14-1.pdf,aaiu.ie,1,2,True,en,2026-10-15,2026-12-23 07:02:31.406701+00,,True
 TMR-1050,https://www.abc.net.au/news/2022-09-30/food-delivery-drone-lands-on-power-lines-qld-browns-plains/101489670,abc.net.au,2,2,True,en,2022-09-30,2026-12-23 08:06:17.818232+00,,True
 TMR-1050,https://www.newsweek.com/wing-delivery-drone-power-line-australia-1747784,newsweek.com,2,2,False,en,2022-09-30,2026-12-23 08:06:17.818232+00,,True
 TMR-1050,https://mycitylogan.com.au/wing-drone-takes-power-out-in-browns-plains/,mycitylogan.com.au,2,2,True,en,2022-10-02,2026-12-23 08:06:17.818232+00,,True
@@ -1040,3 +1041,7 @@ TMR-1051,https://www.actionnewsnow.com/news/covering-california/california-regul
 TMR-1051,https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations,cpuc.ca.gov,1,1,True,en,2026-12-22,2026-12-24 10:10:58.368002+00,,True
 TMR-1051,https://m.economictimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms,m.economictimes.com,2,2,True,en,2026-12-23,2026-12-24 09:28:54.747506+00,https://web.archive.org/web/20261224092857/https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms?from=mdr,True
 TMR-1051,https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/,cnet.com,2,2,True,en,2026-12-23,2026-12-24 09:28:54.747506+00,http://web.archive.org/web/20261224092928/https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/,True
+TMR-1053,https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/accident-au-marche-de-noel-des-champs-elysees-une-employee-a-eu-8-doigts-sectionnes-alors-qu-elle-nettoyait-un-robot-patissier-3470648.html,france3-regions.franceinfo.fr,2,2,True,fr,2026-12-23,2026-12-25 12:18:54.159296+00,,True
+TMR-1053,https://www.20minutes.fr/faits_divers/4271969-20261224-nettoyait-machine-churros-vendeuse-perd-huit-doigts-marche-noel-champs-elysees,20minutes.fr,2,2,True,fr,2026-12-24,2026-12-25 12:18:54.159296+00,,True
+TMR-1053,https://www.ladepeche.fr/2026/12/24/elle-nettoie-une-machine-a-churros-sans-la-debrancher-une-employee-se-fait-sectionner-huit-doigts-au-marche-de-noel-des-champs-elysees-a-paris-13718784.php,ladepeche.fr,2,2,True,fr,2026-12-24,2026-12-25 12:18:54.159296+00,,True
+TMR-1053,https://www.linternaute.com/actualite/faits-divers/11338219-accident-sur-le-marche-de-noel-des-champs-elysees-grievement-blessee-une-employee-perd-huit-doigts-ce-que-l-on-sait/,linternaute.com,2,2,True,fr,2026-12-24,2026-12-25 12:18:54.159296+00,,True

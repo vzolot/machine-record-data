@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-24T15:18:18+00:00",
- "total": 343,
+ "exported_at": "2026-12-25T15:23:33+00:00",
+ "total": 344,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -871,12 +871,12 @@
    "disputed": false,
    "units_affected": 3067,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E084000",
    "events": 7,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-15 08:55:37.439433+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0050",
@@ -1074,12 +1074,12 @@
    "disputed": false,
    "units_affected": 444,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24E013",
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0061",
@@ -1712,12 +1712,12 @@
    "disputed": false,
    "units_affected": 258,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E019000",
    "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-15 08:55:37.439433+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0091",
@@ -1944,12 +1944,12 @@
    "disputed": false,
    "units_affected": 21,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "regulator",
+   "software_cause_source_url": "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0170-2024\"",
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-15 08:55:37.439433+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0102",
@@ -2147,12 +2147,12 @@
    "disputed": false,
    "units_affected": 3,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22E016-6814.PDF",
    "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-17 06:11:16.12115+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0116",
@@ -2930,12 +2930,12 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V054-4581.pdf",
    "events": 3,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-20 06:49:37.698744+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0159",
@@ -3655,12 +3655,12 @@
    "disputed": false,
    "units_affected": 1194,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24E067000",
    "events": 4,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-11 06:59:33.584646+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0214",
@@ -5801,12 +5801,12 @@
    "disputed": false,
    "units_affected": 105,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E044000",
    "events": 3,
    "published_at": "2026-09-15 07:37:23.372723+00",
-   "updated_at": "2026-12-15 08:55:37.439433+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0770",
@@ -6758,12 +6758,12 @@
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "regulator",
+   "software_cause_source_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=116785.015",
    "events": 1,
    "published_at": "2026-11-15 06:13:01.464339+00",
-   "updated_at": "2026-11-15 06:13:01.464339+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0923",
@@ -7512,12 +7512,12 @@
    "disputed": false,
    "units_affected": 4488,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E086000",
    "events": 7,
    "published_at": "2026-11-22 06:23:56.461034+00",
-   "updated_at": "2026-12-20 06:49:37.698744+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0955",
@@ -8034,12 +8034,12 @@
    "disputed": false,
    "units_affected": 223,
    "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
+   "software_cause": "official",
+   "software_cause_by": "maker_recall_report",
+   "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E059000",
    "events": 3,
    "published_at": "2026-12-03 07:45:44.882525+00",
-   "updated_at": "2026-12-18 06:19:46.097786+00"
+   "updated_at": "2026-12-24 22:49:55.499805+00"
   },
   {
    "ref": "TMR-0979",
@@ -9032,7 +9032,7 @@
    "url": "https://themachinerecord.com/case/worker-killed-by-a-fuji-ace-palletising-robot-after-entering-its-cell-at-an-anim-1018",
    "title": "Worker killed by a Fuji ACE palletising robot after entering its cell at an animal feed mill in Stigtomta, Sweden",
    "date_of_incident": "2020-06-04",
-   "company": null,
+   "company": "Stigtomta Kvarn",
    "category": "industrial",
    "incident_type": "investigation",
    "severity": "fatality",
@@ -9042,7 +9042,7 @@
    "date_precision": "day",
    "environment": "factory",
    "robot_model": "Fuji ACE EF 457 palletising robot",
-   "company_slug": null,
+   "company_slug": "stigtomta-kvarn",
    "summary": "On 4 June 2020 a worker at Stigtomta Kvarn's animal feed mill in Stigtomta, Sweden, was killed by the Fuji ACE EF 457 robot that lifts sacks of feed onto pallets at the end of the packing line. During the lunch break he was alone in the production room and went into the robot cell; the robot started moving, knocked him down with its arm and caught him in its gripper claw. Arbetsmiljöverket, the Swedish Work Environment Authority, could not establish why or how he got in; its working theory is that he went to sweep up spilled grain, either past the light curtains at the cell entrance, which may have been wrongly mounted or switched off, or through a section of the fixed mesh guard that, according to the company's own investigation, the installer had left unfastened after working on the robot. The authority found no risk assessment for the cell, no written instructions for cleaning it and no emergency stop near the place of the accident; the robot had been moved about 30 cm when a second production line was added in December 2019 and had been reprogrammed and adjusted until May 2020. On 17 June 2020 the authority banned work with the robot, with immediate effect and under a conditional fine, until no worker could be inside its danger zone while it ran, and on 16 November 2020 it reported the case to the police as a suspected work environment crime. On 1 November 2021 the prosecutor informed the authority that the company's managing director had accepted a summary penalty order for a work environment crime including causing another's death, with a suspended sentence and day fines, and that the company had accepted a corporate fine of 2,000,000 kronor and damages to the injured party; both orders are final. Arbetsmiljöverket's public list of workplace deaths records the event as an accident with a picking robot.",
    "origin": "arbetsmiljoverket",
    "stage_evidence": "document",
@@ -9054,7 +9054,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-12-17 10:40:11.962344+00",
-   "updated_at": "2026-12-17 10:40:11.962344+00"
+   "updated_at": "2026-12-25 00:00:21.62528+00"
   },
   {
    "ref": "TMR-1019",
@@ -9264,7 +9264,7 @@
    "url": "https://themachinerecord.com/case/a-55-year-old-press-line-worker-died-after-being-pinned-by-the-arm-of-a-blank-sh-1026",
    "title": "A 55-year-old press-line worker died after being pinned by the arm of a blank-sheet stacking robot at a Guangzhou refrigeration equipment factory",
    "date_of_incident": "2026-06-14",
-   "company": "Guangzhou Wanbao Special Refrigeration Equipment Co., Ltd",
+   "company": "Guangzhou Nangong Automation Equipment Co., Ltd",
    "category": "industrial",
    "incident_type": "fatality",
    "severity": "fatality",
@@ -9274,7 +9274,7 @@
    "date_precision": "day",
    "environment": "factory",
    "robot_model": "Blank-sheet stacking robot (坯片叠料机器人), industrial stacking robot arm; no brand model name given",
-   "company_slug": "guangzhou-wanbao-special-refrigeration-equipment-co-ltd",
+   "company_slug": "guangzhou-nangong-automation-equipment-co-ltd",
    "summary": "At about 1:25 am on 14 June 2026, a worker was found lying across a workpiece basket in stacking station 1# at Guangzhou Wanbao Special Refrigeration Equipment Co., Ltd. in Renhe Town, Baiyun District, with the stacking robot's arm pressing on his back and waist. He was pronounced dead at about 2:25 am, and a forensic opinion found death by asphyxia from mechanical compression of the chest and abdomen. The district investigation report concluded the robot's safety equipment, designed and installed by Guangzhou Nangong Automation Equipment Co., Ltd., did not meet national standards: it allowed people into one station while the robot worked at the other and gave no protection when the robot entered the occupied station abnormally. It also found the user company had put the worker on a not-yet-accepted new machine alone without adequate risk control, and recommended administrative penalties for the responsible companies and their heads.",
    "origin": "cn_report",
    "stage_evidence": "document",
@@ -9286,7 +9286,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-18 08:54:38.158918+00",
-   "updated_at": "2026-12-18 08:54:38.158918+00"
+   "updated_at": "2026-12-25 00:00:21.62528+00"
   },
   {
    "ref": "TMR-1028",
@@ -9734,12 +9734,12 @@
    "severity": "no_harm",
    "location": "United States",
    "escalation_stage": "recall",
-   "sources": 2,
+   "sources": 3,
    "date_precision": "day",
    "environment": "hospital",
    "robot_model": "Atalante X",
    "company_slug": "wandercraft",
-   "summary": "On April 3, 2025 Wandercraft began a recall of three Atalante X powered exoskeletons in Pennsylvania and New York, used for walking exercises in rehabilitation institutions under a trained operator, because the device could lose lateral balance and cause a patient to fall. The U.S. Food and Drug Administration lists it as a Class 2 recall (Z-1739-2025) and gives the cause as use error. The company told the institutions that, until further instructions, only certified operators should keep the exoskeleton stable, with at least one hand on the handles throughout the session. The record does not mention injuries. On April 14, 2025 the French medicines agency ANSM published a notice of a safety action by Wandercraft on the Atalante X; its page does not describe the problem.",
+   "summary": "On April 3, 2025 Wandercraft began a recall of three Atalante X powered exoskeletons in Pennsylvania and New York, used for walking exercises in rehabilitation institutions under a trained operator, because the device could lose lateral balance and cause a patient to fall. The U.S. Food and Drug Administration lists it as a Class 2 recall (Z-1739-2025) and gives the cause as use error. The company told the institutions that, until further instructions, only certified operators should keep the exoskeleton stable, with at least one hand on the handles throughout the session. The recall record does not mention injuries. Separately, Wandercraft reported to the FDA an incident of March 17, 2025 in France, in which an Atalante X attached to a mobile patient lift lost lateral balance at the end of a walking session. By the company's account the patient was not hurt, the therapist and an assistant who caught the exoskeleton and the lift had bruises and mild friction burns, and no technical malfunction of the device was found. That report lists a recall and a notification as the remedial action and says Wandercraft began a field correction for all Atalante X devices used with mobile patient lifts. Neither record says that this incident led to the U.S. recall. On April 14, 2025 the French medicines agency ANSM published a notice of a safety action by Wandercraft on the Atalante X; its page does not describe the problem.",
    "origin": "fda",
    "stage_evidence": "document",
    "disputed": false,
@@ -9748,9 +9748,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 2,
+   "events": 3,
    "published_at": "2026-12-22 08:18:11.199754+00",
-   "updated_at": "2026-12-22 08:18:11.199754+00"
+   "updated_at": "2026-12-24 22:49:26.398273+00"
   },
   {
    "ref": "TMR-1045",
@@ -9954,6 +9954,35 @@
    "events": 2,
    "published_at": "2026-12-24 09:28:41.249213+00",
    "updated_at": "2026-12-24 10:10:58.368002+00"
+  },
+  {
+   "ref": "TMR-1053",
+   "url": "https://themachinerecord.com/case/stall-worker-at-the-champs-elysees-christmas-market-in-paris-has-eight-fingers-s-1053",
+   "title": "Stall worker at the Champs-Elysees Christmas market in Paris has eight fingers severed while cleaning a churro/pastry machine that started up",
+   "date_of_incident": "2026-12-22",
+   "company": null,
+   "category": "service",
+   "incident_type": "injury",
+   "severity": "serious_injury",
+   "location": "Christmas market on the Champs-Elysees, place Clemenceau, 8th arrondissement, Paris, France",
+   "escalation_stage": "report",
+   "sources": 4,
+   "date_precision": "day",
+   "environment": "retail",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "On the morning of Tuesday 22 December 2026, a woman working at a churros and beignets stall at the Champs-Elysees Christmas market in Paris had eight fingers severed while cleaning a machine described as a pastry robot. A safety piston or lock reportedly gave way and the machine, still powered, started while her hands were inside. She was taken to Georges-Pompidou hospital in absolute emergency and her life is not in danger. The Paris prosecutor opened an investigation for unintentional injuries with incapacity over three months in the course of work, and the machine was placed under seal.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 4,
+   "published_at": "2026-12-25 12:18:54.159296+00",
+   "updated_at": "2026-12-25 12:18:54.159296+00"
   }
  ]
 }
