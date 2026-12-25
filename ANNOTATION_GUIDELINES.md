@@ -40,6 +40,8 @@ The most specific place the sources agree on, as reported: "Austin, Texas, USA" 
 
 The manufacturer or operator the sources name as responsible for the machine. If the sources name the operator (a hospital) but the machine's maker is known (Intuitive Surgical), record the maker; the operator goes in the summary. If no company is named, leave empty. Do not guess the maker from the type of machine.
 
+An employer or user of the machine (a factory, a mill, a warehouse) is entered only when the attached document itself says that a court or a regulator sanctioned it or found it responsible for the event; it then takes the field even when the machine's maker is known but is not held responsible. Being the workplace in a record is not enough, and an employer's own notification to an authority is never the basis for entering it. When an official report holds both the maker or integrator and the user responsible, `company` is the maker or integrator and the summary states the user's part.
+
 ### `robot_model`
 
 The product name as the maker writes it (Jaguar I-Pace, Unitree G1, da Vinci Xi). Empty if the sources give none.
