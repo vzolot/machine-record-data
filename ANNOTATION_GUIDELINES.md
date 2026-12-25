@@ -6,7 +6,7 @@ How the fields of a case are assigned. The register assigns them with a language
 
 One case is one real-world event: something that happened at a time and a place involving a commercial physical robot or automated machine. A collision, the investigation of it, the recall it caused and the lawsuit that followed are one case with several timeline events, not four cases. Two articles about the same event are two sources of one case. Two events on different days are two cases even if the same machine was involved.
 
-Automated machines include industrial palletizers and automated guided vehicles even when the source does not call them robots. Other industrial machinery, such as a packaging, press or processing line, is in scope when an official source or the machine's maker calls it a robot.
+Automated machines include industrial palletizers and automated guided vehicles even when the source does not call them robots. Other industrial machinery, such as a packaging, press or processing line, is in scope when an official source or the machine's maker calls it a robot. An everyday name for a food preparation appliance that contains the word robot in another language (French robot pâtissier, robot de cuisine, robot ménager: a stand mixer or food processor) does not make it one, whoever uses the name; a robot vacuum, mower or pool cleaner reported in that language stays in scope.
 
 A workplace accident is a case when the robot itself caused the harm: its movement, its start, or a load or tooling that came loose from its gripper and caused the harm. An accident near a robot that the robot did not cause (a fall in the cell, a hand tool, a part carried by a hoist) is not a case.
 
