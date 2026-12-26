@@ -31,6 +31,8 @@ CASE_FIELDS = [
     "date_precision", "environment", "robot_model", "company_slug", "summary",
     "origin", "stage_evidence", "disputed", "units_affected", "incident_reports",
     "events", "published_at", "updated_at",
+    # Added in 1.2.0.
+    "software_cause", "software_cause_by", "software_cause_source_url",
 ]
 EVENT_FIELDS = ["ref", "date", "event_type", "description", "source_url", "source_domain"]
 SOURCE_FIELDS = [

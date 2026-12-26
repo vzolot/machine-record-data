@@ -17,7 +17,7 @@ in every row carries the timeline, the sources and any correction or dispute.
 
 | File | What it is |
 |---|---|
-| `data/cases.csv` | One row per published case, 24 columns |
+| `data/cases.csv` | One row per published case, 27 columns |
 | `data/events.csv` | The timeline of every case, one row per event, with the source that establishes it |
 | `data/sources.csv` | Every source with its tier, independence, language, publication date and archived copy |
 | `data/sgo_links.csv` | News cases about autonomous vehicles joined to NHTSA Standing General Order filings |
@@ -28,7 +28,7 @@ Column definitions: [CODEBOOK.md](CODEBOOK.md). How fields are assigned: [ANNOTA
 
 ## Columns
 
-The first eleven columns of `cases.csv` are the same as in release 1.0.0; thirteen were added in 1.1.0. The full definitions, including every closed vocabulary, are in [CODEBOOK.md](CODEBOOK.md).
+The first eleven columns of `cases.csv` are the same as in release 1.0.0; thirteen were added in 1.1.0, and three about software named as a cause (`software_cause`, `software_cause_by`, `software_cause_source_url`) are in the daily mirror since December 2026 and will be part of release 1.2.0. The full definitions, including every closed vocabulary, are in [CODEBOOK.md](CODEBOOK.md).
 
 | Column | Meaning |
 |---|---|
