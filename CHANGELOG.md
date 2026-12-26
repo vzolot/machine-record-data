@@ -59,6 +59,7 @@ Data, 2026-12-26
 - TMR-0775, TMR-0916, TMR-0960: public summaries now say who made each statement they had given as plain fact: state police on the driver's injuries and Zoox on the empty robotaxi (TMR-0775), the Tokyo Metropolitan Government on why the safety functions did not act (TMR-0916), Tallinn's transport company on the red light, the braking and the number injured, and Starship on the misread signal (TMR-0960, title as well). No fact was added beyond the note that no news report on TMR-0775 names a cause or a party at fault.
 - TMR-0775: the automatic link to NHTSA SGO report 30610-16648 is rejected; that report describes a different Zoox crash in Las Vegas (a vehicle with an operator, no injuries reported).
 - TMR-1028: a retelling attached by the pipeline as a regulator step was removed and the stage set back from `regulator` to `follow_up`; NHTSA has not opened an investigation (chief #1402).
+- TMR-0917: the public summary now says who reported that the driving mode was unknown and why (the Tokyo Metropolitan Government, as reported by Yomiuri: Tier IV had not reported to it; NTV: under investigation), and gives the bus model and lane as Yomiuri reported them. No new events.
 
 Data, 2026-12-25
 
