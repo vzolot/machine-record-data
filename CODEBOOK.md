@@ -53,7 +53,7 @@ One row per timeline event. A case has at least one. Together with `cases.csv` t
 
 ## sources.csv
 
-One row per source linked to a case. A source used by two cases appears twice. Article text is not distributed; links and metadata only.
+One row per source that confirms a case. A source used by two cases appears twice. A source that only establishes a timeline event is listed in `events.csv` (`source_url`), not here. Article text is not distributed; links and metadata only.
 
 | Column | Type | Meaning |
 |---|---|---|

@@ -19,7 +19,7 @@ in every row carries the timeline, the sources and any correction or dispute.
 |---|---|
 | `data/cases.csv` | One row per published case, 27 columns |
 | `data/events.csv` | The timeline of every case, one row per event, with the source that establishes it |
-| `data/sources.csv` | Every source with its tier, independence, language, publication date and archived copy |
+| `data/sources.csv` | The sources that confirm each case (a source used only for a timeline event is in `events.csv`), with tier, independence, language, publication date and archived copy |
 | `data/sgo_links.csv` | News cases about autonomous vehicles joined to NHTSA Standing General Order filings |
 | `data/cases.json` | The case rows, with the licence and export time in the header |
 | `data/summary.json` | Counts by category, severity, escalation stage, origin, company, year and source language |
