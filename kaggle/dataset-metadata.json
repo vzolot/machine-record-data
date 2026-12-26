@@ -14,7 +14,7 @@
   "resources": [
     {
       "path": "data/cases.csv",
-      "description": "One row per published case, 24 columns"
+      "description": "One row per published case, 27 columns"
     },
     {
       "path": "data/events.csv",

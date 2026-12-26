@@ -44,7 +44,7 @@ systems, humanoids), with a permanent case page that carries the timeline from
 first report through any recall, investigation, lawsuit or settlement, and the
 archived sources.
 
-- Four tables: cases (24 columns), timeline events, sources with tiers and
+- Four tables: cases (27 columns), timeline events, sources with tiers and
   archived copies, links to NHTSA Standing General Order filings. Codebook,
   annotation guidelines and limitations on GitHub:
   https://github.com/vzolot/machine-record-data
