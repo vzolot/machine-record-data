@@ -62,5 +62,5 @@ with its publisher.
 
 DOI for the dataset (all versions): https://doi.org/10.5281/zenodo.22925531
 
-Cite a case by its reference and URL (`TMR-0238`, `https://themachinerecord.com/case/...`),
+Cite a case by its reference and URL (`TMR-0770`, `https://themachinerecord.com/case/TMR-0770`),
 or the dataset as a whole by the DOI above; CITATION.cff in the GitHub repository carries the same reference.

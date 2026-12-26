@@ -58,6 +58,9 @@ def fetch_all(path: str, key: str) -> tuple[list[dict], dict]:
         rows.extend(fetch(path, page)[key])
     if len(rows) != int(first["total"]):
         raise SystemExit(f"{path}: expected {first['total']} rows, got {len(rows)}")
+    # Довжина збігається і тоді, коли сторінка повторилась, а інша загубилась (аудит 26.12.2026).
+    if key == "cases" and len({r.get("ref") for r in rows}) != len(rows):
+        raise SystemExit(f"{path}: duplicate refs across pages")
     return rows, first
 
 

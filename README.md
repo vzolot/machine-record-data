@@ -84,7 +84,7 @@ news sources is not covered by this licence and stays with its publisher, which
 is why the files carry links rather than article text.
 
 To cite a single case, use its reference and URL, for example
-`TMR-0238, https://themachinerecord.com/case/...`. To cite the dataset, use the
+`TMR-0770, https://themachinerecord.com/case/TMR-0770`. To cite the dataset, use the
 Zenodo DOI, which resolves to the latest archived release:
 
 > The Machine Record (2026). *The Machine Record: incidents involving commercial

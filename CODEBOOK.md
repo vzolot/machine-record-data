@@ -20,7 +20,7 @@ One row per published case. The first eleven columns keep the names and order of
 | `severity` | enum, ordered | Worst outcome to a person: `no_harm` < `property_damage` < `minor_injury` < `serious_injury` < `fatality` |
 | `location` | string | Free text as reported, most specific place the sources agree on; not geocoded |
 | `escalation_stage` | enum, ordered | Furthest consequence on record: `report` < `follow_up` < `investigation` < `regulator` < `recall` < `fine` < `lawsuit` < `settlement` < `criminal_charge` |
-| `sources` | integer | Number of distinct sources linked to the case |
+| `sources` | integer | Number of distinct sources linked to the case, counting both the sources that confirm the case and those that only establish a timeline event; `sources.csv` lists the confirming sources, and an event's own source is in `events.csv` (`source_url`), so for some cases this number is larger than the case's rows in `sources.csv` |
 | `date_precision` | enum | `day`, `month` or `year` |
 | `environment` | enum | Where the machine was operating: `street`, `factory`, `warehouse`, `home`, `hospital`, `retail`, `venue`, `other`; empty when the sources do not say |
 | `robot_model` | string | Product name as the maker writes it; empty if not given |
