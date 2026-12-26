@@ -50,6 +50,8 @@ Data, 2026-12-26
 - TMR-0023: `company` Ford to Unit Handling Systems, the maker of the machine, against which the 1983 jury verdict was returned. Ford was the employer; no source says a court or a regulator sanctioned it.
 - TMR-0155: timeline extended beyond the 2017 lawsuit: a fine proposed by state regulators (reported January 2016), a federal court opinion of 20 September 2021 that let product liability claims against the builder of the line go forward, and a confidential settlement reported in November 2021. Stage `lawsuit` to `settlement`; summary rewritten from the opinion with its own hedges. One source whose address carried the worker's name was taken off the case.
 - TMR-0993: summary and the report entry rewritten from the full text of NIOSH FACE report 84-20 (archived copy attached): how the operator entered the robot's area, that his reason is uncertain, that no autopsy was performed and signs of crushing were absent.
+- TMR-0147 withdrawn: the July 2026 apartment fire in Seoul was first believed to have been sparked by a robot vacuum. Yonhap reported on 2 October 2026, citing the fire authority's investigation report, that investigators concluded the fire started at an outlet inside a wall space and set the robot vacuum theory aside. The harm was not caused by a robot, so the event is outside the register; the title of the withdrawn page was made neutral (chief #1401).
+- TMR-1028: a retelling attached by the pipeline as a regulator step was removed and the stage set back from `regulator` to `follow_up`; NHTSA has not opened an investigation (chief #1402).
 
 Data, 2026-12-25
 
