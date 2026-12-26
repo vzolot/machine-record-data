@@ -28,6 +28,7 @@ Vocabulary and rules, following the pilot
 - `company`: an employer or user of the machine is entered only when the attached document itself says a court or a regulator sanctioned it or found it responsible for the event, even when the maker is known but not held responsible; being the workplace in a record, or the employer's own notification to an authority, is not enough. When an official report holds both the maker or integrator and the user responsible, `company` is the maker or integrator and the summary states the user's part (added 2026-12-25).
 - NHTSA Standing General Order reports: a report for an automated driving system becomes a case of its own only when the operator's injury label is a fatality, a serious or moderate injury, or a minor injury with hospitalisation; a report labelled property damage, no injury, minor injury without hospitalisation or unknown stays in the Standing General Order file and becomes a case only when the press or a regulator's document covers the event. This writes down the rule the collector has applied from the start (added 2026-12-25).
 - Scope, names in other languages: an everyday name for a food preparation appliance that contains the word robot (French robot pâtissier, robot de cuisine, robot ménager) does not bring the appliance into scope, whoever uses the name; a robot vacuum, mower or pool cleaner reported in that language stays in scope (added 2026-12-25).
+- `origin` gains the value `stsb`: a case built on a report of the Swiss Transportation Safety Investigation Board, with `incident_type = investigation`; the harm is in `severity` (added 2026-12-26).
 - `follow_up` is defined from the timeline, not from a single article.
 - `environment` is `street` on every NHTSA row.
 - `date_precision` gains the value `year`, for events the sources date only to a year; `date_of_incident` is then the first of January by convention.
@@ -42,6 +43,13 @@ Data
 - Duplicate sweep, same day. The two duplicates the pilot had found were of a kind the rule-based merge does not catch: one event written up twice from different articles, with dates a year or more apart. All 227 non-NHTSA published cases were scored into 322 candidate pairs by shared words, place, company and date; a language model (claude-opus-5-5) read each pair's titles, summaries and timelines and judged 33 pairs the same event; 29 were merged after the editor's read, into 23 surviving cases (the Waymo school-drop-off strike, the Austin shooting blockage and the Xi'an hug each had three or four rows). Each merged reference redirects to its survivor and the merge is on the corrections page. Published cases went from 284 to 253.
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
+
+Data, 2026-12-26
+
+- New cases TMR-1055 and TMR-1056: two Matternet M2 V9 drones flying for Swiss Post in Zurich in 2019, from reports of the Swiss Transportation Safety Investigation Board. On 25 January a drone carrying blood samples lost its GPS signal and came down by parachute in Lake Zurich; on 9 May a drone crashed in a wood about 50 metres from children after its parachute line broke. No one was hurt in either; both are `no_harm`, `investigation`, `origin = stsb`.
+- TMR-0023: `company` Ford to Unit Handling Systems, the maker of the machine, against which the 1983 jury verdict was returned. Ford was the employer; no source says a court or a regulator sanctioned it.
+- TMR-0155: timeline extended beyond the 2017 lawsuit: a fine proposed by state regulators (reported January 2016), a federal court opinion of 20 September 2021 that let product liability claims against the builder of the line go forward, and a confidential settlement reported in November 2021. Stage `lawsuit` to `settlement`; summary rewritten from the opinion with its own hedges. One source whose address carried the worker's name was taken off the case.
+- TMR-0993: summary and the report entry rewritten from the full text of NIOSH FACE report 84-20 (archived copy attached): how the operator entered the robot's area, that his reason is uncertain, that no autopsy was performed and signs of crushing were absent.
 
 Data, 2026-12-25
 
