@@ -52,6 +52,7 @@ Data, 2026-12-26
 - TMR-0993: summary and the report entry rewritten from the full text of NIOSH FACE report 84-20 (archived copy attached): how the operator entered the robot's area, that his reason is uncertain, that no autopsy was performed and signs of crushing were absent.
 - TMR-0147 withdrawn: the July 2026 apartment fire in Seoul was first believed to have been sparked by a robot vacuum. Yonhap reported on 2 October 2026, citing the fire authority's investigation report, that investigators concluded the fire started at an outlet inside a wall space and set the robot vacuum theory aside. The harm was not caused by a robot, so the event is outside the register; the title of the withdrawn page was made neutral (chief #1401).
 - TMR-0892, TMR-0894, TMR-0895, TMR-1025: public texts now attribute to the lawsuit or to the investigation report what they had stated as fact (the cause of a death, what providers failed to do, that a machine malfunctioned, a worker's breach of procedure). No fact was added; titles of TMR-0894 and TMR-0895 changed with it.
+- TMR-0894: the public text now follows the complaint on two points it had misstated: the compartment syndrome was diagnosed the day after the surgery, not on waking, and the complaint speaks of permanent disabilities in general, not of a permanently disabled arm. The title changed with it.
 - TMR-1028: a retelling attached by the pipeline as a regulator step was removed and the stage set back from `regulator` to `follow_up`; NHTSA has not opened an investigation (chief #1402).
 
 Data, 2026-12-25
