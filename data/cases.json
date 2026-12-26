@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-25T15:23:33+00:00",
- "total": 344,
+ "exported_at": "2026-12-26T14:36:42+00:00",
+ "total": 345,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -272,7 +272,7 @@
   {
    "ref": "TMR-0012",
    "url": "https://themachinerecord.com/case/a-starship-delivery-robot-at-arizona-state-university-abruptly-changed-direction-0012",
-   "title": "A Starship delivery robot at Arizona State University abruptly changed direction, knocked over a university employee, and then reversed toward the victim while she was still on the ground, injuring her",
+   "title": "A Starship delivery robot at Arizona State University abruptly changed direction and ran into a university employee, who fell and was injured, according to a police report obtained by 404 Media",
    "date_of_incident": "2023-09-01",
    "company": "Starship Technologies",
    "category": "delivery",
@@ -285,7 +285,7 @@
    "environment": "other",
    "robot_model": null,
    "company_slug": "starship-technologies",
-   "summary": "A Starship delivery robot at Arizona State University abruptly changed direction, knocked over a university employee, and then reversed toward the victim while she was still on the ground, injuring her.",
+   "summary": "According to a police report obtained by 404 Media, a Starship delivery robot on the Arizona State University campus in Tempe ran into a university employee in September 2023 after abruptly changing direction, and she fell and was injured. The report says that after the robot began to drive away it abruptly went into reverse again and headed toward her while she was still on the ground. According to WorkersCompensation.com's account of the police report, she was treated at the scene for a cut near her left elbow and later complained of back pain. Both outlets report that Starship asked police for her contact details to offer insurance information and promo codes. She later sued Starship Technologies in Maricopa County Superior Court, alleging that the company did not operate the robot in a reasonably safe manner, that the robot, still being tested at the time, was defective, and that a Starship employee responsible for monitoring it failed to exercise control over it. Starship argues that her injuries were caused by her own negligence, pre-existing injuries and a third party, WorkersCompensation.com reported in July 2026. The article reports no ruling by the court.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -296,7 +296,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 12:02:35.894376+00"
   },
   {
    "ref": "TMR-0013",
@@ -483,7 +483,7 @@
    "severity": "fatality",
    "location": "Cusseta, Alabama, USA",
    "escalation_stage": "criminal_charge",
-   "sources": 23,
+   "sources": 22,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
@@ -506,7 +506,7 @@
    "url": "https://themachinerecord.com/case/a-25-year-old-ford-assembly-line-worker-was-killed-instantly-when-a-robot-arm-st-0023",
    "title": "A 25-year-old Ford assembly line worker was killed instantly when a robot arm struck him in the head while he was gathering parts in a storage facility at a Ford casting plant in Flat Rock, Michigan",
    "date_of_incident": "1979-01-25",
-   "company": "Ford",
+   "company": "Unit Handling Systems",
    "category": "robot_arm",
    "incident_type": "fatality",
    "severity": "fatality",
@@ -516,7 +516,7 @@
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
-   "company_slug": "ford",
+   "company_slug": "unit-handling-systems",
    "summary": "On 25 January 1979 a 25-year-old worker at Ford Motor Company's casting plant in Flat Rock, Michigan, was killed when the arm of a parts-retrieval machine struck him in the head. He had climbed onto a storage rack to fetch castings by hand because the five-story automated system, whose one-ton carts carried mechanical arms for moving castings on and off the shelves, had been giving what seemed to be wrong counts of the parts, according to trial testimony reported by the Associated Press. On 9 August 1983 a Wayne County Circuit Court jury returned a verdict for his family against Unit Handling Systems, a division of Litton Industries, which made the machine.",
    "origin": "news",
    "stage_evidence": "press",
@@ -528,7 +528,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 06:19:49.983399+00"
   },
   {
    "ref": "TMR-0024",
@@ -1758,8 +1758,8 @@
    "incident_type": "fire",
    "severity": "serious_injury",
    "location": "Brabham, Western Australia, Australia",
-   "escalation_stage": "follow_up",
-   "sources": 9,
+   "escalation_stage": "investigation",
+   "sources": 7,
    "date_precision": "day",
    "environment": "home",
    "robot_model": null,
@@ -1773,9 +1773,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 08:49:43.620332+00"
   },
   {
    "ref": "TMR-0093",
@@ -2677,35 +2677,6 @@
    "updated_at": "2026-12-12 16:08:16.683438+00"
   },
   {
-   "ref": "TMR-0147",
-   "url": "https://themachinerecord.com/case/a-fire-believed-to-have-been-sparked-by-a-robot-vacuum-broke-out-at-a-hanyang-ap-0147",
-   "title": "A fire believed to have been sparked by a robot vacuum broke out at a Hanyang Apartments unit in Apgujeong-dong, Gangnam District, Seoul, forcing more than 20 residents to evacuate and requiring 133 firefighting personnel to extinguish; one resident suffered dizziness from smoke inhalation",
-   "date_of_incident": "2026-07-21",
-   "company": null,
-   "category": "consumer",
-   "incident_type": "fire",
-   "severity": "property_damage",
-   "location": "Seoul, South Korea",
-   "escalation_stage": "investigation",
-   "sources": 3,
-   "date_precision": "day",
-   "environment": "home",
-   "robot_model": null,
-   "company_slug": null,
-   "summary": "A fire believed to have been sparked by a robot vacuum broke out at a Hanyang Apartments unit in Apgujeong-dong, Gangnam District, Seoul, forcing more than 20 residents to evacuate and requiring 133 firefighting personnel to extinguish; one resident suffered dizziness from smoke inhalation.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
-  },
-  {
    "ref": "TMR-0148",
    "url": "https://themachinerecord.com/case/hackers-remotely-took-control-of-ecovacs-deebot-x2-robot-vacuums-in-multiple-us--0148",
    "title": "Hackers remotely took control of Ecovacs Deebot X2 robot vacuums in multiple US cities, using their speakers to yell racial slurs at owners and their cameras to surveil homes",
@@ -2831,13 +2802,13 @@
    "incident_type": "fatality",
    "severity": "fatality",
    "location": "Ionia, Michigan, USA",
-   "escalation_stage": "lawsuit",
-   "sources": 9,
+   "escalation_stage": "settlement",
+   "sources": 11,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
    "company_slug": "ventra-ionia",
-   "summary": "A worker at Ventra Ionia Main was trapped by robotic machinery and pronounced dead at the scene in Ionia, Michigan.",
+   "summary": "On 7 July 2015 a maintenance technician at the Ventra Ionia Main auto parts plant in Ionia, Michigan, was killed when a robot from a neighbouring zone of an automated assembly line entered the zone she was working in and pinned her. A federal court opinion of September 2021 sets out what it calls the likeliest course of events, agreed by the parties: to clear a fault she climbed over a lowered safety wall between two zones instead of using the zone's entry procedure, for reasons the opinion calls unknown, so the zone she entered was still powered and robots from the next zone could still reach into it. The opinion says it is not clear exactly what happened next, but that it appears sensors wrongly detected an empty fixture and a robot moved in to load a part. The judge found that Prodomax Automation, which designed, built and installed the line, had foreseen workers climbing over the wall, and let product liability claims against it go forward. The opinion says the line was reprogrammed within hours of the death so that the whole line powered down when any zone door was opened. In January 2016 the Associated Press reported that state regulators had proposed a fine for the plant, with inspectors saying a lockout device could have halted the machine. Her estate sued companies that built and supplied the line in 2017; Bloomberg Law reported in November 2021 that Prodomax had reached a confidential settlement with her husband, who brought the case, midway through the trial.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -2846,9 +2817,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 3,
+   "events": 6,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 06:20:48.619251+00"
   },
   {
    "ref": "TMR-0156",
@@ -5906,12 +5877,12 @@
    "severity": "minor_injury",
    "location": "Las Vegas Boulevard near Four Seasons Drive, Las Vegas, Nevada",
    "escalation_stage": "report",
-   "sources": 4,
+   "sources": 5,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
    "company_slug": "zoox",
-   "summary": "On the morning of September 25, 2026, a Zoox autonomous robotaxi and a silver Nissan Murano collided on southbound Las Vegas Boulevard near Four Seasons Drive on the Las Vegas Strip. The driver of the Nissan Murano was transported to a local hospital with minor upper-body injuries. Nevada Highway Patrol took over the investigation and temporarily closed several southbound lanes for towing and investigation before reopening them. Zoox confirmed it was aware of the crash and stated there were no passengers inside the robotaxi at the time of impact.",
+   "summary": "On the morning of September 25, 2026, a Zoox autonomous robotaxi and a silver Nissan Murano collided on southbound Las Vegas Boulevard near Four Seasons Drive on the Las Vegas Strip. The driver of the Nissan Murano was taken to a local hospital with minor upper-body injuries, state police said. Nevada Highway Patrol took over the investigation and temporarily closed several southbound lanes for towing and investigation before reopening them. Zoox told KSNV it was aware of the crash and that there were no passengers inside the robotaxi at the time of impact. None of the news reports says what caused the collision or who was at fault. A report Zoox filed with NHTSA probably describes this crash: it says the unoccupied robotaxi had started on a green signal and was moving at low speed when an SUV approached at a high rate of speed and struck its rear right area, and that camera footage shows the SUV's driver does not appear to have been looking ahead at the roadway. The report does not name the streets or the day.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -5922,7 +5893,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-09-28 10:04:53.316283+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 09:19:39.850878+00"
   },
   {
    "ref": "TMR-0777",
@@ -6085,7 +6056,7 @@
    "environment": "hospital",
    "robot_model": "da Vinci Surgical System",
    "company_slug": "intuitive-surgical",
-   "summary": "A complaint filed in the U.S. District Court for the District of Massachusetts on March 20, 2026 alleges that a patient underwent robotic surgery using the da Vinci Surgical System at the Jamaica Plains VA Medical Center on or around November 17, 2020. The suit names Intuitive Surgical, Inc. and three physicians as defendants alongside the United States of America, alleging medical negligence. As a result of the alleged negligence, the patient developed Stage IV metastatic carcinoma and peritoneal carcinomatosis and died on March 23, 2023. The plaintiffs are his wife and daughter, seeking damages under the Federal Tort Claims Act.",
+   "summary": "A complaint filed in the U.S. District Court for the District of Massachusetts on March 20, 2026 alleges that a patient underwent robotic surgery using the da Vinci Surgical System at the Jamaica Plains VA Medical Center on or around November 17, 2020. The suit names Intuitive Surgical, Inc. and three physicians as defendants alongside the United States of America, alleging medical negligence. The complaint alleges that, as a result of that negligence, the patient developed Stage IV metastatic carcinoma and peritoneal carcinomatosis and died on March 23, 2023. The plaintiffs are his wife and daughter, seeking damages under the Federal Tort Claims Act.",
    "origin": "news",
    "stage_evidence": "document",
    "disputed": false,
@@ -6096,7 +6067,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-10-22 07:51:41.483917+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 07:05:36.509716+00"
   },
   {
    "ref": "TMR-0893",
@@ -6129,8 +6100,8 @@
   },
   {
    "ref": "TMR-0894",
-   "url": "https://themachinerecord.com/case/va-surgical-robot-procedure-at-charleston-vamc-resulted-in-compartment-syndrome--0894",
-   "title": "VA surgical robot procedure at Charleston VAMC resulted in compartment syndrome and permanent arm disability for a veteran in June 2024",
+   "url": "https://themachinerecord.com/case/a-federal-lawsuit-alleges-that-a-robotic-assisted-prostatectomy-at-the-charlesto-0894",
+   "title": "A federal lawsuit alleges that a robotic-assisted prostatectomy at the Charleston VA Medical Center in June 2024 left a veteran with compartment syndrome in an arm and permanent disabilities",
    "date_of_incident": "2024-06-13",
    "company": "United States Department of Veterans Affairs",
    "category": "surgical",
@@ -6143,7 +6114,7 @@
    "environment": "hospital",
    "robot_model": "robotic-assisted laparoscopic prostatectomy system",
    "company_slug": "united-states-department-of-veterans-affairs",
-   "summary": "On June 13, 2024, a veteran underwent a robotic-assisted laparoscopic prostatectomy at the Ralph H. Johnson VAMC in Charleston, South Carolina. The surgery lasted approximately 8-9 hours, during which providers failed to monitor or address impaired circulation in his left arm. Upon waking, he was diagnosed with compartment syndrome requiring fasciotomy and additional procedures over two weeks. He subsequently suffered a bilateral pulmonary embolism and sustained permanent disability to his left arm. His wife filed suit alongside him under the Federal Tort Claims Act in December 2025.",
+   "summary": "According to a complaint filed in federal court in December 2025 under the Federal Tort Claims Act, a veteran underwent a robotic-assisted laparoscopic prostatectomy at the Ralph H. Johnson VAMC in Charleston, South Carolina, on June 13, 2024. The complaint alleges that the surgery lasted approximately 8-9 hours and that providers failed to monitor or address impaired circulation in his left arm during it. It alleges that on waking he had pain, swelling and limited mobility in that arm, that he was diagnosed the next day with compartment syndrome of the upper extremity, and that he underwent fasciotomies and other procedures over two weeks. According to the complaint, on or about July 1, 2024, days after his discharge, a bilateral pulmonary embolism was found, which it attributes to the complications of the surgery and their treatment, and he was left with permanent disabilities. His wife is a plaintiff alongside him, and the United States is the defendant.",
    "origin": "news",
    "stage_evidence": "document",
    "disputed": false,
@@ -6154,12 +6125,12 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-10-22 07:53:07.511115+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 08:04:15.194007+00"
   },
   {
    "ref": "TMR-0895",
-   "url": "https://themachinerecord.com/case/a-robotic-e-gym-leg-press-machine-at-a-montgomery-alabama-ymca-malfunctioned-on--0895",
-   "title": "A Robotic E-GYM Leg Press machine at a Montgomery, Alabama YMCA malfunctioned on October 31, 2023, allegedly forcefully compressing a user's knees into her chest and causing sacroiliac joint dysfunction, piriformis syndrome, and sciatic nerve involvement",
+   "url": "https://themachinerecord.com/case/a-lawsuit-alleges-that-a-robotic-e-gym-leg-press-machine-at-a-montgomery-alabama-0895",
+   "title": "A lawsuit alleges that a Robotic E-GYM Leg Press machine at a Montgomery, Alabama YMCA malfunctioned on October 31, 2023 and forcefully compressed a user's knees into her chest, causing sacroiliac joint dysfunction, piriformis syndrome, and sciatic nerve involvement",
    "date_of_incident": "2023-10-31",
    "company": "E-GYM North America, Inc",
    "category": "other",
@@ -6172,7 +6143,7 @@
    "environment": "venue",
    "robot_model": "Robotic E-GYM Leg Press",
    "company_slug": "e-gym-north-america-inc",
-   "summary": "On October 31, 2023, a plaintiff was using a Robotic E-GYM Leg Press at the YMCA Bell Road facility in Montgomery, Alabama, when the machine allegedly malfunctioned and forcefully compressed her knees into her chest. She experienced debilitating lower back and hip pain the following morning and required assistance to leave the facility. She sought emergency treatment on November 4, 2023, with diagnoses including bulging lumbar disc and sciatica. She filed suit in the U.S. District Court for the District of Colorado against E-GYM North America, Inc. on a product-liability theory and against YMCA of Greater Montgomery on a negligence theory.",
+   "summary": "According to her lawsuit, on October 31, 2023 the plaintiff was using a Robotic E-GYM Leg Press at the YMCA Bell Road facility in Montgomery, Alabama, when the machine malfunctioned and forcefully compressed her knees into her chest. She says she experienced debilitating lower back and hip pain the following morning, required assistance to leave the facility, and sought emergency treatment on November 4, 2023, with diagnoses including bulging lumbar disc and sciatica. She filed suit in the U.S. District Court for the District of Colorado against E-GYM North America, Inc. on a product-liability theory and against YMCA of Greater Montgomery on a negligence theory.",
    "origin": "news",
    "stage_evidence": "document",
    "disputed": false,
@@ -6183,7 +6154,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-10-22 07:56:37.043875+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 07:05:36.509716+00"
   },
   {
    "ref": "TMR-0897",
@@ -6607,7 +6578,7 @@
    "environment": "street",
    "robot_model": null,
    "company_slug": "boldly",
-   "summary": "On 29 August 2025 at about 11:30am, an autonomous bus on a trial between a residential area and JR Takao Station crashed into a roadside tree on National Route 20 in Hachioji, Tokyo, with 15 people aboard; three passengers were slightly injured. On 10 November 2025 the Tokyo Metropolitan Government announced the cause: a system defect made the bus read a position target from 22 seconds earlier instead of the current one, and it swerved sharply left to return to that position. The speed of about 20 km/h was too low for the sharp-steering limiter to act, and the collision avoidance function did not activate. According to the Tokyo Shimbun, the system was developed by BOLDLY, a SoftBank subsidiary. The government said the flaw dated from development, suspended the trial, and plans fixes and a prevention plan by year end.",
+   "summary": "On 29 August 2025 at about 11:30am, an autonomous bus on a trial between a residential area and JR Takao Station crashed into a roadside tree on National Route 20 in Hachioji, Tokyo, with 15 people aboard; three passengers were slightly injured. On 10 November 2025 the Tokyo Metropolitan Government announced the cause: a system defect made the bus read a position target from 22 seconds earlier instead of the current one, and it swerved sharply left to return to that position. According to the government, the speed of about 20 km/h was too low for the sharp-steering limiter to act, and the collision avoidance function did not activate. According to the Tokyo Shimbun, the system was developed by BOLDLY, a SoftBank subsidiary. The government said its investigation after the accident found that the flaw dated from development; it suspended the trial and plans fixes and a prevention plan by year end.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -6618,7 +6589,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-11-13 07:52:38.590045+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 08:50:06.623988+00"
   },
   {
    "ref": "TMR-0917",
@@ -6636,7 +6607,7 @@
    "environment": "street",
    "robot_model": "Tier IV Minibus 2.0",
    "company_slug": "tier-iv",
-   "summary": "At about 4:20pm on 27 February 2026 the right front wheel of a Tokyo Metropolitan Government shuttle bus with autonomous driving functions hit the curb of a median strip on a road in Shin-Kiba, Koto ward. The bus, a Tier IV Minibus 2.0 running between Umi-no-Mori Park and Shin-Kiba Station at Level 2, carried two passengers and one driver, and none were hurt. The metropolis could not say whether the bus was in automated or manual mode and is investigating. It switched the route to buses without autonomous functions and postponed the Toei Bus autonomous trial planned from 1 March because it uses the same type of system.",
+   "summary": "At about 4:20pm on 27 February 2026 the right front wheel of a Tokyo Metropolitan Government shuttle bus with autonomous driving functions hit the curb of a median strip on a road in Shin-Kiba, Koto ward. The bus, which Yomiuri reported from the government's announcement to be a Tier IV Minibus 2.0, was running between Umi-no-Mori Park and Shin-Kiba Station at Level 2, with a driver who takes over when needed. It carried two passengers and one driver, and none were hurt. According to Yomiuri it was going straight in the right-hand lane of three. According to Yomiuri, the metropolitan government said it did not know whether the bus was in automated or manual mode because Tier IV had not reported to it; NTV reported that this was being investigated. The government switched the route to buses without autonomous functions and postponed the Toei Bus autonomous trial planned from 1 March because it uses the same type of system.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -6647,7 +6618,7 @@
    "software_cause_source_url": null,
    "events": 3,
    "published_at": "2026-11-13 07:55:55.876614+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 11:14:18.904304+00"
   },
   {
    "ref": "TMR-0919",
@@ -7477,7 +7448,7 @@
    "environment": "street",
    "robot_model": null,
    "company_slug": "waymo",
-   "summary": "Heavy rain flooded Bay Area streets on Wednesday, Nov. 18, 2026, and Waymo paused its robotaxi service at around 11 a.m. One Waymo blocked traffic at the flooded intersection of Oak and Cole Streets in San Francisco, and another was disabled at Bayshore Boulevard and Industrial Street. Waymo said it had tracked the storm in advance and reduced its fleet before pausing, and the service was still paused as of 3 p.m.",
+   "summary": "Heavy rain flooded Bay Area streets on Wednesday, Nov. 18, 2026, and Waymo paused its robotaxi service at around 11 a.m. CBS News Bay Area reported that video posted on X showed a Waymo temporarily blocking traffic at the flooded intersection of Oak and Cole Streets in San Francisco, and that another Waymo was seen disabled and blocking traffic at a flooded part of Bayshore Boulevard at Industrial Street. Engadget reported that the pause followed several incidents of Waymos blocking intersections in the flooding. A Waymo spokesperson told CBS News Bay Area that the company had tracked the storm in advance and reduced its fleet before pausing. The service was still paused as of 3 p.m.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -7488,7 +7459,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-11-19 09:50:05.046494+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 12:02:35.894376+00"
   },
   {
    "ref": "TMR-0954",
@@ -7609,7 +7580,7 @@
   {
    "ref": "TMR-0960",
    "url": "https://themachinerecord.com/case/a-starship-technologies-delivery-robot-entered-a-pedestrian-crossing-on-a-red-li-0960",
-   "title": "A Starship Technologies delivery robot entered a pedestrian crossing on a red light in Tallinn, was hit by a city bus, and up to nine bus passengers were injured when the driver braked sharply",
+   "title": "A Starship Technologies delivery robot entered a pedestrian crossing on a red light in Tallinn and was hit by a city bus; the city transport company said up to nine bus passengers were injured when the driver braked sharply",
    "date_of_incident": "2026-10-26",
    "company": "Starship Technologies",
    "category": "delivery",
@@ -7622,7 +7593,7 @@
    "environment": "street",
    "robot_model": "Bolt delivery robot",
    "company_slug": "starship-technologies",
-   "summary": "At around 6 pm on Monday 26 October 2026, a Bolt delivery robot operated by Starship Technologies entered a pedestrian crossing against a red light at the Luise and Tehnika streets intersection in Tallinn. A city bus driver braked sharply and the bus collided with the robot, causing standing passengers to fall; Tallinn Transport said up to nine people were injured. Tallinn Transport alleged the robot left the scene before police arrived, while Starship said telemetry showed it was moved to a safe spot beside the road and stayed there for several minutes. Starship attributed the misreading of the signal to night-time lighting, an illuminated advertisement and the alignment of pedestrian and vehicle signals, and rerouted its robots away from the junction during its investigation.",
+   "summary": "According to Tallinn Transport (TLT), the city's transport company, at around 6 pm on Monday 26 October 2026 a Bolt delivery robot operated by Starship Technologies entered a pedestrian crossing against a red light at the Luise and Tehnika streets intersection in Tallinn; TLT said the bus driver and other road users confirmed this. By TLT's account the bus driver braked sharply and the bus collided with the robot, standing passengers fell, and up to nine people were injured. Tallinn Transport alleged the robot left the scene before police arrived, while Starship said telemetry showed it was moved to a safe spot beside the road and stayed there for several minutes. Starship's head of operations told ERR that the robot misread the traffic light, which he attributed to night-time lighting, an illuminated advertisement and the alignment of pedestrian and vehicle signals; the company rerouted its robots away from the junction during its investigation.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": true,
@@ -7633,7 +7604,7 @@
    "software_cause_source_url": null,
    "events": 5,
    "published_at": "2026-11-27 08:23:50.539641+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2026-12-26 08:50:06.623988+00"
   },
   {
    "ref": "TMR-0961",
@@ -8400,12 +8371,12 @@
    "severity": "fatality",
    "location": "Michigan, USA",
    "escalation_stage": "investigation",
-   "sources": 2,
+   "sources": 3,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": "Unimate (hydraulic)",
    "company_slug": null,
-   "summary": "On 21 July 1984 a 34-year-old die cast operator with 15 years of experience was found pinned between the right rear of a Unimate hydraulic robot and a safety pole in an automated die cast system in Michigan; he died in hospital five days later. According to NIOSH's abstract of its FACE report 84-20, he had apparently entered the robot's working area. The abstract says a safety rail with an interlock gate was in place around the working area but had openings; NIOSH's note in the Morbidity and Mortality Weekly Report of 22 March 1985 says the rail stood on two sides of it and that he had entered probably by climbing over, under or around the rail, for a reason that is unknown. Coworkers reported having seen him enter the robot area on other occasions, although he had been trained not to. NIOSH concluded that the operator's behaviour may have been the major contributing factor and recommended better ergonomic design and safety systems, specific safety training and proper supervision.",
+   "summary": "On 21 July 1984 a 34-year-old die cast operator with 15 years of experience was found pinned between the right rear of a Unimate hydraulic robot and a safety pole in an automated die cast system in Michigan; he died in hospital five days later. According to NIOSH's FACE report 84-20, the safeguard was a safety rail with an interlock gate, and he entered the robot's working area either by climbing over or through the rail or by walking through one of two unguarded gaps, 32 and 19 inches wide, between the rail and the adjoining equipment. The report calls his reason for entering uncertain: several workers believed he may have been clearing scrap metal from the floor, because he had an air gun with him. Coworkers said they had seen him inside the area before while the robot was running, although he had been trained not to do so. The robot stalled when it met his body and kept applying pressure to his chest; coworkers could not free him with the robot's hand-held controller, and he was released with a controller brought from another robot. No autopsy was performed; the report says the complete pathology of the injuries is unknown and that physical signs of a crushing injury were absent. After the accident the employer installed a fence that covered the gaps. NIOSH concluded that the operator's behaviour may have been the major contributing factor and recommended fences with interlocking gates instead of rails, warned that free-standing posts can create pinch points, and recommended safety training and supervision. NIOSH's note in the Morbidity and Mortality Weekly Report of 22 March 1985 places the death in Michigan and also names the type of safety rail and the fixed pole as possible contributing factors.",
    "origin": "niosh_face",
    "stage_evidence": "document",
    "disputed": false,
@@ -8416,7 +8387,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2026-12-24 06:45:54.015315+00"
+   "updated_at": "2026-12-26 06:19:49.983399+00"
   },
   {
    "ref": "TMR-0994",
@@ -9246,7 +9217,7 @@
    "environment": "factory",
    "robot_model": null,
    "company_slug": "crrc-shandong-locomotive-rolling-stock-co-ltd",
-   "summary": "At about 10:19 on 17 October 2025, a feeding robot on the digital bolster beam welding production line automatically placed a beam onto a storage rack in the unloading area, crushing a welder who was grinding on the rack against it. The worker had entered the unloading area in violation of operating procedures, and the area had no safety guarding and no device to stop the robot when a person approached. He was taken to Shandong Provincial Hospital and died at 13:21 the same day. The district investigation team classed it as a general mechanical injury accident and recommended a 500,000 yuan fine for the company plus fines and internal discipline for responsible managers.",
+   "summary": "At about 10:19 on 17 October 2025, a feeding robot on the digital bolster beam welding production line automatically placed a beam onto a storage rack in the unloading area, crushing a welder who was grinding on the rack against it. According to the district investigation team's report, the worker had entered the unloading area in violation of operating procedures, and the area had no safety guarding and no device to stop the robot when a person approached. He was taken to Shandong Provincial Hospital and died at 13:21 the same day. The district investigation team classed it as a general mechanical injury accident and recommended a 500,000 yuan fine for the company plus fines and internal discipline for responsible managers.",
    "origin": "cn_report",
    "stage_evidence": "document",
    "disputed": false,
@@ -9257,7 +9228,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-18 08:53:54.87576+00",
-   "updated_at": "2026-12-18 08:53:54.87576+00"
+   "updated_at": "2026-12-26 07:05:36.509716+00"
   },
   {
    "ref": "TMR-1026",
@@ -9315,7 +9286,7 @@
    "software_cause_source_url": null,
    "events": 5,
    "published_at": "2026-12-18 08:56:19.938918+00",
-   "updated_at": "2026-12-23 07:01:07.842072+00"
+   "updated_at": "2026-12-26 08:52:17.658973+00"
   },
   {
    "ref": "TMR-1029",
@@ -9956,24 +9927,53 @@
    "updated_at": "2026-12-24 10:10:58.368002+00"
   },
   {
-   "ref": "TMR-1053",
-   "url": "https://themachinerecord.com/case/stall-worker-at-the-champs-elysees-christmas-market-in-paris-has-eight-fingers-s-1053",
-   "title": "Stall worker at the Champs-Elysees Christmas market in Paris has eight fingers severed while cleaning a churro/pastry machine that started up",
-   "date_of_incident": "2026-12-22",
+   "ref": "TMR-1054",
+   "url": "https://themachinerecord.com/case/machine-operator-killed-in-a-masonry-block-palletizing-machine-in-new-jersey-1054",
+   "title": "Machine operator killed in a masonry block palletizing machine in New Jersey",
+   "date_of_incident": "2001-08-08",
    "company": null,
-   "category": "service",
-   "incident_type": "injury",
-   "severity": "serious_injury",
-   "location": "Christmas market on the Champs-Elysees, place Clemenceau, 8th arrondissement, Paris, France",
-   "escalation_stage": "report",
-   "sources": 4,
+   "category": "industrial",
+   "incident_type": "investigation",
+   "severity": "fatality",
+   "location": "New Jersey, USA",
+   "escalation_stage": "investigation",
+   "sources": 2,
    "date_precision": "day",
-   "environment": "retail",
-   "robot_model": null,
+   "environment": "factory",
+   "robot_model": "Masonry block cuber (palletizing machine)",
    "company_slug": null,
-   "summary": "On the morning of Tuesday 22 December 2026, a woman working at a churros and beignets stall at the Champs-Elysees Christmas market in Paris had eight fingers severed while cleaning a machine described as a pastry robot. A safety piston or lock reportedly gave way and the machine, still powered, started while her hands were inside. She was taken to Georges-Pompidou hospital in absolute emergency and her life is not in danger. The Paris prosecutor opened an investigation for unintentional injuries with incapacity over three months in the course of work, and the machine was placed under seal.",
-   "origin": "news",
-   "stage_evidence": "press",
+   "summary": "On 8 August 2001 a 30-year-old machine operator was killed at a plant making masonry blocks in New Jersey. According to the New Jersey FACE report, he oversaw the automated machinery that made the blocks and stacked them on wooden pallets, and was working at the cuber, a machine that gripped tiers of arranged blocks and stacked them onto a pallet. There were no witnesses. The report says he went to clear a jam and apparently stood on a frame member and leaned into the cuber to rearrange the blocks with a hooked metal rod; as the machine cycled, his head was caught between the moving arm and a stationary bolt on the frame. He was pronounced dead at the scene. According to the report, OSHA noted that employees were trained to shut the machine down before rearranging blocks, and that the freestanding fence guarding the machine may not have been properly positioned at the time. The report also says the company did not have an effective lockout/tagout program at the time, and that the medical examiner's investigator found the frame edge where he apparently stood worn, as if it was stood on frequently, which a coworker confirmed. The plant manager told the investigators that after the incident the fence was permanently secured to the floor and interlock devices were ordered. The investigators recommended shutting down, de-energizing and locking out machines before maintenance or repairs, keeping machine guards in place and a job hazard analysis of all work with the workers taking part. The report states that the FACE program does not seek to determine fault or place blame.",
+   "origin": "niosh_face",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2026-12-25 16:39:29.67696+00",
+   "updated_at": "2026-12-25 16:39:29.67696+00"
+  },
+  {
+   "ref": "TMR-1055",
+   "url": "https://themachinerecord.com/case/a-matternet-drone-carrying-blood-samples-for-swiss-post-came-down-by-parachute-i-1055",
+   "title": "A Matternet drone carrying blood samples for Swiss Post came down by parachute in Lake Zurich after losing its GPS signal",
+   "date_of_incident": "2019-01-25",
+   "company": "Matternet",
+   "category": "delivery",
+   "incident_type": "investigation",
+   "severity": "no_harm",
+   "location": "Zurich, Switzerland",
+   "escalation_stage": "investigation",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": null,
+   "robot_model": "M2 V9",
+   "company_slug": "matternet",
+   "summary": "On 25 January 2019 a Matternet M2 V9 drone carrying blood samples for Swiss Post made an emergency landing in Lake Zurich, Switzerland, about a minute after leaving the Klinik im Park for a laboratory across the lake. According to the summary report of the Swiss Transportation Safety Investigation Board (STSB), the drone lost its GPS signal, could no longer determine its position, stopped its motors and released its parachute as designed, then hit the water and sank. No one was injured and the samples were intact; the drone was a total loss and was recovered on 28 January. The STSB concluded that a short circuit in a connector had very probably cut power to the GPS receiver. It said the water caused the total loss and that on land the drone would probably have been only slightly damaged. Swiss Post stopped its drone flights and announced that they would resume from 15 April 2019 after the manufacturer modified the drones.",
+   "origin": "stsb",
+   "stage_evidence": "document",
    "disputed": false,
    "units_affected": null,
    "incident_reports": null,
@@ -9981,8 +9981,37 @@
    "software_cause_by": null,
    "software_cause_source_url": null,
    "events": 4,
-   "published_at": "2026-12-25 12:18:54.159296+00",
-   "updated_at": "2026-12-25 12:18:54.159296+00"
+   "published_at": "2026-12-26 06:22:16.327851+00",
+   "updated_at": "2026-12-26 06:22:16.327851+00"
+  },
+  {
+   "ref": "TMR-1056",
+   "url": "https://themachinerecord.com/case/a-matternet-delivery-drone-flying-for-swiss-post-crashed-in-a-zurich-wood-about--1056",
+   "title": "A Matternet delivery drone flying for Swiss Post crashed in a Zurich wood about 50 metres from children after its parachute line broke",
+   "date_of_incident": "2019-05-09",
+   "company": "Matternet",
+   "category": "delivery",
+   "incident_type": "investigation",
+   "severity": "no_harm",
+   "location": "Zurich, Switzerland",
+   "escalation_stage": "investigation",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": null,
+   "robot_model": "M2 V9",
+   "company_slug": "matternet",
+   "summary": "On 9 May 2019 a Matternet M2 V9 drone flying for Swiss Post crashed in a wooded area of Zurich, Switzerland, about one minute after leaving the University of Zurich's Irchel site for the University Hospital. It was returning without a load. According to the final report of the Swiss Transportation Safety Investigation Board (STSB), the drone automatically triggered its flight termination system and released its parachute, but the connecting rope was cut at a sharp-edged attachment point and snapped, and the drone fell from about 100 metres above ground. Children and two kindergarten teachers were about 50 metres from the crash site and did not hear the drone's warning signal; no one was injured and no other damage was recorded. The STSB attributed the accident to increasing vibrations of unknown origin together with a lack of resilience in the flight controller software, and said that naming causes does not assign blame or liability. Swiss Post suspended its drone delivery flights for hospitals in Zurich and Lugano the same day.",
+   "origin": "stsb",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 4,
+   "published_at": "2026-12-26 06:22:16.327851+00",
+   "updated_at": "2026-12-26 06:49:48.393472+00"
   }
  ]
 }
