@@ -60,8 +60,8 @@ Data, 2026-12-26
 - TMR-0775: the automatic link to NHTSA SGO report 30610-16648 is rejected; that report describes a different Zoox crash in Las Vegas (a vehicle with an operator, no injuries reported).
 - TMR-1028: a retelling attached by the pipeline as a regulator step was removed and the stage set back from `regulator` to `follow_up`; NHTSA has not opened an investigation (chief #1402).
 - TMR-0917: the public summary now says who reported that the driving mode was unknown and why (the Tokyo Metropolitan Government, as reported by Yomiuri: Tier IV had not reported to it; NTV: under investigation), and gives the bus model and lane as Yomiuri reported them. No new events.
-- TMR-0012: title, summary and both timeline entries now say whose account each statement is: the campus police report as obtained by 404 Media (the robot "headed toward" the employee again while she was on the ground; a second contact is not stated), and the lawsuit and Starship's answer as reported by WorkersCompensation.com. The word "victim" is gone. No new events.
-- TMR-0949: the two robotaxis seen blocking flooded streets and Waymo's statement are attributed to CBS News Bay Area. No new events.
+- TMR-0012: title, summary and both timeline entries now say whose account each statement is: the campus police report as obtained by 404 Media (the robot "headed toward" the employee again while she was on the ground; a second contact is not stated), and the lawsuit and Starship's answer as reported by WorkersCompensation.com. The word "victim" is gone from the texts and from the shown source titles, which now carry the articles' own headlines. No new events.
+- TMR-0949: the two robotaxis seen blocking flooded streets and Waymo's statement are attributed to CBS News Bay Area, and the statement that the pause followed stalled robotaxis to Engadget. No new events.
 
 Data, 2026-12-25
 
