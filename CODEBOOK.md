@@ -65,7 +65,7 @@ One row per source that confirms a case. A source used by two cases appears twic
 | `counted_independent` | boolean | Whether this source counted toward the independent-domain rule when the case was published; empty for cases published before the corroborating set was recorded |
 | `lang` | string | ISO 639-1 language of the source text, detected; empty for sources recorded before October 2026 |
 | `published_at` | date | Publication date of the source as reported by it |
-| `archived_at` | timestamp | When the register saved a copy |
+| `archived_at` | timestamp | When the saved copy in `archive_url` was made (Internet Archive snapshot time, UTC); empty if there is no copy |
 | `archive_url` | string | Copy on the Internet Archive, if one exists |
 | `has_full_text` | boolean | Whether the register captured the full article text when verifying |
 
