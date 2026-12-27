@@ -60,6 +60,7 @@ Data, 2026-12-27
 - TMR-0948: `date_of_incident` 2026-11-05 to November 2026 with month precision. The DMV statement as quoted gives no date, two press items give 5 November and Waymo's recall report describes three vehicles on 9 November without naming the road; both dates stay in the summary.
 - TMR-0123: `software_cause` official, `software_cause_by` maker_recall_report: Zoox's recall report 25E-029 names its ADS software as the recalled component and the cause. The mark is now on 12 cases.
 - TMR-0146: `incident_type` other to malfunction.
+- TMR-0904 (Grab, Punggol, Singapore): the summary now says who made each statement: what the dashcam footage shows as the press describes it, the Land Transport Authority's preliminary data and its direction to Grab, and Grab's reply. Coding unchanged.
 
 Data, 2026-12-26
 
