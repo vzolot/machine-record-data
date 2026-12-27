@@ -1,8 +1,8 @@
 {
  "total": 345,
- "events": 615,
- "sources": 1046,
- "distinct_source_domains": 465,
+ "events": 612,
+ "sources": 1059,
+ "distinct_source_domains": 472,
  "sgo_links": 31,
  "by_category": {
   "autonomous_vehicle": 162,
@@ -24,12 +24,12 @@
   "fatality": 38
  },
  "by_escalation_stage": {
-  "report": 198,
+  "report": 196,
   "investigation": 59,
   "recall": 34,
   "follow_up": 26,
   "lawsuit": 13,
-  "regulator": 5,
+  "regulator": 7,
   "criminal_charge": 4,
   "fine": 4,
   "settlement": 2
@@ -149,16 +149,17 @@
  },
  "by_source_language": {
   "unknown": 605,
-  "en": 342,
+  "en": 350,
   "sv": 30,
   "ja": 24,
   "zh": 19,
-  "de": 9,
+  "de": 11,
   "fr": 6,
   "hr": 6,
+  "ko": 3,
   "el": 2,
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-26T17:04:31+00:00"
+ "exported_at": "2026-12-27T14:58:43+00:00"
 }
