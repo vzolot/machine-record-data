@@ -57,6 +57,9 @@ Data, 2026-12-27
 - TMR-0947: the California DMV order of 11 November 2026 is now typed `regulator`, as the same order already is in TMR-0948; `escalation_stage` investigation to regulator. A coding correction, not a new step.
 - TMR-0948: Waymo's recall report to NHTSA for 26E-086 added as a source. It says three Waymo vehicles entered freeway lanes closed for construction on 9 November 2026 and names no road; the summary now gives this next to the press date of 5 November. `date_of_incident` unchanged.
 - TMR-0123 (Zoox, Las Vegas): Zoox's recall report to NHTSA for 25E-029 added as a source. It names this collision, so `date_of_incident` is 2025-04-08 with day precision (was April 2025), `units_affected` 270, `stage_evidence` document.
+- TMR-0948: `date_of_incident` 2026-11-05 to November 2026 with month precision. The DMV statement as quoted gives no date, two press items give 5 November and Waymo's recall report describes three vehicles on 9 November without naming the road; both dates stay in the summary.
+- TMR-0123: `software_cause` official, `software_cause_by` maker_recall_report: Zoox's recall report 25E-029 names its ADS software as the recalled component and the cause. The mark is now on 12 cases.
+- TMR-0146: `incident_type` other to malfunction.
 
 Data, 2026-12-26
 
