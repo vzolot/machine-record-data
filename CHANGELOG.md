@@ -44,6 +44,14 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-27
+
+- TMR-0146 (document delivery robot, Gumi, South Korea): `date_of_incident` 2024-07-05 to 2024-06-20. The old date was the date of a later English retelling; three Korean reports of 26 and 27 June 2024 give the day. All three cite the city of Gumi, which ran the robot, so one is counted as independent. Title and summary rewritten and attributed to the city; the old title said the robot was employed by the city council.
+- TMR-0165 (robot vacuum fire, Austria): `date_of_incident` 2013-11-13 to 2013-11-09, `location` to Hinterstoder, Upper Austria, `incident_type` malfunction to fire. Two Austrian reports added; they probably rest on one police statement, so one is counted. Details that neither report carries (a cooking pot pushed aside, a home made uninhabitable) were removed, and the vacuum's movement is given as the reports give it, as apparent.
+- TMR-0093 (house fire, Kailua, Hawaii): the Honolulu Fire Department's release of 24 April 2024 added as a source; `escalation_stage` report to investigation, `stage_evidence` document. The cause and the damage estimate are now attributed to the department.
+- TMR-0095 (bungalow fire, Holland-on-Sea, Essex): the incident page of Essex County Fire and Rescue Service added as a source; the cause is now attributed to the service. Stage unchanged.
+- `date_precision` corrected where the sources give no day: TMR-0063, TMR-0070 and TMR-0126 to month, TMR-0129 to year. TMR-0014: `date_of_incident` 2021-09-01 (the date of the article) to 2021 with year precision; the article gives neither the day nor the month.
+
 Data, 2026-12-26
 
 - New cases TMR-1055 and TMR-1056: two Matternet M2 V9 drones flying for Swiss Post in Zurich in 2019, from reports of the Swiss Transportation Safety Investigation Board. On 25 January a drone carrying blood samples lost its GPS signal and came down by parachute in Lake Zurich; on 9 May a drone crashed in a wood about 50 metres from children after its parachute line broke. No one was hurt in either; both are `no_harm`, `investigation`, `origin = stsb`.
