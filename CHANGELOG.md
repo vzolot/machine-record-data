@@ -51,6 +51,9 @@ Data, 2026-12-27
 - TMR-0093 (house fire, Kailua, Hawaii): the Honolulu Fire Department's release of 24 April 2024 added as a source; `escalation_stage` report to investigation, `stage_evidence` document. The cause and the damage estimate are now attributed to the department.
 - TMR-0095 (bungalow fire, Holland-on-Sea, Essex): the incident page of Essex County Fire and Rescue Service added as a source; the cause is now attributed to the service. Stage unchanged.
 - `date_precision` corrected where the sources give no day: TMR-0063, TMR-0070 and TMR-0126 to month, TMR-0129 to year. TMR-0014: `date_of_incident` 2021-09-01 (the date of the article) to 2021 with year precision; the article gives neither the day nor the month.
+- TMR-0948 (California DMV freeway restriction on Waymo): the timeline had nine entries on one DMV order and now has three: the order (issued 11 November 2026, announced 17 November), Waymo's own restriction in its other markets, and the NHTSA record of recall 26E-086. Title and summary now give the entry of three vehicles into the U.S. 101 closure as what the DMV cited, and say that the DMV statement as quoted gives no dates; 5 November comes from two press items. Stage and date unchanged.
+- TMR-0947 (Waymo and a highway patrol traffic break on I-280): title and summary now attribute the block by patrol cars to the highway patrol as reported by the press. Waymo's statement that there were no injuries or collisions concerned U.S. 101 and no longer stands for this incident.
+- TMR-0954 (two Waymo recalls): the words "on separate occasions" about the three vehicles near Burlingame removed from the summary; no source read carries them.
 
 Data, 2026-12-26
 
