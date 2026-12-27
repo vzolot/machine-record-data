@@ -46,6 +46,7 @@ Data
 
 Data, 2026-12-27
 
+- TMR-0068 (Baidu Apollo Go, Wuhan, 31 March 2026): title and summary rewritten with attribution. The old text gave a system malfunction as the established cause and said passengers were stranded for hours; the cause is now given as the Wuhan police statement, which CNBC reported as a preliminary finding, and "for hours" is removed because no source we read says it. No coding field changed.
 - TMR-0146 (document delivery robot, Gumi, South Korea): `date_of_incident` 2024-07-05 to 2024-06-20. The old date was the date of a later English retelling; three Korean reports of 26 and 27 June 2024 give the day. All three cite the city of Gumi, which ran the robot, so one is counted as independent. Title and summary rewritten and attributed to the city; the old title said the robot was employed by the city council.
 - TMR-0165 (robot vacuum fire, Austria): `date_of_incident` 2013-11-13 to 2013-11-09, `location` to Hinterstoder, Upper Austria, `incident_type` malfunction to fire. Two Austrian reports added; they probably rest on one police statement, so one is counted. Details that neither report carries (a cooking pot pushed aside, a home made uninhabitable) were removed, and the vacuum's movement is given as the reports give it, as apparent.
 - TMR-0093 (house fire, Kailua, Hawaii): the Honolulu Fire Department's release of 24 April 2024 added as a source; `escalation_stage` report to investigation, `stage_evidence` document. The cause and the damage estimate are now attributed to the department.
