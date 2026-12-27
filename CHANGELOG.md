@@ -61,6 +61,7 @@ Data, 2026-12-27
 - TMR-0123: `software_cause` official, `software_cause_by` maker_recall_report: Zoox's recall report 25E-029 names its ADS software as the recalled component and the cause. The mark is now on 12 cases.
 - TMR-0146: `incident_type` other to malfunction.
 - TMR-0904 (Grab, Punggol, Singapore): the summary now says who made each statement: what the dashcam footage shows as the press describes it, the Land Transport Authority's preliminary data and its direction to Grab, and Grab's reply. Coding unchanged.
+- TMR-0904: `escalation_stage` report to regulator. The Land Transport Authority told Lianhe Zaobao on 6 November 2026 that it had directed Grab to pause testing at junctions of this kind; a restriction of an operator's testing is coded as a regulator action, as in TMR-0118 and TMR-0947. A coding correction, not a new step.
 
 Data, 2026-12-26
 
