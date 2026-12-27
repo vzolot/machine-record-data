@@ -54,6 +54,9 @@ Data, 2026-12-27
 - TMR-0948 (California DMV freeway restriction on Waymo): the timeline had nine entries on one DMV order and now has three: the order (issued 11 November 2026, announced 17 November), Waymo's own restriction in its other markets, and the NHTSA record of recall 26E-086. Title and summary now give the entry of three vehicles into the U.S. 101 closure as what the DMV cited, and say that the DMV statement as quoted gives no dates; 5 November comes from two press items. Stage and date unchanged.
 - TMR-0947 (Waymo and a highway patrol traffic break on I-280): title and summary now attribute the block by patrol cars to the highway patrol as reported by the press. Waymo's statement that there were no injuries or collisions concerned U.S. 101 and no longer stands for this incident.
 - TMR-0954 (two Waymo recalls): the words "on separate occasions" about the three vehicles near Burlingame removed from the summary; no source read carries them.
+- TMR-0947: the California DMV order of 11 November 2026 is now typed `regulator`, as the same order already is in TMR-0948; `escalation_stage` investigation to regulator. A coding correction, not a new step.
+- TMR-0948: Waymo's recall report to NHTSA for 26E-086 added as a source. It says three Waymo vehicles entered freeway lanes closed for construction on 9 November 2026 and names no road; the summary now gives this next to the press date of 5 November. `date_of_incident` unchanged.
+- TMR-0123 (Zoox, Las Vegas): Zoox's recall report to NHTSA for 25E-029 added as a source. It names this collision, so `date_of_incident` is 2025-04-08 with day precision (was April 2025), `units_affected` 270, `stage_evidence` document.
 
 Data, 2026-12-26
 
