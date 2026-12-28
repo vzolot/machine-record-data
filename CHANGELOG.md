@@ -8,6 +8,7 @@ Releases are quarterly. Each release is archived on Zenodo under the concept DOI
 
 Vocabulary and rules, following the pilot
 
+- `origin = stsb` also covers a notification of the Swiss Transportation Safety Investigation Board, not only its reports; it is coded `investigation` like them (changed 2026-12-28).
 - `incident_type` on rows from regulator documents is the type of the document: `collision` for NHTSA, `investigation` for OSHA, `recall` for CPSC and Safety Gate. The harm is in `severity`.
 - `severity` of a case built on a court filing is what the filing alleges. A unit that catches fire is `property_damage` only when something other than the unit was damaged.
 - `severity` records the outcome to a person: harm to an animal is `property_damage`, and the `injury` and `fatality` incident types are for people only (added 2026-12-09).
@@ -46,6 +47,8 @@ Data
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
 Data, 2026-12-28
+
+- Two cases added on Jedsy delivery drones in Germany, with a new company row (Jedsy). TMR-1059: a Jedsy X on a technical flight crashed onto a building's roof in Kesselsdorf, Saxony, on 2025-10-01 (`origin = stsb`, built on a notification of the Swiss Transportation Safety Investigation Board of 2026-03-27, `investigation`, `property_damage`, stage `investigation` on the document); a Dresden police release and a regional report that do not name the drone are attached without being counted, and the summary says that linking them to the accident is the register's inference. TMR-1060: a Jedsy drone on a test flight hit a medium-voltage power line near Mucheln, Schleswig-Holstein, on 2025-08-22 while descending by parachute, set a field on fire and briefly cut power to about 800 households (`origin = news`, `collision`, `property_damage`, stage `follow_up`: one trade magazine reported that the German accident investigation bureau was dealing with the incident, and no document of the bureau was seen).
 
 - TMR-1058 added (WeRide, Abu Dhabi, 12 November 2025): a truck collided with a WeRide test vehicle; `collision`, `property_damage`, stage `report`. Two newsrooms are counted: EV, which cites a report from the accident reporting system of Abu Dhabi police and a WeRide statement, and Xinkuaibao, whose reporter asked WeRide directly. The fault finding has one origin that is not a party (the police report, seen only by EV), and neither report states the driving mode or whether anyone was in the vehicle; the summary says both.
 - TMR-0148 (Ecovacs Deebot X2 hacks, May 2024): title, summary and timeline entry corrected. They said the hackers used the robots' cameras "to surveil homes"; the source (ABC News, Australia) says one owner saw in the app that a stranger was accessing the live camera feed and describes silent watching only as possible. The text now also says where racial slurs were reported and gives Ecovacs's statement. The same day `escalation_stage` went from `follow_up` to `report`: the timeline holds one entry, a first report, and no later development.
