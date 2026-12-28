@@ -1,13 +1,13 @@
 {
- "total": 345,
- "events": 612,
- "sources": 1059,
- "distinct_source_domains": 472,
+ "total": 348,
+ "events": 617,
+ "sources": 1067,
+ "distinct_source_domains": 478,
  "sgo_links": 31,
  "by_category": {
-  "autonomous_vehicle": 162,
+  "autonomous_vehicle": 163,
   "industrial": 61,
-  "delivery": 35,
+  "delivery": 37,
   "humanoid": 25,
   "consumer": 20,
   "robot_arm": 18,
@@ -19,13 +19,13 @@
  "by_severity": {
   "minor_injury": 94,
   "no_harm": 73,
+  "property_damage": 72,
   "serious_injury": 71,
-  "property_damage": 69,
   "fatality": 38
  },
  "by_escalation_stage": {
-  "report": 196,
-  "investigation": 59,
+  "report": 198,
+  "investigation": 60,
   "recall": 34,
   "follow_up": 26,
   "lawsuit": 13,
@@ -35,7 +35,7 @@
   "settlement": 2
  },
  "by_origin": {
-  "news": 182,
+  "news": 184,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -46,8 +46,8 @@
   "cn_report": 3,
   "fda": 3,
   "aaiu": 3,
-  "safetygate": 2,
-  "stsb": 2
+  "stsb": 3,
+  "safetygate": 2
  },
  "by_company": {
   "Waymo": 99,
@@ -77,6 +77,7 @@
   "Lifeward": 2,
   "Wing": 2,
   "Matternet": 2,
+  "Jedsy": 2,
   "Ocado": 1,
   "Kiwibot": 1,
   "Knightscope": 1,
@@ -122,7 +123,8 @@
   "CRRC Shandong Locomotive & Rolling Stock Co., Ltd": 1,
   "Guangzhou Nangong Automation Equipment Co., Ltd": 1,
   "Xinjiang Yonghe Trading Co., Ltd": 1,
-  "Wandercraft": 1
+  "Wandercraft": 1,
+  "WeRide": 1
  },
  "by_year": {
   "1979": 1,
@@ -144,16 +146,16 @@
   "2022": 9,
   "2023": 19,
   "2024": 27,
-  "2025": 68,
+  "2025": 71,
   "2026": 123
  },
  "by_source_language": {
   "unknown": 605,
-  "en": 350,
+  "en": 352,
   "sv": 30,
   "ja": 24,
-  "zh": 19,
-  "de": 11,
+  "zh": 20,
+  "de": 16,
   "fr": 6,
   "hr": 6,
   "ko": 3,
@@ -161,5 +163,5 @@
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-27T14:58:43+00:00"
+ "exported_at": "2026-12-28T18:23:25+00:00"
 }
