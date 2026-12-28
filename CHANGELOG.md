@@ -45,6 +45,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-28
+
+- TMR-1058 added (WeRide, Abu Dhabi, 12 November 2025): a truck collided with a WeRide test vehicle; `collision`, `property_damage`, stage `report`. Two newsrooms are counted: EV, which cites a report from the accident reporting system of Abu Dhabi police and a WeRide statement, and Xinkuaibao, whose reporter asked WeRide directly. The fault finding has one origin that is not a party (the police report, seen only by EV), and neither report states the driving mode or whether anyone was in the vehicle; the summary says both.
+
 Data, 2026-12-27
 
 - TMR-0049 (Waymo, school bus recall 25E-084): title, summary and three timeline entries rewritten with attribution. The old text said the robotaxis "were found to have illegally passed" school buses without saying who found it; the recall is now given from the NHTSA record, the Atlanta incident from TechCrunch and CBS News, and the Austin counts as the school district's own. No coding field changed.
