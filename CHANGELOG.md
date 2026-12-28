@@ -48,7 +48,7 @@ Data
 Data, 2026-12-28
 
 - TMR-1058 added (WeRide, Abu Dhabi, 12 November 2025): a truck collided with a WeRide test vehicle; `collision`, `property_damage`, stage `report`. Two newsrooms are counted: EV, which cites a report from the accident reporting system of Abu Dhabi police and a WeRide statement, and Xinkuaibao, whose reporter asked WeRide directly. The fault finding has one origin that is not a party (the police report, seen only by EV), and neither report states the driving mode or whether anyone was in the vehicle; the summary says both.
-- TMR-0148 (Ecovacs Deebot X2 hacks, May 2024): title, summary and timeline entry corrected. They said the hackers used the robots' cameras "to surveil homes"; the source (ABC News, Australia) says one owner saw in the app that a stranger was accessing the live camera feed and describes silent watching only as possible. The text now also says where racial slurs were reported and gives Ecovacs's statement. No coding field changed.
+- TMR-0148 (Ecovacs Deebot X2 hacks, May 2024): title, summary and timeline entry corrected. They said the hackers used the robots' cameras "to surveil homes"; the source (ABC News, Australia) says one owner saw in the app that a stranger was accessing the live camera feed and describes silent watching only as possible. The text now also says where racial slurs were reported and gives Ecovacs's statement. The same day `escalation_stage` went from `follow_up` to `report`: the timeline holds one entry, a first report, and no later development.
 
 Data, 2026-12-27
 
