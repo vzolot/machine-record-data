@@ -49,6 +49,7 @@ Data
 Data, 2026-12-29
 
 - TMR-1028 (Tesla Cybercab, Round Rock, Texas, 2026-12-15): the title now says that police described the evasive action as the indication of a preliminary investigation, as the summary and the timeline already did; it had read as their settled account. No other field changed.
+- TMR-0022 (Ajin USA, Cusseta, Alabama, 2016-06-18): five timeline entries rewritten from their sources; three had been raw lines (the heading of the OSHA accident record, an article headline that said "fined $1.5 million", a docket line). The first report is now dated 2016-06-18, the day OSHA's statement gives as reported by the Associated Press, not the day of the article. The OSHA entry is dated 2016-06-20, the day the inspection was opened, and says that the accident record itself dates the event 2016-06-19. The lawsuit entry now describes the wrongful death suit filed on 2016-12-28 and rests on AL.com, because the CBS 42 article it had pointed to could not be opened. The criminal case entry gives the information of 2020-03-16, the plea agreement and the judgment from the docket, and the 2020-11-09 entry gives the guilty plea, the $500,000 fine and the $1 million restitution as announced by the Department of Justice. Stage, severity and case date did not change.
 
 Data, 2026-12-28
 
