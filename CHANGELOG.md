@@ -46,6 +46,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-29
+
+- TMR-1028 (Tesla Cybercab, Round Rock, Texas, 2026-12-15): the title now says that police described the evasive action as the indication of a preliminary investigation, as the summary and the timeline already did; it had read as their settled account. No other field changed.
+
 Data, 2026-12-28
 
 - Two cases added on Jedsy delivery drones in Germany, with a new company row (Jedsy). TMR-1059: a Jedsy X on a technical flight crashed onto a building's roof in Kesselsdorf, Saxony, on 2025-10-01 (`origin = stsb`, built on a notification of the Swiss Transportation Safety Investigation Board of 2026-03-27, `investigation`, `property_damage`, stage `investigation` on the document); a Dresden police release and a regional report that do not name the drone are attached without being counted, and the summary says that linking them to the accident is the register's inference. TMR-1060: a Jedsy drone on a test flight hit a medium-voltage power line near Mucheln, Schleswig-Holstein, on 2025-08-22 while descending by parachute, set a field on fire and briefly cut power to about 800 households (`origin = news`, `collision`, `property_damage`, stage `follow_up`: one trade magazine reported that the German accident investigation bureau was dealing with the incident, and no document of the bureau was seen).
