@@ -5,7 +5,7 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2026-12-28T18:23:25+00:00",
+ "exported_at": "2026-12-29T16:07:55+00:00",
  "total": 348,
  "cases": [
   {
@@ -9262,7 +9262,7 @@
   {
    "ref": "TMR-1028",
    "url": "https://themachinerecord.com/case/a-tesla-cybercab-carrying-no-passengers-hit-a-barrier-on-rm-620-in-round-rock-te-1028",
-   "title": "A Tesla Cybercab carrying no passengers hit a barrier on RM 620 in Round Rock, Texas; police say it took evasive action to avoid a potential collision",
+   "title": "A Tesla Cybercab carrying no passengers hit a barrier on RM 620 in Round Rock, Texas; police said a preliminary investigation indicated it took evasive action to avoid a potential collision",
    "date_of_incident": "2026-12-15",
    "company": "Tesla",
    "category": "autonomous_vehicle",
@@ -9286,7 +9286,7 @@
    "software_cause_source_url": null,
    "events": 5,
    "published_at": "2026-12-18 08:56:19.938918+00",
-   "updated_at": "2026-12-26 08:52:17.658973+00"
+   "updated_at": "2026-12-29 06:07:30.207707+00"
   },
   {
    "ref": "TMR-1029",
