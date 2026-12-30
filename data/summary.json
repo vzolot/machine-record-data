@@ -1,13 +1,13 @@
 {
- "total": 348,
- "events": 617,
- "sources": 1067,
- "distinct_source_domains": 478,
+ "total": 351,
+ "events": 622,
+ "sources": 1078,
+ "distinct_source_domains": 485,
  "sgo_links": 31,
  "by_category": {
-  "autonomous_vehicle": 163,
+  "autonomous_vehicle": 165,
   "industrial": 61,
-  "delivery": 37,
+  "delivery": 38,
   "humanoid": 25,
   "consumer": 20,
   "robot_arm": 18,
@@ -17,14 +17,14 @@
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 94,
+  "minor_injury": 96,
+  "property_damage": 73,
   "no_harm": 73,
-  "property_damage": 72,
   "serious_injury": 71,
   "fatality": 38
  },
  "by_escalation_stage": {
-  "report": 198,
+  "report": 201,
   "investigation": 60,
   "recall": 34,
   "follow_up": 26,
@@ -35,7 +35,7 @@
   "settlement": 2
  },
  "by_origin": {
-  "news": 184,
+  "news": 187,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -50,7 +50,7 @@
   "safetygate": 2
  },
  "by_company": {
-  "Waymo": 99,
+  "Waymo": 101,
   "unattributed": 93,
   "Tesla": 13,
   "Starship Technologies": 9,
@@ -124,7 +124,8 @@
   "Guangzhou Nangong Automation Equipment Co., Ltd": 1,
   "Xinjiang Yonghe Trading Co., Ltd": 1,
   "Wandercraft": 1,
-  "WeRide": 1
+  "WeRide": 1,
+  "Zelos": 1
  },
  "by_year": {
   "1979": 1,
@@ -146,15 +147,15 @@
   "2022": 9,
   "2023": 19,
   "2024": 27,
-  "2025": 71,
-  "2026": 123
+  "2025": 72,
+  "2026": 125
  },
  "by_source_language": {
   "unknown": 605,
-  "en": 352,
+  "en": 360,
   "sv": 30,
   "ja": 24,
-  "zh": 20,
+  "zh": 23,
   "de": 16,
   "fr": 6,
   "hr": 6,
@@ -163,5 +164,5 @@
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-29T16:07:55+00:00"
+ "exported_at": "2026-12-30T15:42:15+00:00"
 }
