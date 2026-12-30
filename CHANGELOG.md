@@ -46,6 +46,10 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2026-12-30
+
+- TMR-1061 added: a Waymo robotaxi and a rental company's car collided at an intersection in Tampa, Florida, on 28 December 2026. Two newsrooms with their own reporting (FOX 13 Tampa Bay and EV). The police citation of the car's driver, the intersection and the robotaxi being found several blocks away are reported by FOX 13 only; that the car's driver was taken to hospital is the statement of the rental company's owner, reported by EV, with no injury described. Coded collision, minor_injury, stage report.
+
 Data, 2026-12-29
 
 - TMR-1028 (Tesla Cybercab, Round Rock, Texas, 2026-12-15): the title now says that police described the evasive action as the indication of a preliminary investigation, as the summary and the timeline already did; it had read as their settled account. No other field changed.
