@@ -61,6 +61,7 @@ Data, 2027-01-02
 - TMR-0189: two sources added, Kyodo News of 28 April 2026 (carried by Yahoo Japan) and MONOist of 13 May 2026; the summary now says an ankle link part broke during preparation, as the organizers said.
 - Two cases added from documents and press read by the editor: TMR-1081 (a robot pressed against a maintenance worker in a robot cell, Brampton, Ontario, 15 January 2013; court fine, from a Ministry of Labour court bulletin and a trade magazine's account of the appeal) and TMR-1082 (a worker pinned by a robot's arm at a plant in Akashi, Japan, 4 July 1981; from United Press International and The Guardian of December 1981). `company` is empty on both. Published cases: 359 to 361.
 - Case added: TMR-1083 (a worker cleaning equipment at an electronic parts factory in Jangseong, South Korea, struck by a machine the police call an industrial robot, 27 May 2023; from two Korean newsrooms citing the police). `company` is empty. Published cases: 361 to 362.
+- Rule added to the annotation guidelines: an attack by people on a machine is a case when the sources also report what the machine or its operator did during it; `property_damage` when damage is reported, `entrapment` with `no_harm` when people were kept inside and nothing was damaged. First case under it: TMR-1084 (two men damaged a Waymo robotaxi with a passenger inside, San Francisco, 9 May 2026; from the San Francisco Chronicle and NBC Bay Area). Published cases: 362 to 363.
 
 Data, 2027-01-01
 
