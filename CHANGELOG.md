@@ -60,6 +60,7 @@ Data, 2027-01-02
 - TMR-0129 corrected: date of incident 17 December 2014 (the legs did not move when motor power was first applied; the old text said the failures began in 2015); sources added, IEEE Spectrum of 15 February 2018 and three NASA station reports of 2015 and 2017; title and summary rewritten from them. NASA owns the robot, so its reports are not counted as independent sources.
 - TMR-0189: two sources added, Kyodo News of 28 April 2026 (carried by Yahoo Japan) and MONOist of 13 May 2026; the summary now says an ankle link part broke during preparation, as the organizers said.
 - Two cases added from documents and press read by the editor: TMR-1081 (a robot pressed against a maintenance worker in a robot cell, Brampton, Ontario, 15 January 2013; court fine, from a Ministry of Labour court bulletin and a trade magazine's account of the appeal) and TMR-1082 (a worker pinned by a robot's arm at a plant in Akashi, Japan, 4 July 1981; from United Press International and The Guardian of December 1981). `company` is empty on both. Published cases: 359 to 361.
+- Case added: TMR-1083 (a worker cleaning equipment at an electronic parts factory in Jangseong, South Korea, struck by a machine the police call an industrial robot, 27 May 2023; from two Korean newsrooms citing the police). `company` is empty. Published cases: 361 to 362.
 
 Data, 2027-01-01
 
