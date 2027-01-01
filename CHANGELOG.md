@@ -49,6 +49,11 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2027-01-01
+
+- TMR-1071 added: a Waymo robotaxi with passengers aboard was left at the scene of a fallen tree that hit power lines on Sutter Street in San Francisco on 26 December 2026; nobody was hurt. Two newsrooms, CBS San Francisco and The San Francisco Standard, each cite the fire department. `malfunction`, `no_harm`. Neither report says the tree struck the vehicle or why it could not leave on its own, and the summary says so. Published Waymo cases: 102.
+- TMR-1072 added: a robot kicked a child in the face at the Xiangyang Science and Technology Museum in Hubei, China, on 12 November 2025; the event was first reported in August 2026. Two newsrooms, Yangtse Evening Post and Southern Metropolis Daily, did their own reporting. `humanoid`, `injury`, `minor_injury`, stage `settlement` on press evidence: the company operating the museum and a local department told Southern Metropolis Daily that a settlement was reached; no outlet quotes the family on it. The cause (a staff member misjudged the safe distance) is the museum's and the department's account, not a finding. The make, Unitree, is the word of the operating company; no model is named and the reports carry no statement from Unitree. Persons are not named.
+
 Data, 2026-12-31
 
 - TMR-1069 added (ComfortDelGro, Edgedale Plains, Punggol, Singapore, 17 January 2026; collision, property_damage, stage investigation on document evidence, `origin = news`): a vehicle on road tests hit a road divider after the safety officer took over manual control during a lane change the automated system had begun. Taken under the handover exception of the manual-driving rule, and the summary says the vehicle was under manual control at impact. Built on the media statement of Singapore's Land Transport Authority of 29 January 2026 and a Mothership report of 18 January 2026; a second outlet resting on the same replies is attached and not counted. The company's account (an object on the road) and the authority's conclusion (an object that was not on the road) are both given. The pause was the company's own; no order of the authority is in the sources.
