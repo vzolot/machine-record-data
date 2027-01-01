@@ -13,6 +13,8 @@ This repository holds the **case metadata** as flat files, refreshed daily from
 the site's open API. The site remains the source of truth; the case page linked
 in every row carries the timeline, the sources and any correction or dispute.
 
+If this data is useful to you, please star the repository: it helps other people find it.
+
 ## Files
 
 | File | What it is |
