@@ -1,14 +1,14 @@
 {
- "total": 355,
- "events": 632,
- "sources": 1095,
- "distinct_source_domains": 486,
+ "total": 359,
+ "events": 638,
+ "sources": 1105,
+ "distinct_source_domains": 488,
  "sgo_links": 32,
  "by_category": {
-  "autonomous_vehicle": 170,
+  "autonomous_vehicle": 171,
   "industrial": 61,
   "delivery": 38,
-  "humanoid": 25,
+  "humanoid": 28,
   "consumer": 19,
   "robot_arm": 18,
   "surgical": 10,
@@ -17,14 +17,14 @@
   "warehouse_amr": 3
  },
  "by_severity": {
-  "minor_injury": 95,
+  "minor_injury": 97,
+  "no_harm": 77,
   "property_damage": 76,
-  "no_harm": 75,
   "serious_injury": 71,
   "fatality": 38
  },
  "by_escalation_stage": {
-  "report": 203,
+  "report": 206,
   "investigation": 61,
   "recall": 34,
   "follow_up": 26,
@@ -32,10 +32,10 @@
   "regulator": 8,
   "criminal_charge": 4,
   "fine": 4,
-  "settlement": 2
+  "settlement": 3
  },
  "by_origin": {
-  "news": 186,
+  "news": 190,
   "nhtsa": 78,
   "osha": 39,
   "arbetsmiljoverket": 15,
@@ -51,11 +51,11 @@
   "safetygate": 2
  },
  "by_company": {
-  "Waymo": 101,
-  "unattributed": 91,
+  "Waymo": 102,
+  "unattributed": 92,
   "Tesla": 12,
+  "Unitree Robotics": 10,
   "Starship Technologies": 9,
-  "Unitree Robotics": 9,
   "Cruise": 9,
   "Avride": 8,
   "Zoox": 8,
@@ -127,7 +127,8 @@
   "Guangzhou Nangong Automation Equipment Co., Ltd": 1,
   "Xinjiang Yonghe Trading Co., Ltd": 1,
   "Wandercraft": 1,
-  "WeRide": 1
+  "WeRide": 1,
+  "Beijing Humanoid Robot Innovation Center": 1
  },
  "by_year": {
   "1979": 1,
@@ -149,14 +150,14 @@
   "2022": 9,
   "2023": 19,
   "2024": 26,
-  "2025": 72,
-  "2026": 131
+  "2025": 73,
+  "2026": 134
  },
  "by_source_language": {
   "unknown": 602,
-  "en": 376,
+  "en": 380,
+  "zh": 33,
   "sv": 30,
-  "zh": 27,
   "ja": 24,
   "de": 16,
   "fr": 6,
@@ -166,5 +167,5 @@
   "es": 2,
   "et": 1
  },
- "exported_at": "2026-12-31T15:54:36+00:00"
+ "exported_at": "2027-01-01T16:16:05+00:00"
 }
