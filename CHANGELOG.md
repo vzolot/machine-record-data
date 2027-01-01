@@ -57,6 +57,8 @@ Data, 2027-01-02
 - TMR-0153 corrected before it was withdrawn: the car carried three passengers and one of them gave the account to The New York Times (the old text said a reporter was in the car); one man attacked the car (the old text said a protest); date of incident January 2026 with month precision (it held the day of the article); location San Francisco; `incident_type` `other` to `entrapment`. The old page address is kept as a redirect.
 - TMR-0040 corrected: date of incident 28 June 2025 (it held the day of a later article); two sources added, an Associated Press report of 29 June 2025 and a Dongfang Xinbao report carried by AFPBB News on 7 July 2025; `robot_model` T1; title and summary rewritten from those two reports.
 - TMR-0112: second source added, a WESA report of 22 October 2019 with its own interviews; the summary no longer says The Pitt News is the only source and carries the city of Pittsburgh's statement.
+- TMR-0129 corrected: date of incident 17 December 2014 (the legs did not move when motor power was first applied; the old text said the failures began in 2015); sources added, IEEE Spectrum of 15 February 2018 and three NASA station reports of 2015 and 2017; title and summary rewritten from them. NASA owns the robot, so its reports are not counted as independent sources.
+- TMR-0189: two sources added, Kyodo News of 28 April 2026 (carried by Yahoo Japan) and MONOist of 13 May 2026; the summary now says an ankle link part broke during preparation, as the organizers said.
 
 Data, 2027-01-01
 
