@@ -50,7 +50,7 @@ An employer or user of the machine (a factory, a mill, a warehouse) is entered o
 
 ### `robot_model`
 
-The product name as the maker writes it (Jaguar I-Pace, Unitree G1, da Vinci Xi). Empty if the sources give none.
+The product name as the maker writes it (Jaguar I-Pace, Unitree G1, da Vinci Xi). Empty if the sources give none. Where the model is known only from an official record, the field carries the designation as that record writes it. A make without a model is not enough: the field stays empty.
 
 ### `category` (closed set)
 
