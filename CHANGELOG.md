@@ -51,6 +51,13 @@ Data
 - TMR-0051 split: it held two Waymo recalls, 1,212 vehicles in May 2025 (gates and chains) and 3,791 in May 2026 (flooded roads); the second is now TMR-0897.
 - `environment = factory` on the eleven OSHA cases, after reading each narrative.
 
+Data, 2027-01-02
+
+- Six cases withdrawn: each had one news source and no second independent source was found, so each fails the publication gate (one live domain where two are needed): TMR-0221 (Unitree, a park in Beijing), TMR-0114 (two Starship robots, Cambridge), TMR-0179 (Atlas at CES 2026), TMR-0177 (a humanoid at a launch in Riyadh), TMR-0130 (Unitree G1, Shanghai) and TMR-0153 (Waymo, San Francisco). Nobody has disputed these events; the register does not say they did not happen. Each can be restored if a second independent source or an official record appears. Published cases: 365 to 359.
+- TMR-0153 corrected before it was withdrawn: the car carried three passengers and one of them gave the account to The New York Times (the old text said a reporter was in the car); one man attacked the car (the old text said a protest); date of incident January 2026 with month precision (it held the day of the article); location San Francisco; `incident_type` `other` to `entrapment`. The old page address is kept as a redirect.
+- TMR-0040 corrected: date of incident 28 June 2025 (it held the day of a later article); two sources added, an Associated Press report of 29 June 2025 and a Dongfang Xinbao report carried by AFPBB News on 7 July 2025; `robot_model` T1; title and summary rewritten from those two reports.
+- TMR-0112: second source added, a WESA report of 22 October 2019 with its own interviews; the summary no longer says The Pitt News is the only source and carries the city of Pittsburgh's statement.
+
 Data, 2027-01-01
 
 - `robot_model` filled on four OSHA cases where the OSHA accident abstract names the machine with its model, taken word for word: TMR-0919 and TMR-0921 (Alvey palletizers), TMR-0935 (Whallon) and TMR-0945 (Von Gal, without the serial number). `company` stays empty on all four. Four other OSHA cases whose abstract gives only a make and a type of machine (TMR-0746, TMR-0753, TMR-0914, TMR-0922) keep the field empty.
