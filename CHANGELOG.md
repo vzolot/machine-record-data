@@ -66,6 +66,7 @@ Data, 2027-01-02
 - TMR-0189: third source added, an Asahi Shimbun report of 28 April 2026 from the presentation (a leg part broke during a test just before the showing, so neither walking nor arm movement was demonstrated). With two counted newsrooms of tier 1 and 2 the case now passes the publication gate.
 - TMR-1080: the parent company's regulatory disclosure of 28 September 2026 added as a source (a company statement, not counted as independent); the summary now gives the company's account from the document itself, with its caveat that the cause may change with the investigation, and says "a subsidiary" where it said "affiliated".
 - Case added: TMR-1085 (a worker died after being caught in equipment on a packaging line with an industrial robot at a food factory in Asan, South Korea, 26 December 2018; from SBS and Hankook Ilbo, counted as one account, and the news site Insight). `company` is empty. The headlines of two sources are not shown because they name a company or a person the case does not name. Published cases: 363 to 364.
+- TMR-1085 stage corrected: `escalation_stage` `investigation` to `regulator`, on press evidence. The labour office's order to stop all work at the factory is an act of the authority, coded as in TMR-1080; the timeline entry of 27 December 2018 now has the type `regulator`. No new entry.
 
 Data, 2027-01-01
 
