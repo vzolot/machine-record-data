@@ -5,8 +5,8 @@
  "source": "https://themachinerecord.com",
  "api": "https://themachinerecord.com/api/public/cases",
  "codebook": "https://github.com/vzolot/machine-record-data/blob/main/CODEBOOK.md",
- "exported_at": "2027-01-01T16:16:05+00:00",
- "total": 359,
+ "exported_at": "2027-01-02T14:58:52+00:00",
+ "total": 364,
  "cases": [
   {
    "ref": "TMR-0001",
@@ -40,7 +40,7 @@
   {
    "ref": "TMR-0002",
    "url": "https://themachinerecord.com/case/three-warehouse-robots-collided-on-top-of-an-automated-grid-system-at-ocado-s-er-0002",
-   "title": "Three warehouse robots collided on top of an automated grid system at Ocado's Erith facility, causing a fire that damaged part of the grid and forced thousands of order cancellations",
+   "title": "A fire at Ocado's Erith warehouse in London damaged part of its automated grid and led to cancelled orders; Ocado said it appeared to have been caused by three robots colliding",
    "date_of_incident": "2021-07-16",
    "company": "Ocado",
    "category": "warehouse_amr",
@@ -53,7 +53,7 @@
    "environment": "warehouse",
    "robot_model": null,
    "company_slug": "ocado",
-   "summary": "Three warehouse robots collided on top of an automated grid system at Ocado's Erith facility, causing a fire that damaged part of the grid and forced thousands of order cancellations.",
+   "summary": "On 16 July 2021 a fire broke out at Ocado's customer fulfilment centre in Erith, south-east London, where robots move groceries on top of an automated grid. In a statement quoted by The Register, Ocado said the fire appeared to have been caused by the collision of three robots on the grid, that the building was evacuated, the sprinkler system was activated and the London Fire Brigade attended, that no one was injured, and that damage was limited to less than 1% of the grid. AI Business reported that around 100 firefighters were sent and that thousands of orders in London and south-east England were cancelled; The Register wrote that it understood thousands of orders were affected. Ocado said it expected the facility to begin operating again within the coming week. The sources read give no investigation finding on the cause.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -64,7 +64,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-02 08:37:00.583939+00"
   },
   {
    "ref": "TMR-0004",
@@ -417,20 +417,20 @@
   {
    "ref": "TMR-0019",
    "url": "https://themachinerecord.com/case/a-knightscope-k5-security-robot-ran-over-a-16-month-old-toddler-at-a-shopping-ce-0019",
-   "title": "A Knightscope K5 security robot ran over a 16-month-old toddler at a shopping centre in Silicon Valley, leaving him with swelling to his right foot",
-   "date_of_incident": "2016-07-14",
+   "title": "A Knightscope K5 security robot knocked down a 16-month-old boy and ran over his foot at Stanford Shopping Center in Palo Alto, his parents said, leaving him with a swollen right foot",
+   "date_of_incident": "2016-07-07",
    "company": "Knightscope",
    "category": "service",
    "incident_type": "collision",
    "severity": "minor_injury",
-   "location": "Silicon Valley, California, USA",
+   "location": "Stanford Shopping Center, Palo Alto, California, USA",
    "escalation_stage": "report",
-   "sources": 1,
+   "sources": 2,
    "date_precision": "day",
    "environment": "retail",
    "robot_model": "K5",
    "company_slug": "knightscope",
-   "summary": "A Knightscope K5 security robot ran over a 16-month-old toddler at a shopping centre in Silicon Valley, leaving him with swelling to his right foot.",
+   "summary": "On 7 July 2016 a Knightscope K5 security robot at Stanford Shopping Center in Palo Alto, California, knocked down a 16-month-old boy and ran over his right foot, his parents told the television station ABC7 (KGO-TV), which reported it on 12 July. By the mother's account the robot hit the boy's head, he fell face down on the floor, and the robot did not stop and kept moving forward. The parents said the foot swelled but no bones were broken, and that the boy also had a scrape on his leg. ABC7 gave the day as \"last Thursday\", which the register reads as 7 July 2016. The station reported that the shopping center and Knightscope had not yet responded to its messages. The parents also said a security guard had told them that another child was hurt by the same robot days earlier; the register holds no source that confirms this.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -441,7 +441,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 18:42:25.790213+00"
   },
   {
    "ref": "TMR-0020",
@@ -470,7 +470,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0022",
@@ -499,7 +499,7 @@
    "software_cause_source_url": null,
    "events": 7,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0023",
@@ -528,7 +528,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-26 06:19:49.983399+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0024",
@@ -557,7 +557,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0033",
@@ -678,20 +678,20 @@
   {
    "ref": "TMR-0040",
    "url": "https://themachinerecord.com/case/humanoid-robots-competed-in-china-s-inaugural-roboleague-football-tournament-in--0040",
-   "title": "Humanoid robots competed in China's inaugural RoBoLeague football tournament in Beijing, with some falling and requiring 'rescue' during play",
-   "date_of_incident": "2025-07-03",
-   "company": null,
+   "title": "Several humanoid robots were carried off on stretchers during a robot football tournament in Beijing",
+   "date_of_incident": "2025-06-28",
+   "company": "Booster Robotics",
    "category": "humanoid",
    "incident_type": "malfunction",
    "severity": "no_harm",
    "location": "Beijing, China",
    "escalation_stage": "report",
-   "sources": 1,
+   "sources": 4,
    "date_precision": "day",
    "environment": "other",
-   "robot_model": null,
-   "company_slug": null,
-   "summary": "Humanoid robots competed in China's inaugural RoBoLeague football tournament in Beijing, with some falling and requiring 'rescue' during play.",
+   "robot_model": "T1",
+   "company_slug": "booster-robotics",
+   "summary": "Four teams of humanoid robots played autonomous three-a-side football matches in Beijing on the evening of 28 June 2025. The robots were designed to stand up on their own after a fall, but several had to be carried off the field on stretchers by staff, the Associated Press reported. The Chinese newspaper Dongfang Xinbao, in a report carried by AFPBB News, also wrote that staff carried fallen robots off on stretchers. Booster Robotics supplied the robots, the Associated Press reported. Neither report says how many robots were carried off or why they could not get up, and neither mentions harm to a person. Booster Robotics says on its website that it co-hosted the finals with Shangyicheng Group and that all teams competed on the Booster T1 platform; the page does not mention robots being carried off.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -702,7 +702,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-02 06:47:42.742673+00"
   },
   {
    "ref": "TMR-0041",
@@ -760,7 +760,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0043",
@@ -876,7 +876,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E084000",
    "events": 7,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-27 10:45:39.695546+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0050",
@@ -1079,7 +1079,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24E013",
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0061",
@@ -1688,7 +1688,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E019000",
    "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0091",
@@ -1891,7 +1891,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-11 13:01:36.726923+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0101",
@@ -1920,7 +1920,7 @@
    "software_cause_source_url": "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0170-2024\"",
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0102",
@@ -2020,12 +2020,12 @@
    "severity": "no_harm",
    "location": "Pittsburgh, Pennsylvania, USA",
    "escalation_stage": "report",
-   "sources": 1,
+   "sources": 2,
    "date_precision": "day",
    "environment": "street",
    "robot_model": null,
    "company_slug": "starship-technologies",
-   "summary": "On 21 October 2019 a doctoral student at the University of Pittsburgh who uses a wheelchair wrote on Twitter that a Starship Technologies food delivery robot waiting in a curb ramp on Forbes Avenue had \"trapped\" her as she tried to reach the sidewalk, The Pitt News reported. Pitt and Starship paused testing of the robots, and Starship first apologised and said the robots were not intended to wait in the curb ramp. After reviewing the robot's video, the company sent a changed statement without the apology, saying the footage showed her travelling past the robot without stopping. The student told the paper that when she saw the robot she moved to the side and reached the sidewalk partly by the sloped part of the curb, and that her point was that the robot should not have been where it was. Starship said it had updated the robots' mapping to leave more room at the intersection of Forbes Avenue and Bigelow Boulevard. The Pitt News is the only source for this incident.",
+   "summary": "On 21 October 2019 a doctoral student at the University of Pittsburgh who uses a wheelchair wrote on Twitter that a Starship Technologies food delivery robot waiting in a curb ramp on Forbes Avenue had \"trapped\" her as she tried to reach the sidewalk, The Pitt News reported. Pitt and Starship paused testing of the robots, and Starship first apologised and said the robots were not intended to wait in the curb ramp. After reviewing the robot's video, the company sent a changed statement without the apology, saying the footage showed her travelling past the robot without stopping. The student told the paper that when she saw the robot she moved to the side and reached the sidewalk partly by the sloped part of the curb, and that her point was that the robot should not have been where it was. Starship said it had updated the robots' mapping to leave more room at the intersection of Forbes Avenue and Bigelow Boulevard. The city of Pittsburgh said it had contacted Starship with concerns about access to ramps, the public radio station WESA reported.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -2034,9 +2034,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2027-01-01 10:12:40.219212+00"
+   "updated_at": "2027-01-01 23:40:05.759545+00"
   },
   {
    "ref": "TMR-0113",
@@ -2055,35 +2055,6 @@
    "robot_model": null,
    "company_slug": "starship-technologies",
    "summary": "A Starship Technologies delivery robot veered into a canal near New Bradwell in Milton Keynes and had to be retrieved by the company.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
-  },
-  {
-   "ref": "TMR-0114",
-   "url": "https://themachinerecord.com/case/two-starship-delivery-robots-faced-a-stalemate-on-a-cambridge-street-corner-unab-0114",
-   "title": "Two Starship delivery robots faced a stalemate on a Cambridge street corner, unable to pass each other",
-   "date_of_incident": "2024-01-17",
-   "company": "Starship Technologies",
-   "category": "delivery",
-   "incident_type": "other",
-   "severity": "no_harm",
-   "location": "Cambridge, UK",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "street",
-   "robot_model": null,
-   "company_slug": "starship-technologies",
-   "summary": "Two Starship delivery robots faced a stalemate on a Cambridge street corner, unable to pass each other.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -2123,7 +2094,7 @@
    "software_cause_source_url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22E016-6814.PDF",
    "events": 5,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0116",
@@ -2297,7 +2268,7 @@
    "software_cause_source_url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E029-4731.PDF",
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-27 08:20:09.848423+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0126",
@@ -2331,20 +2302,20 @@
   {
    "ref": "TMR-0129",
    "url": "https://themachinerecord.com/case/nasa-s-robonaut-2-humanoid-robot-developed-with-general-motors-and-installed-on--0129",
-   "title": "NASA's Robonaut 2 humanoid robot, developed with General Motors and installed on the International Space Station, suffered progressive hardware failures beginning in 2015 traced to a missing ground cable and was being returned to Earth for repairs as of February 2018",
-   "date_of_incident": "2015-01-01",
+   "title": "NASA's Robonaut 2 humanoid on the International Space Station had years of power and computer faults and NASA said in February 2018 it was bringing the robot back to Earth",
+   "date_of_incident": "2014-12-17",
    "company": "NASA",
    "category": "humanoid",
    "incident_type": "malfunction",
    "severity": "no_harm",
    "location": "International Space Station",
    "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "year",
+   "sources": 5,
+   "date_precision": "day",
    "environment": "other",
    "robot_model": "Robonaut 2",
    "company_slug": "nasa",
-   "summary": "NASA's Robonaut 2 humanoid robot, developed with General Motors and installed on the International Space Station, suffered progressive hardware failures beginning in 2015 traced to a missing ground cable and was being returned to Earth for repairs as of February 2018.",
+   "summary": "After astronauts fitted legs to NASA's Robonaut 2 humanoid on the International Space Station in 2014, the legs did not move when motor power was first applied on 17 December 2014, IEEE Spectrum reported. In 2015 the robot had repeated processor lockups, and NASA's station report of 9 September 2015 said preliminary results pointed to its power supply. NASA's report of 9 August 2017 said a grounding jumper had not resolved an intermittent fault in the power supply. The project manager told IEEE Spectrum in February 2018 that the robot had been missing the ground path from its computer chassis, and NASA said that week it was bringing the robot back to Earth to be fixed. NASA owns and operates the robot; the station reports are its own records. No source mentions harm to a person.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -2355,36 +2326,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-27 06:19:18.846328+00"
-  },
-  {
-   "ref": "TMR-0130",
-   "url": "https://themachinerecord.com/case/a-unitree-g1-humanoid-robot-deviated-from-its-planned-martial-arts-demonstration-0130",
-   "title": "A Unitree G1 humanoid robot deviated from its planned martial arts demonstration at a UFC event in Shanghai and moved toward UFC boss Dana White, who dodged away unharmed",
-   "date_of_incident": "2025-08-23",
-   "company": "Unitree Robotics",
-   "category": "humanoid",
-   "incident_type": "malfunction",
-   "severity": "no_harm",
-   "location": "Shanghai, China",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "other",
-   "robot_model": "G1",
-   "company_slug": "unitree-robotics",
-   "summary": "A Unitree G1 humanoid robot deviated from its planned martial arts demonstration at a UFC event in Shanghai and moved toward UFC boss Dana White, who dodged away unharmed.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 23:44:42.303422+00"
   },
   {
    "ref": "TMR-0131",
@@ -2471,7 +2413,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-17 06:11:16.12115+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0138",
@@ -2500,7 +2442,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0139",
@@ -2529,7 +2471,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-11 16:39:46.565029+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0142",
@@ -2706,35 +2648,6 @@
    "updated_at": "2026-12-12 16:08:16.683438+00"
   },
   {
-   "ref": "TMR-0153",
-   "url": "https://themachinerecord.com/case/reporter-trapped-inside-a-self-driving-robotaxi-during-an-anti-robot-protest-att-0153",
-   "title": "Reporter trapped inside a self-driving robotaxi during an anti-robot protest attack on the vehicle",
-   "date_of_incident": "2026-03-17",
-   "company": "Waymo",
-   "category": "autonomous_vehicle",
-   "incident_type": "other",
-   "severity": "no_harm",
-   "location": null,
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "street",
-   "robot_model": null,
-   "company_slug": "waymo",
-   "summary": "Reporter trapped inside a self-driving robotaxi during an anti-robot protest attack on the vehicle.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
-  },
-  {
    "ref": "TMR-0155",
    "url": "https://themachinerecord.com/case/a-worker-at-ventra-ionia-main-was-trapped-by-robotic-machinery-and-pronounced-de-0155",
    "title": "A worker at Ventra Ionia Main was trapped by robotic machinery and pronounced dead at the scene in Ionia, Michigan",
@@ -2761,7 +2674,7 @@
    "software_cause_source_url": null,
    "events": 6,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-26 06:20:48.619251+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0156",
@@ -3022,7 +2935,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0168",
@@ -3051,7 +2964,7 @@
    "software_cause_source_url": null,
    "events": 3,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0169",
@@ -3080,7 +2993,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-08 06:12:35.746244+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0170",
@@ -3199,64 +3112,6 @@
    "updated_at": "2026-12-12 16:08:16.683438+00"
   },
   {
-   "ref": "TMR-0177",
-   "url": "https://themachinerecord.com/case/saudi-humanoid-robot-muhammad-allegedly-touched-a-female-reporter-inappropriatel-0177",
-   "title": "Saudi humanoid robot 'Muhammad' allegedly touched a female reporter inappropriately on her back during its public launch at the DeepFast event in Riyadh",
-   "date_of_incident": "2024-03-04",
-   "company": null,
-   "category": "humanoid",
-   "incident_type": "other",
-   "severity": "no_harm",
-   "location": "Riyadh, Saudi Arabia",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "other",
-   "robot_model": null,
-   "company_slug": null,
-   "summary": "Saudi humanoid robot 'Muhammad' allegedly touched a female reporter inappropriately on her back during its public launch at the DeepFast event in Riyadh.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
-  },
-  {
-   "ref": "TMR-0179",
-   "url": "https://themachinerecord.com/case/boston-dynamics-atlas-humanoid-robot-performed-a-backflip-during-a-ces-2026-demo-0179",
-   "title": "Boston Dynamics' Atlas humanoid robot performed a backflip during a CES 2026 demonstration in Las Vegas, landing successfully but losing its hand in the process",
-   "date_of_incident": "2026-01-07",
-   "company": "Boston Dynamics",
-   "category": "humanoid",
-   "incident_type": "malfunction",
-   "severity": "property_damage",
-   "location": "Las Vegas, Nevada, USA",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "day",
-   "environment": "other",
-   "robot_model": null,
-   "company_slug": "boston-dynamics",
-   "summary": "Boston Dynamics' Atlas humanoid robot performed a backflip during a CES 2026 demonstration in Las Vegas, landing successfully but losing its hand in the process.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
-  },
-  {
    "ref": "TMR-0180",
    "url": "https://themachinerecord.com/case/an-unmanned-cruise-autonomous-vehicle-struck-a-woman-s-off-leash-labrador-in-a-c-0180",
    "title": "An unmanned Cruise autonomous vehicle struck a woman's off-leash Labrador in a crosswalk at Clay and Baker streets in San Francisco; the dog was reported uninjured",
@@ -3325,12 +3180,12 @@
    "severity": "no_harm",
    "location": "Kyoto, Japan",
    "escalation_stage": "report",
-   "sources": 1,
+   "sources": 4,
    "date_precision": "day",
    "environment": "other",
    "robot_model": "SEIMEI",
    "company_slug": "kyoto-humanoid-association-kyoha",
-   "summary": "During its public unveiling in Kyoto, the humanoid robot prototype SEIMEI suffered a leg component malfunction just before the presentation, preventing any walking demonstration.",
+   "summary": "SEIMEI, a humanoid robot prototype built by the Kyoto Humanoid Association (KyoHA), was shown to the press in Kyoto on 28 April 2026 without its planned walking demonstration. An ankle link part had broken while the robot was being prepared, the organizers said, according to the trade publication MONOist. Kyodo News also reported that a fault just before the event kept it from walking, and that a public showing was planned for the end of May after repair. Asahi Shimbun reported that a leg part broke during a test just before the showing, so neither walking nor arm movement was demonstrated.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -3339,9 +3194,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-02 00:45:32.688147+00"
   },
   {
    "ref": "TMR-0194",
@@ -3399,7 +3254,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0204",
@@ -3457,7 +3312,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-20 06:22:28.962186+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0208",
@@ -3544,7 +3399,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24E067000",
    "events": 4,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0214",
@@ -3663,35 +3518,6 @@
    "updated_at": "2026-12-12 16:08:16.683438+00"
   },
   {
-   "ref": "TMR-0221",
-   "url": "https://themachinerecord.com/case/a-unitree-humanoid-robot-malfunctioned-during-a-festive-performance-in-a-beijing-0221",
-   "title": "A Unitree humanoid robot malfunctioned during a festive performance in a Beijing park, aggressively flailing its limbs near human dancers until organizers powered it down",
-   "date_of_incident": "2026-05-01",
-   "company": "Unitree Robotics",
-   "category": "humanoid",
-   "incident_type": "malfunction",
-   "severity": "no_harm",
-   "location": "Beijing, China",
-   "escalation_stage": "report",
-   "sources": 1,
-   "date_precision": "month",
-   "environment": "other",
-   "robot_model": null,
-   "company_slug": "unitree-robotics",
-   "summary": "A Unitree humanoid robot that was meant to dance alongside people during festive performances in a park in central Beijing began flailing its limbs and behaving erratically because of a malfunction, and the organizers powered it down, the Ukrainian news agency UNN reported on 3 May 2026. The report does not say that the robot touched anyone or that anyone was hurt, does not name the park or the day, and does not say where its account comes from. UNN is the only source for this incident.",
-   "origin": "news",
-   "stage_evidence": "press",
-   "disputed": false,
-   "units_affected": null,
-   "incident_reports": null,
-   "software_cause": null,
-   "software_cause_by": null,
-   "software_cause_source_url": null,
-   "events": 1,
-   "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2027-01-01 10:12:40.219212+00"
-  },
-  {
    "ref": "TMR-0228",
    "url": "https://themachinerecord.com/case/uber-eats-delivery-robots-were-vandalised-in-a-sheffield-suburb-0228",
    "title": "Starship delivery robots working for Uber Eats were vandalised in a Sheffield suburb",
@@ -3723,20 +3549,20 @@
   {
    "ref": "TMR-0230",
    "url": "https://themachinerecord.com/case/a-robot-arm-killed-a-co-worker-at-a-car-factory-in-india-0230",
-   "title": "A robot arm killed a co-worker at a car factory in India",
-   "date_of_incident": "2015-08-14",
+   "title": "A production robot killed a worker at an automotive factory in Manesar, India, on 12 August 2015",
+   "date_of_incident": "2015-08-12",
    "company": null,
    "category": "robot_arm",
    "incident_type": "fatality",
    "severity": "fatality",
-   "location": "India",
+   "location": "Manesar, Haryana, India",
    "escalation_stage": "follow_up",
-   "sources": 2,
+   "sources": 3,
    "date_precision": "day",
    "environment": "factory",
    "robot_model": null,
    "company_slug": null,
-   "summary": "A robot arm killed a co-worker at a car factory in India.",
+   "summary": "A worker was killed by a production robot on 12 August 2015 at an automotive factory in Manesar, near Gurgaon in the Indian state of Haryana. The Tribune reported the next day, citing unnamed sources, that the robot was programmed to weld metal sheets lifted by the worker, that a sheet slipped and he went behind the robot to adjust it, and that welding rods pierced his abdomen. Co-workers took him to hospital, where he was declared dead, and hundreds of workers stopped work in protest, the paper wrote. A union leader told it the accident was due to negligence by the management. On 14 August 2015 the news agency IANS, as carried by India Today, reported that the forensic expert who conducted the post-mortem examination said the chest and stomach had been crushed by the arm of the robot and that death was due to internal crush injuries and blood loss. IANS noted that earlier reports had said the worker died of an electric shock on contact with the robot. The two reports give different ages for the worker. The register knows of no finding by a court or a regulator.",
    "origin": "news",
    "stage_evidence": "press",
    "disputed": false,
@@ -3745,9 +3571,9 @@
    "software_cause": null,
    "software_cause_by": null,
    "software_cause_source_url": null,
-   "events": 1,
+   "events": 2,
    "published_at": "2026-08-02 21:58:43.286187+00",
-   "updated_at": "2026-12-12 16:08:16.683438+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0234",
@@ -5168,7 +4994,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:08.534853+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0743",
@@ -5197,7 +5023,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:11.140193+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0745",
@@ -5226,7 +5052,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:12.135848+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0746",
@@ -5255,7 +5081,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:12.628177+00",
-   "updated_at": "2026-11-16 10:58:30.639405+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0747",
@@ -5284,7 +5110,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:13.124542+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0748",
@@ -5313,7 +5139,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:13.952898+00",
-   "updated_at": "2026-11-16 10:58:31.016467+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0749",
@@ -5342,7 +5168,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:14.447511+00",
-   "updated_at": "2026-12-19 06:55:45.037915+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0750",
@@ -5371,7 +5197,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:14.934369+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0751",
@@ -5400,7 +5226,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:15.439689+00",
-   "updated_at": "2026-11-16 10:58:31.378427+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0752",
@@ -5429,7 +5255,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:15.935697+00",
-   "updated_at": "2026-10-24 19:04:32.112333+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0753",
@@ -5458,7 +5284,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-08-10 08:27:16.435785+00",
-   "updated_at": "2026-11-16 10:58:31.745168+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0755",
@@ -5690,7 +5516,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E044000",
    "events": 3,
    "published_at": "2026-09-15 07:37:23.372723+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0770",
@@ -6270,7 +6096,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:10:52.202013+00",
-   "updated_at": "2026-11-13 06:10:52.202013+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0909",
@@ -6299,7 +6125,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:10:58.425665+00",
-   "updated_at": "2026-11-13 06:10:58.425665+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0910",
@@ -6328,7 +6154,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:00.620425+00",
-   "updated_at": "2026-11-13 06:11:00.620425+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0911",
@@ -6357,7 +6183,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:02.965718+00",
-   "updated_at": "2026-11-13 06:11:02.965718+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0912",
@@ -6386,7 +6212,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:05.162203+00",
-   "updated_at": "2026-11-16 10:58:32.11017+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0913",
@@ -6415,7 +6241,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:07.501231+00",
-   "updated_at": "2026-11-13 06:11:07.501231+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0914",
@@ -6444,7 +6270,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:10.867347+00",
-   "updated_at": "2026-12-19 06:55:45.037915+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0915",
@@ -6473,7 +6299,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-13 06:11:13.073239+00",
-   "updated_at": "2026-11-16 11:44:31.897656+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0916",
@@ -6560,7 +6386,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:12:51.015642+00",
-   "updated_at": "2026-11-15 06:12:51.015642+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0920",
@@ -6589,7 +6415,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:12:56.918569+00",
-   "updated_at": "2026-11-15 06:12:56.918569+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0921",
@@ -6618,7 +6444,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:12:59.118107+00",
-   "updated_at": "2026-11-15 06:12:59.118107+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0922",
@@ -6647,7 +6473,7 @@
    "software_cause_source_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=116785.015",
    "events": 1,
    "published_at": "2026-11-15 06:13:01.464339+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0923",
@@ -6676,7 +6502,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:13:03.663208+00",
-   "updated_at": "2026-11-16 10:58:32.479798+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0924",
@@ -6705,7 +6531,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:13:06.01164+00",
-   "updated_at": "2026-11-15 06:13:06.01164+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0925",
@@ -6734,7 +6560,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:13:09.377345+00",
-   "updated_at": "2026-11-15 06:13:09.377345+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0926",
@@ -6763,7 +6589,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-15 06:13:11.575554+00",
-   "updated_at": "2026-11-15 06:13:11.575554+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0927",
@@ -6850,7 +6676,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:12:44.406322+00",
-   "updated_at": "2026-11-16 06:12:44.406322+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0931",
@@ -6879,7 +6705,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:12:50.863072+00",
-   "updated_at": "2026-11-16 10:58:33.127184+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0932",
@@ -6908,7 +6734,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:12:53.080202+00",
-   "updated_at": "2026-11-16 06:12:53.080202+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0933",
@@ -6937,7 +6763,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:12:55.296281+00",
-   "updated_at": "2026-11-16 06:12:55.296281+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0934",
@@ -6966,7 +6792,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:12:57.510931+00",
-   "updated_at": "2026-11-16 06:12:57.510931+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0935",
@@ -6995,7 +6821,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:13:00.043816+00",
-   "updated_at": "2026-11-16 06:13:00.043816+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0936",
@@ -7024,7 +6850,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:13:03.53613+00",
-   "updated_at": "2026-11-16 06:13:03.53613+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0937",
@@ -7053,7 +6879,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-16 06:13:05.760024+00",
-   "updated_at": "2026-11-16 10:58:33.491579+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0938",
@@ -7198,7 +7024,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-17 06:14:24.925293+00",
-   "updated_at": "2026-11-17 06:14:24.925293+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0943",
@@ -7227,7 +7053,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-17 06:14:30.064111+00",
-   "updated_at": "2026-11-17 06:14:30.064111+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0944",
@@ -7256,7 +7082,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-17 06:14:33.080646+00",
-   "updated_at": "2026-11-17 06:14:33.080646+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0945",
@@ -7285,7 +7111,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-11-17 06:14:41.348535+00",
-   "updated_at": "2026-11-17 06:14:41.348535+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0947",
@@ -7343,7 +7169,7 @@
    "software_cause_source_url": null,
    "events": 3,
    "published_at": "2026-11-18 06:27:47.586461+00",
-   "updated_at": "2026-12-27 08:20:09.848423+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0949",
@@ -7401,7 +7227,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E086000",
    "events": 7,
    "published_at": "2026-11-22 06:23:56.461034+00",
-   "updated_at": "2026-12-27 06:50:37.683974+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0955",
@@ -7923,7 +7749,7 @@
    "software_cause_source_url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E059000",
    "events": 3,
    "published_at": "2026-12-03 07:45:44.882525+00",
-   "updated_at": "2026-12-24 22:49:55.499805+00"
+   "updated_at": "2027-01-01 22:34:39.797373+00"
   },
   {
    "ref": "TMR-0979",
@@ -8300,7 +8126,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2026-12-26 06:19:49.983399+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0994",
@@ -8329,7 +8155,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2027-01-01 13:24:39.009621+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0995",
@@ -8358,7 +8184,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2026-12-23 13:39:16.275656+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-0996",
@@ -8387,7 +8213,7 @@
    "software_cause_source_url": null,
    "events": 2,
    "published_at": "2026-12-09 07:48:01.525258+00",
-   "updated_at": "2026-12-23 13:39:16.275656+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-0999",
@@ -8880,7 +8706,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 06:11:16.12115+00",
-   "updated_at": "2026-12-17 06:11:16.12115+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1017",
@@ -8909,7 +8735,7 @@
    "software_cause_source_url": null,
    "events": 5,
    "published_at": "2026-12-17 09:46:29.960647+00",
-   "updated_at": "2026-12-17 10:40:11.962344+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1018",
@@ -8938,7 +8764,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-12-17 10:40:11.962344+00",
-   "updated_at": "2026-12-25 00:00:21.62528+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1019",
@@ -8967,7 +8793,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1020",
@@ -8996,7 +8822,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1021",
@@ -9025,7 +8851,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1022",
@@ -9054,7 +8880,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1023",
@@ -9083,7 +8909,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1024",
@@ -9112,7 +8938,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-17 22:14:33.716972+00",
-   "updated_at": "2026-12-17 22:14:33.716972+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1025",
@@ -9141,7 +8967,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-18 08:53:54.87576+00",
-   "updated_at": "2026-12-26 07:05:36.509716+00"
+   "updated_at": "2027-01-01 18:03:52.627505+00"
   },
   {
    "ref": "TMR-1026",
@@ -9170,7 +8996,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-18 08:54:38.158918+00",
-   "updated_at": "2026-12-25 00:00:21.62528+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1028",
@@ -9286,7 +9112,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1033",
@@ -9315,7 +9141,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1034",
@@ -9344,7 +9170,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1035",
@@ -9373,7 +9199,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1036",
@@ -9402,7 +9228,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-1037",
@@ -9431,7 +9257,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1038",
@@ -9460,7 +9286,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-19 00:36:55.489109+00",
-   "updated_at": "2026-12-19 00:36:55.489109+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1039",
@@ -9518,7 +9344,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-20 08:44:03.377958+00",
-   "updated_at": "2026-12-20 08:44:03.377958+00"
+   "updated_at": "2027-01-01 18:03:52.627505+00"
   },
   {
    "ref": "TMR-1041",
@@ -9605,7 +9431,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-22 08:18:11.199754+00",
-   "updated_at": "2026-12-22 08:18:11.199754+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1044",
@@ -9634,7 +9460,7 @@
    "software_cause_source_url": null,
    "events": 3,
    "published_at": "2026-12-22 08:18:11.199754+00",
-   "updated_at": "2026-12-24 22:49:26.398273+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1045",
@@ -9866,7 +9692,7 @@
    "software_cause_source_url": null,
    "events": 1,
    "published_at": "2026-12-25 16:39:29.67696+00",
-   "updated_at": "2026-12-25 16:39:29.67696+00"
+   "updated_at": "2027-01-01 21:53:44.977178+00"
   },
   {
    "ref": "TMR-1055",
@@ -9895,7 +9721,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-12-26 06:22:16.327851+00",
-   "updated_at": "2026-12-26 06:22:16.327851+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1056",
@@ -9924,7 +9750,7 @@
    "software_cause_source_url": null,
    "events": 4,
    "published_at": "2026-12-26 06:22:16.327851+00",
-   "updated_at": "2026-12-26 06:49:48.393472+00"
+   "updated_at": "2027-01-01 17:53:12.072988+00"
   },
   {
    "ref": "TMR-1058",
@@ -10418,6 +10244,325 @@
    "events": 1,
    "published_at": "2027-01-01 07:10:41.670085+00",
    "updated_at": "2027-01-01 07:16:20.463013+00"
+  },
+  {
+   "ref": "TMR-1075",
+   "url": "https://themachinerecord.com/case/a-truck-tractor-backing-into-an-alley-struck-a-stopped-navya-arma-autonomous-shu-1075",
+   "title": "A truck-tractor backing into an alley struck a stopped Navya Arma autonomous shuttle in downtown Las Vegas on its first day carrying passengers",
+   "date_of_incident": "2017-11-08",
+   "company": "Navya",
+   "category": "autonomous_vehicle",
+   "incident_type": "investigation",
+   "severity": "property_damage",
+   "location": "South 6th Street, Las Vegas, Nevada, USA",
+   "escalation_stage": "investigation",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": "Navya Arma",
+   "company_slug": "navya",
+   "summary": "About 12:07 p.m. on 8 November 2017 a truck-tractor with a refrigerated trailer, backing into an alley off South 6th Street in downtown Las Vegas, Nevada, struck a Navya Arma autonomous shuttle carrying seven passengers and an attendant. The shuttle, made by Navya and operated by Keolis North America, was a test vehicle on the first day of passenger service of a pilot program. According to the Highway Accident Brief of the U.S. National Transportation Safety Board (NTSB), the shuttle detected the truck, slowed and was almost at a stop when the attendant pressed an emergency stop button; eleven seconds after it stopped, the right front tire of the slow-moving truck struck it. Nobody was hurt. The shuttle had minor damage to the lower left front of its body, the truck a minor abrasion to a tire, and both stayed in service. Las Vegas police cited the truck driver for improper backing. The NTSB determined that the probable cause was the truck driver's action of backing into an alley and his expectation that the shuttle would stop at a sufficient distance from his vehicle to let him complete the maneuver. It named as a contributing factor that the attendant was not in a position to take manual control of the vehicle in an emergency: the attendant did not have easy access to the manual controller, which limited his ability to sound the horn, for example. After the crash Keolis made the controllers more accessible, the brief says. The NTSB does not assign fault or blame.",
+   "origin": "ntsb",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-01 18:49:00.715774+00",
+   "updated_at": "2027-01-01 18:49:00.715774+00"
+  },
+  {
+   "ref": "TMR-1076",
+   "url": "https://themachinerecord.com/case/an-uber-test-vehicle-controlled-by-its-developmental-automated-driving-system-st-1076",
+   "title": "An Uber test vehicle controlled by its developmental automated driving system struck and killed a pedestrian in Tempe, Arizona",
+   "date_of_incident": "2018-03-18",
+   "company": "Uber",
+   "category": "autonomous_vehicle",
+   "incident_type": "investigation",
+   "severity": "fatality",
+   "location": "N. Mill Avenue, Tempe, Arizona, USA",
+   "escalation_stage": "criminal_charge",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": null,
+   "company_slug": "uber",
+   "summary": "At 9:58 p.m. on 18 March 2018 an automated test vehicle of the Advanced Technologies Group of Uber Technologies, a modified 2017 Volvo XC90, struck and killed a pedestrian who was walking a bicycle across the northbound lanes of N. Mill Avenue in Tempe, Arizona, where there was no crosswalk. The vehicle was under the control of Uber's developmental automated driving system, with an operator in the driver's seat. According to the U.S. National Transportation Safety Board (NTSB), the system detected the pedestrian 5.6 seconds before impact but never accurately classified her as a pedestrian or predicted her path, and its design precluded emergency braking for collision mitigation, relying on the operator to intervene. The operator was looking away from the road toward her cell phone for an extended period and looked up about one second before impact. In its report adopted on 19 November 2019 the NTSB determined that the probable cause was the failure of the vehicle operator to monitor the driving environment and the operation of the automated driving system because she was visually distracted throughout the trip by her personal cell phone. As contributing it named the Uber Advanced Technologies Group's inadequate safety risk assessment procedures, ineffective oversight of vehicle operators and lack of adequate mechanisms for addressing operators' automation complacency, all a consequence of its inadequate safety culture. As further contributing factors it named the pedestrian's crossing of N. Mill Avenue outside a crosswalk and the Arizona Department of Transportation's insufficient oversight of automated vehicle testing. The full probable cause statement is in the NTSB report linked below. The NTSB made six safety recommendations, to the National Highway Traffic Safety Administration, the state of Arizona, the American Association of Motor Vehicle Administrators and Uber's Advanced Technologies Group. The NTSB does not assign fault or blame. The operator had been charged with negligent homicide. In July 2023 she pleaded guilty to endangerment and a judge sentenced her to three years of probation, the public radio station KJZZ reported on 28 July 2023.",
+   "origin": "ntsb",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 2,
+   "published_at": "2027-01-01 18:49:00.715774+00",
+   "updated_at": "2027-01-01 20:07:54.691993+00"
+  },
+  {
+   "ref": "TMR-1077",
+   "url": "https://themachinerecord.com/case/a-robotic-hoist-crushed-a-worker-clearing-a-malfunction-at-timberwood-panels-in--1077",
+   "title": "A robotic hoist crushed a worker clearing a malfunction at Timberwood Panels in Campbellfield, Victoria, and a court fined the company and its director",
+   "date_of_incident": "2019-06-01",
+   "company": "Timberwood Panels",
+   "category": "industrial",
+   "incident_type": "injury",
+   "severity": "serious_injury",
+   "location": "Campbellfield, Victoria, Australia",
+   "escalation_stage": "fine",
+   "sources": 1,
+   "date_precision": "month",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": "timberwood-panels",
+   "summary": "In June 2019 a worker at Timberwood Panels Pty Ltd, a manufacturer in Campbellfield, Victoria, Australia, was crushed by a robotic hoist used to lift and stack timber panels while attempting to clear a malfunction, a court heard. The worker suffered serious back and leg injuries and was still on restricted duties in April 2021, according to WorkSafe Victoria. The regulator said its inspectors found that interlocks on gates around the hoist had been bypassed, so that access points could be opened without shutting machines off, and that guarding had been removed. The court heard that the system of work was unsafe, that training about risk identification was inadequate and that safety procedures were ignored. On 29 March 2021 the company and its director pleaded guilty in the Broadmeadows Magistrates' Court to two charges each, of failing to provide or maintain safe systems of work and failing to provide information and instruction. They were convicted and fined 35,000 and 25,000 Australian dollars respectively and ordered to pay costs of 3,640 dollars. The case rests on WorkSafe Victoria's media release of 1 April 2021; the release gives the month of the injury, not the day, and does not name the make of the hoist.",
+   "origin": "worksafe_vic",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 2,
+   "published_at": "2027-01-01 18:49:00.715774+00",
+   "updated_at": "2027-01-01 18:49:00.715774+00"
+  },
+  {
+   "ref": "TMR-1078",
+   "url": "https://themachinerecord.com/case/a-worker-was-fatally-crushed-by-an-automated-stock-collection-robot-at-a-distrib-1078",
+   "title": "A worker was fatally crushed by an automated stock collection robot at a distribution centre in Ravenhall, Victoria",
+   "date_of_incident": "2024-09-09",
+   "company": null,
+   "category": "warehouse_amr",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Ravenhall, Victoria, Australia",
+   "escalation_stage": "regulator",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": "warehouse",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "On 9 September 2024 a 27-year-old worker died at a distribution centre in Ravenhall, in the west of Melbourne, Australia. WorkSafe Victoria said the next day that it was investigating and that it understood he was responding to a jammed item on an automated stock collection robot when he was crushed between moving parts of the machine at about 3 p.m. 7NEWS, in a report carried by The Nightly, said the site was a Myer distribution facility and that he died at the scene; Myer told it the company would work with emergency services and WorkSafe. On 3 September 2026 WorkSafe announced charges under the Occupational Health and Safety Act against Myer Pty Ltd (four charges) and against GeekPlus Australia Pty Ltd, which it described as a warehouse robotics supplier (two charges). In that release the regulator said the man sustained fatal injuries after coming into contact with an energised and operating automated robot. WorkSafe alleges that Myer failed to ensure that access points to the grid where the automated robots operated were guarded by an interlocked physical barrier, and failed to ensure that access occurred only after the grid was de-energised and locked out. It alleges that GeekPlus Australia failed to ensure that access to the grid occurred only once the robots were de-energised, and failed to provide necessary supervision. These are the regulator's allegations; no court has made a finding. The matters were listed for a filing hearing at the Melbourne Magistrates' Court on 28 September 2026, and the register does not know its outcome. The releases do not name the make or model of the robot.",
+   "origin": "news",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 3,
+   "published_at": "2027-01-01 18:52:20.485698+00",
+   "updated_at": "2027-01-01 18:52:20.485698+00"
+  },
+  {
+   "ref": "TMR-1079",
+   "url": "https://themachinerecord.com/case/a-robotic-arm-struck-a-worker-in-the-back-at-an-auto-parts-factory-in-jinju-sout-1079",
+   "title": "A robotic arm struck a worker in the back at an auto parts factory in Jinju, South Korea, and he died in hospital",
+   "date_of_incident": "2025-01-14",
+   "company": null,
+   "category": "robot_arm",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Sangpyeong-dong, Jinju, South Gyeongsang, South Korea",
+   "escalation_stage": "report",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "At about 5:54 p.m. on 14 January 2025 a worker in his 50s at an auto parts manufacturing factory in Sangpyeong-dong, Jinju, South Gyeongsang Province, South Korea, was struck in the back by a robotic arm that transfers materials, and died after being taken to hospital. The newspaper Hankook Ilbo, citing Jinju Police Station, reported that he was inspecting a workbench when he was hit. The broadcaster KNN reported the same event, giving the time as about 6 p.m., and said police were examining the circumstances and whether safety rules had been followed. The Asia Business Daily, also citing the police, wrote in an English version marked as machine-translated that he became trapped by the arm, and added that the company is a small business with fewer than five employees. None of the three reports names the company or the make of the robot, and no finding on the cause is known to the register.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-01 18:54:33.611491+00",
+   "updated_at": "2027-01-01 21:53:44.977178+00"
+  },
+  {
+   "ref": "TMR-1080",
+   "url": "https://themachinerecord.com/case/a-palletizing-robot-crushed-a-subcontractor-s-worker-when-it-was-restarted-at-a--1080",
+   "title": "A palletizing robot crushed a subcontractor's worker when it was restarted at a food factory in Goseong, South Korea, and he died four days later",
+   "date_of_incident": "2026-09-21",
+   "company": null,
+   "category": "industrial",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Goseong-eup, Goseong, South Gyeongsang, South Korea",
+   "escalation_stage": "regulator",
+   "sources": 6,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "Shortly before noon on 21 September 2026 a worker in his 40s, employed by a subcontractor, was crushed by a palletizing robot at the Goseong factory of Ottogi SF, a food maker and a subsidiary of Ottogi, in Goseong-eup, Goseong County, South Gyeongsang Province, South Korea. He had surgery and intensive care and died on the night of 25 September. The Kyunghyang Shinmun, citing Goseong Police Station, the Ministry of Employment and Labor and Ottogi, reported that a problem arose during a pallet loading test for export products, the equipment was stopped, and the worker's upper body was crushed during the restart. Gyeongnam Domin Ilbo reported that police believe he and a co-worker entered the work area to check the stopped robot, and that the co-worker, thinking he had also come out, pressed the reset button; the robot moved and he was caught between its arm and a pallet. Ottogi said he developed sepsis and acute renal failure during treatment and died; that is the company's account of the death. The ministry issued a stop-work order for the site on 25 September, and it and the police are investigating, including under the Serious Accidents Punishment Act. In a regulatory disclosure filed on 28 September, Ottogi said that two workers had entered the work area to check a fault in the palletizing robot, and that after the check one of them came out and, believing the other had also left, pressed the reset button; the robot restarted. Ottogi said the equipment would stay out of use until the authorities finish their investigation and safety checks, and that the cause and the details may change with the results of the investigation. The broadcaster KNN reported on 30 September that, according to the ministry's investigation, the lockout and tagout measures required when a robot is repaired or inspected had not been carried out, and that the worker's regular job was driving a forklift. The reports give two times for the accident, 11:45 and 11:59 a.m. No finding by a court or a regulator against any company is known to the register, and no report names the make of the robot.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 3,
+   "published_at": "2027-01-01 18:56:24.045423+00",
+   "updated_at": "2027-01-02 00:46:11.584024+00"
+  },
+  {
+   "ref": "TMR-1081",
+   "url": "https://themachinerecord.com/case/a-robot-pressed-against-a-maintenance-worker-inside-a-robot-cell-at-an-auto-part-1081",
+   "title": "A robot pressed against a maintenance worker inside a robot cell at an auto parts plant in Brampton, Ontario, causing a permanent injury, and a court fined the company",
+   "date_of_incident": "2013-01-15",
+   "company": null,
+   "category": "industrial",
+   "incident_type": "injury",
+   "severity": "serious_injury",
+   "location": "Brampton, Ontario, Canada",
+   "escalation_stage": "fine",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "On 15 January 2013 a maintenance worker entered a robot cell at an auto parts plant in Brampton, Ontario, through the light curtain and without locking out power to the robot, to make what was expected to be a quick repair. The robot pressed against the worker's back and caused a serious and permanent injury, Ontario's Ministry of Labour said in a court bulletin. After a six-day trial the company was convicted on three counts on 10 February 2016 and fined 270,000 Canadian dollars on 17 August 2016. The court found that maintenance workers were expected to judge for themselves whether a repair needed a lockout and that there was little effective supervision of workers. The company appealed against the amount of the fine and the appeal was dismissed, the trade magazine Canadian Occupational Safety reported in August 2017. No source names the make of the robot.",
+   "origin": "news",
+   "stage_evidence": "document",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 2,
+   "published_at": "2027-01-01 23:48:24.215175+00",
+   "updated_at": "2027-01-02 01:44:53.265538+00"
+  },
+  {
+   "ref": "TMR-1082",
+   "url": "https://themachinerecord.com/case/a-robot-s-arm-pinned-a-worker-against-a-gear-processing-machine-at-a-plant-in-ak-1082",
+   "title": "A robot's arm pinned a worker against a gear-processing machine at a plant in Akashi, Japan, and he died",
+   "date_of_incident": "1981-07-04",
+   "company": null,
+   "category": "industrial",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Akashi, Hyogo, Japan",
+   "escalation_stage": "investigation",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "On 4 July 1981 a 37-year-old worker at a plant in Akashi, Hyogo Prefecture, Japan, was pinned by the arm of an industrial robot against a machine for processing automobile gears and died, officials of the Hyogo Labour Standards Bureau said on 8 December 1981, according to United Press International and The Guardian. The officials said he had been trying to check the malfunctioning robot and had entered a prohibited area around it. According to the officials and to factory officials quoted by The Guardian, a fence around the robot would have cut its power when opened, but he apparently went over the fence and accidentally touched the on-switch. Other workers could not stop the machine. The officials blamed neglect of regulations for the new machines and the workers' unfamiliarity with them. The company said the robot had been taken off the line and that the areas around its other robots had been fenced off, the two reports said.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-01 23:48:24.215175+00",
+   "updated_at": "2027-01-01 23:48:24.215175+00"
+  },
+  {
+   "ref": "TMR-1083",
+   "url": "https://themachinerecord.com/case/police-said-an-industrial-robot-struck-a-worker-who-was-cleaning-equipment-at-an-1083",
+   "title": "Police said an industrial robot struck a worker who was cleaning equipment at an electronic parts factory in Jangseong, South Korea, and she died the next day",
+   "date_of_incident": "2023-05-27",
+   "company": null,
+   "category": "industrial",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Jangseong, South Jeolla, South Korea",
+   "escalation_stage": "investigation",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "A woman in her 60s was struck by an operating industrial robot at about 6 a.m. on 27 May 2023 at an electronic parts factory in Jangseong County, South Jeolla Province, South Korea, the news site Edaily reported on 31 May, citing Jangseong Police Station. She had severe upper-body injuries and died the next day. According to the police, she was cleaning the equipment and a colleague started the machine without knowing she was cleaning it. The Asia Business Daily reported later the same day that the police had opened a case against the colleague on suspicion of professional negligence resulting in death, and were examining whether the equipment had been stopped and locked before the cleaning. Edaily calls the machine an industrial robot; The Asia Business Daily, in an English version marked as machine-translated, calls it factory equipment. Police and labour authorities were also examining whether safety law had been broken. Neither report names the company or the make of the machine, and the outcome of the case is not known to the register.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-01 23:49:56.764852+00",
+   "updated_at": "2027-01-01 23:49:56.764852+00"
+  },
+  {
+   "ref": "TMR-1084",
+   "url": "https://themachinerecord.com/case/two-men-smashed-the-windshield-and-a-window-of-a-waymo-robotaxi-stopped-at-a-san-1084",
+   "title": "Two men smashed the windshield and a window of a Waymo robotaxi stopped at a San Francisco intersection with a passenger inside",
+   "date_of_incident": "2026-05-09",
+   "company": "Waymo",
+   "category": "autonomous_vehicle",
+   "incident_type": "property_damage",
+   "severity": "property_damage",
+   "location": "Pierce Street and Lombard Street, San Francisco, California, USA",
+   "escalation_stage": "report",
+   "sources": 2,
+   "date_precision": "day",
+   "environment": "street",
+   "robot_model": null,
+   "company_slug": "waymo",
+   "summary": "Early on 9 May 2026 two men stopped a Waymo robotaxi at Pierce and Lombard streets in San Francisco and smashed its windshield and a window while a passenger was inside, according to the passenger's accounts to the San Francisco Chronicle and NBC Bay Area, both of which also cite the police report. He said he asked Waymo's support staff to move the car and they declined, saying it was obstructed. The two men had left before police arrived. The police report classified the case as malicious mischief, with Waymo as the victim and the passenger as a witness, and said the car was towed from the scene by Waymo staff. The passenger told officers he was not injured; he later told the Chronicle he had noticed what he believed was a small cut. He asked Waymo and the police for the vehicle's video and had not received it when the reports were published. Waymo's spokespeople were not immediately available for comment, the Chronicle wrote; NBC Bay Area reported that Waymo did not provide further comment on his specific allegations. The event was started by people, not by a fault of the vehicle.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-01 23:54:21.717737+00",
+   "updated_at": "2027-01-01 23:59:01.519367+00"
+  },
+  {
+   "ref": "TMR-1085",
+   "url": "https://themachinerecord.com/case/a-worker-died-after-being-caught-in-equipment-on-a-packaging-line-with-an-indust-1085",
+   "title": "A worker died after being caught in equipment on a packaging line with an industrial robot at a food factory in Asan, South Korea",
+   "date_of_incident": "2018-12-26",
+   "company": null,
+   "category": "industrial",
+   "incident_type": "fatality",
+   "severity": "fatality",
+   "location": "Asan, South Chungcheong, South Korea",
+   "escalation_stage": "regulator",
+   "sources": 3,
+   "date_precision": "day",
+   "environment": "factory",
+   "robot_model": null,
+   "company_slug": null,
+   "summary": "At about 8:40 p.m. on 26 December 2018 a 44-year-old worker died after being caught between pieces of equipment at a food factory in Dunpo-myeon, Asan, South Chungcheong Province, South Korea, the broadcaster SBS and the daily Hankook Ilbo reported, citing the police and the Cheonan office of the Ministry of Employment and Labor. SBS reported that the equipment was said to stand where an industrial robot was installed, on a packaging line that moves boxes automatically, and that the worker was a regular employee. The labour office ordered all work at the factory stopped, and it and the police said they would examine whether safety at the site had been managed properly. The two reports are nearly identical and the register counts them as one account. The news site Insight, which spoke to the factory's operator by phone, reported on 3 January 2019 that the worker had been repairing a broken conveyor belt on the line when the industrial robot installed there operated and struck the worker, and that investigators were looking into how the robot came to operate during the repair; that description comes from Insight alone. The operator told Insight that the stop-work order was still in force, that the cause was still being investigated and that it was cooperating with the police. Insight gives the date of the accident as 27 December. When these reports were published the cause had not been established. The outcome of the investigation is not known to the register, and no report names the maker of the robot.",
+   "origin": "news",
+   "stage_evidence": "press",
+   "disputed": false,
+   "units_affected": null,
+   "incident_reports": null,
+   "software_cause": null,
+   "software_cause_by": null,
+   "software_cause_source_url": null,
+   "events": 1,
+   "published_at": "2027-01-02 00:47:27.64852+00",
+   "updated_at": "2027-01-02 02:36:42.418414+00"
   }
  ]
 }
